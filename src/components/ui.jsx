@@ -21,7 +21,17 @@ export const Icon = ({ name, size = 18 }) => {
 export const Logo = ({ size = 28 }) => (
   <svg width={size} height={size} viewBox="0 0 28 28" aria-hidden="true">
     <rect width="28" height="28" rx="7" fill="currentColor" opacity="0.18" />
-    <path d="M8 20V14M12.7 20V9M17.3 20v-4M22 20V7" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+    {/* Profesor: topi toga, wajah, kacamata bulat */}
+    <path d="M14 3.2 24.5 7.4 14 11.6 3.5 7.4Z" fill="currentColor" />
+    <path d="M24.5 7.4v4.6" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+    <circle cx="24.5" cy="12.6" r="1" fill="currentColor" />
+    <path d="M8.6 9.4v2.8c3.6 1.6 7.2 1.6 10.8 0V9.4" fill="currentColor" />
+    <circle cx="14" cy="18.4" r="5.8" fill="none" stroke="currentColor" strokeWidth="1.8" />
+    <g fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round">
+      <circle cx="11.6" cy="17.8" r="1.7" />
+      <circle cx="16.4" cy="17.8" r="1.7" />
+      <path d="M13.3 17.8h1.4M12.6 21.2c.9.7 1.9.7 2.8 0" />
+    </g>
   </svg>
 );
 
