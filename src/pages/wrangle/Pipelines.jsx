@@ -76,7 +76,7 @@ export default function Pipelines() {
                   {r.kolom.map((c) => (
                     <tr key={c.asal_id}>
                       <th scope="row" className="mono small">{c.asal_id}</th>
-                      <td className="muted">{c.header_bps}</td>
+                      <td className="muted">{c.header_asal ?? c.header_bps}</td>
                       <td>
                         <div style={{ display: 'flex', gap: 6 }}>
                           <input className="input mono" aria-label={`Nama kolom ${c.asal_id}`} value={draft[c.asal_id] ?? c.nama}

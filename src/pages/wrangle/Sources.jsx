@@ -4,14 +4,9 @@ import { PageHead } from '../../components/ui.jsx';
 import { detectSource, slug } from '../../lib/sources.js';
 import { pipelines } from '../../lib/store.js';
 
-// Kolom standar tabel dinamis BPS (vervar, turvar, tahun, turtahun, nilai).
-// Untuk sumber lain, kolom diisi setelah pratinjau raw tersedia.
-const DEFAULT_COLS = [
-  { asal_id: 'vervar', header_bps: 'Wilayah', nama: 'wilayah', peran: 'Dimensi' },
-  { asal_id: 'turvar', header_bps: 'Turunan variabel', nama: 'kategori', peran: 'Dimensi' },
-  { asal_id: 'tahun+turtahun', header_bps: 'Tahun · Periode', nama: 'periode', peran: 'Waktu' },
-  { asal_id: 'datacontent', header_bps: 'Nilai', nama: 'nilai', peran: 'Nilai' },
-];
+// Kolom default datang dari jenis sumber (lib/sources.js). Untuk sumber tanpa
+// kolom default (file tabel, PDF), kolom diisi setelah pratinjau raw tersedia.
+const JADWAL = { kalender_rilis_bps: 'Ikuti kalender rilis sumber', harian: 'Harian', mingguan: 'Mingguan', bulanan: 'Bulanan', manual: 'Manual saja' };
 
 export default function Sources() {
   const [url, setUrl] = useState('');
@@ -20,22 +15,27 @@ export default function Sources() {
   const [jadwal, setJadwal] = useState('kalender_rilis_bps');
   const [saved, setSaved] = useState(null);
   const info = useMemo(() => detectSource(url), [url]);
+  const kolom = info?.kolom || [];
   const id = slug(judul || dataset || 'pipeline_baru');
+  const ubahUrl = (v) => {
+    setUrl(v); setSaved(null);
+    const j = detectSource(v)?.jadwal;
+    if (j) setJadwal(j);
+  };
 
   const yaml = `id: ${id}
 sumber:
-  jenis: ${info ? slug(info.jenis) : '…'}
+  jenis: ${info ? slug(info.jenis) : '…'}${info?.penerbit ? `\n  penerbit: ${info.penerbit}` : ''}
   url: "${url || '…'}"${info?.domain ? `\n  domain: ${info.domain}` : ''}
 target:
   dataset: ${dataset || '…'}
-kolom:
-${DEFAULT_COLS.map((c) => `  ${c.asal_id}: ${c.nama}`).join('\n')}
+kolom:${kolom.length ? '\n' + kolom.map((c) => `  ${c.asal_id}: ${c.nama}`).join('\n') : ' []  # diisi setelah pratinjau raw'}
 jadwal: ${jadwal}`;
 
   const save = () => {
     pipelines.save({
       id, judul: judul || id, url, dataset, jadwal, info, versi: 1,
-      kolom: DEFAULT_COLS.map((c) => ({ ...c, riwayat: [] })),
+      kolom: kolom.map((c) => ({ ...c, riwayat: [] })),
       log: [{ at: new Date().toISOString(), oleh: 'pemilik', isi: 'Pipeline dibuat' }],
     });
     setSaved(id);
@@ -46,13 +46,13 @@ jadwal: ${jadwal}`;
       <PageHead title="Sources" sub="Tempel tautan sumber data sekali. Hasilnya disimpan sebagai pipeline, dan tarikan berikutnya berjalan otomatis." />
       <div className="card stack" style={{ gap: 14 }}>
         <label className="label" htmlFor="src" style={{ fontSize: 15, color: 'var(--ink)', fontWeight: 700 }}>Tautan sumber</label>
-        <input id="src" className="input mono" style={{ height: 48 }} placeholder="https://www.bps.go.id/id/statistics-table/2/…  atau  https://webapi.bps.go.id/v1/api/…"
-          value={url} onChange={(e) => { setUrl(e.target.value); setSaved(null); }} />
+        <input id="src" className="input mono" style={{ height: 48 }} placeholder="https://www.bps.go.id/id/statistics-table/2/…  ·  https://stats.bis.org/api/v1/data/…  ·  https://www.bi.go.id/…"
+          value={url} onChange={(e) => ubahUrl(e.target.value)} />
         {info && (
           <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))' }}>
             <div className="card" style={{ background: 'var(--bg)', border: 0, padding: '12px 14px' }}><div className="small muted">Jenis</div><strong>{info.jenis}</strong></div>
             <div className="card" style={{ background: 'var(--bg)', border: 0, padding: '12px 14px' }}><div className="small muted">Bisa otomatis</div><strong>{info.otomatis}</strong></div>
-            <div className="card" style={{ background: 'var(--bg)', border: 0, padding: '12px 14px' }}><div className="small muted">Domain</div><strong>{info.domain || '–'}</strong></div>
+            <div className="card" style={{ background: 'var(--bg)', border: 0, padding: '12px 14px' }}><div className="small muted">{info.penerbit ? 'Penerbit · cakupan' : 'Domain'}</div><strong>{info.penerbit ? [info.penerbit, info.domain].filter(Boolean).join(' · ') : (info.domain || '–')}</strong></div>
             <div className="card" style={{ background: 'var(--bg)', border: 0, padding: '12px 14px' }}><div className="small muted">ID</div><strong className="mono">{info.id || '–'}</strong></div>
           </div>
         )}
@@ -71,9 +71,7 @@ jadwal: ${jadwal}`;
             </label>
             <label className="label" style={{ flex: '1 1 200px' }}>Jadwal tarik ulang
               <select className="input" value={jadwal} onChange={(e) => setJadwal(e.target.value)}>
-                <option value="kalender_rilis_bps">Ikuti kalender rilis sumber</option>
-                <option value="mingguan">Mingguan</option>
-                <option value="manual">Manual saja</option>
+                {Object.entries(JADWAL).map(([v, t]) => <option key={v} value={v}>{t}</option>)}
               </select>
             </label>
           </div>
