@@ -399,8 +399,8 @@
   },
   {
    "dataset": "WDI_KEPENDUDUKAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -413,8 +413,8 @@
     "nilai"
    ],
    "baris_staging": 19338,
-   "baris_resmi": 0,
-   "baru": 19338,
+   "baris_resmi": 19338,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -429,80 +429,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "ARG",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 15752275.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "AUS",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 5391886.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "AUT",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 2005497.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "BEL",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 2141515.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "BRA",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 22990007.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "CAN",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 6491286.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "CHE",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1455098.0
-     },
-     {
-      "indikator": "Population in largest city",
-      "kode_indikator": "EN.URB.LCTY",
-      "negara": "CHN",
-      "satuan": "PS",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 30482140.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

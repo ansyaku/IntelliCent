@@ -42,5 +42,16 @@
   "frekuensi": "Tahunan",
   "baris": 11595,
   "berkas": "data/official/WDI_FISKAL.parquet"
+ },
+ {
+  "kode": "WDI_KEPENDUDUKAN",
+  "judul": "WDI Kependudukan",
+  "deskripsi": "Dihimpun dari: WDI · Kependudukan (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 19338,
+  "berkas": "data/official/WDI_KEPENDUDUKAN.parquet"
  }
 ]
