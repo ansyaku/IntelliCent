@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:47",
+ "dibuat": "2026-12-18 22:48",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -546,8 +546,8 @@
   },
   {
    "dataset": "WDI_LINGKUNGAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -560,8 +560,8 @@
     "nilai"
    ],
    "baris_staging": 2899,
-   "baris_resmi": 0,
-   "baru": 2899,
+   "baris_resmi": 2899,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -576,80 +576,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "ARG",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 374.3446
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "AUS",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 591.454
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "AUT",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 70.9999
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "BEL",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 107.824
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "BRA",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 1299.1802
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "BRN",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 11.8655
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "CAN",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 768.0589
-     },
-     {
-      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
-      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
-      "negara": "CHE",
-      "satuan": "MTCO2E",
-      "frekuensi": "A",
-      "periode": "2024",
-      "nilai": 42.9924
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
