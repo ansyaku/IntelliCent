@@ -1,0 +1,19 @@
+id: wdi_air
+judul: "WDI · Sumber daya air (Bank Dunia)"
+versi: 1
+sumber:
+  jenis: "World Bank Data360 · WDI"
+  penerbit: "Bank Dunia"
+  url: "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_ER_H2O_FWTL_K3,WB_WDI_ER_H2O_FWAG_ZS,WB_WDI_ER_H2O_FWDM_ZS,WB_WDI_ER_H2O_FWIN_ZS,WB_WDI_ER_H2O_FWTL_ZS&REF_AREA=ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA,EUU,BRN,KHM,LAO,MYS,MMR,PHL,SGP,THA,VNM,TLS,CHE,IRN,IRQ,PRK,BEL,AUT,PRT"
+  domain: "G20 + ASEAN + CHE, IRN, IRQ, PRK, BEL, AUT, PRT"
+target:
+  dataset: WDI_AIR
+kolom:
+  "INDICATOR_NAME": indikator
+  "INDICATOR": kode_indikator
+  "REF_AREA": negara
+  "UNIT_MEASURE": satuan
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: bulanan

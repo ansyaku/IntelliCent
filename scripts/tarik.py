@@ -99,9 +99,55 @@ def tarik_bi_rate(p, raw_dir, stamp):
     return raw
 
 
+def tarik_data360(p, raw_dir, stamp):
+    """World Bank Data360: JSON, paling banyak 1.000 baris per halaman -> satu CSV.
+
+    Diminta satu indikator per kali: permintaan gabungan dengan skip besar sangat lambat di server.
+    """
+    import csv
+    from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
+    u = urlsplit(p['sumber']['url'])
+    q = [(k, v) for k, v in parse_qsl(u.query) if k != 'skip']
+    indikator = next((v for k, v in q if k == 'INDICATOR'), '').split(',')
+    ref_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ref', 'wdi_indikator.json')
+    nama = json.load(open(ref_path, encoding='utf-8')) if os.path.exists(ref_path) else {}
+    halaman = os.path.join(raw_dir, f'{stamp}.page.json')
+    baris = {}
+    for ind in indikator:
+        qi = [(k, ind if k == 'INDICATOR' else v) for k, v in q]
+        dapat, skip, total = 0, 0, None
+        while total is None or skip < total:
+            curl(urlunsplit(u._replace(query=urlencode(qi + [('skip', skip)], safe=','))), halaman)
+            d = json.load(open(halaman, encoding='utf-8'))
+            total = d.get('count', 0)
+            nilai = d.get('value') or []
+            if not nilai:
+                break
+            for v in nilai:
+                kode = re.sub(r'^WB_WDI_', '', v.get('INDICATOR', '')).replace('_', '.')
+                k = (kode, v.get('REF_AREA'), v.get('UNIT_MEASURE'), v.get('FREQ'), v.get('TIME_PERIOD'))
+                baris[k] = [nama.get(kode, kode), kode, *k[1:], v.get('OBS_VALUE')]
+            dapat += len(nilai)
+            skip += len(nilai)
+        if total and dapat < total:
+            raise RuntimeError(f'{ind}: hanya {dapat} dari {total} baris yang terbaca; coba tarik ulang.')
+        if not total:
+            print(f'   {ind}: tidak ada data untuk negara yang dipilih')
+    if os.path.exists(halaman):
+        os.remove(halaman)
+    raw = os.path.join(raw_dir, f'{stamp}.csv')
+    with open(raw, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(['INDICATOR_NAME', 'INDICATOR', 'REF_AREA', 'UNIT_MEASURE', 'FREQ', 'TIME_PERIOD', 'OBS_VALUE'])
+        w.writerows(sorted(baris.values(), key=lambda r: r[1:6]))
+    return raw
+
+
 def pilih_penarik(url):
     if 'stats.bis.org/api/' in url:
         return tarik_bis
+    if 'data360api.worldbank.org/data360/data' in url:
+        return tarik_data360
     if 'bi.go.id' in url and re.search(r'/statistik/indikator/bi-rate\.aspx', url, re.I):
         return tarik_bi_rate
     return None
@@ -138,7 +184,7 @@ def ke_staging(p, raw, tujuan, ditarik_pada):
     os.makedirs(os.path.dirname(tujuan), exist_ok=True)
     jalankan_sql(f"""COPY (
         SELECT {', '.join(pilih)}
-        FROM read_csv({sql_str(raw)}, all_varchar = true, header = true)
+        FROM read_csv({sql_str(raw)}, all_varchar = true, header = true, quote = '"', escape = '"')
         {where}
     ) TO {sql_str(tujuan)} (FORMAT parquet, COMPRESSION zstd);""")
     return tujuan
@@ -168,6 +214,12 @@ def main(argv):
             continue
         if not pilihan and not semua and p.get('jadwal') == 'manual':
             print(f'·  {pid}: dilewati (jadwal manual)')
+            continue
+        # Jadwal otomatis (cron) jalan tiap Senin; pipeline bulanan ikut hanya pada Senin pertama tiap bulan.
+        # Tarikan manual (tombol "Run workflow" atau dari terminal) selalu menyertakannya.
+        terjadwal = os.environ.get('GITHUB_EVENT_NAME') == 'schedule'
+        if terjadwal and not pilihan and p.get('jadwal') == 'bulanan' and sekarang.day > 7:
+            print(f'·  {pid}: dilewati (jadwal bulanan, menunggu Senin pertama)')
             continue
         url = p.get('sumber', {}).get('url', '')
         dataset = p.get('target', {}).get('dataset', '')

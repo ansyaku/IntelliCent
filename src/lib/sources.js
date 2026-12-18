@@ -36,6 +36,16 @@ const KOLOM_SDMX = [
   k('TIME_PERIOD', 'Time period', 'periode', 'Waktu'),
   k('OBS_VALUE', 'Observation value', 'nilai', 'Nilai'),
 ];
+// World Bank Data360 (JSON, diratakan penarik menjadi CSV).
+const KOLOM_DATA360 = [
+  k('INDICATOR_NAME', 'Nama indikator (dari kamus WDI)', 'indikator', 'Dimensi'),
+  k('INDICATOR', 'Kode indikator WDI', 'kode_indikator', 'Dimensi'),
+  k('REF_AREA', 'Reference area (ISO3)', 'negara', 'Dimensi'),
+  k('UNIT_MEASURE', 'Unit of measure', 'satuan', 'Dimensi'),
+  k('FREQ', 'Frequency', 'frekuensi', 'Dimensi'),
+  k('TIME_PERIOD', 'Time period', 'periode', 'Waktu'),
+  k('OBS_VALUE', 'Observation value', 'nilai', 'Nilai'),
+];
 const BIS_FLOW = { WS_XRU: 'Kurs terhadap USD', WS_CBPOL: 'Suku bunga kebijakan bank sentral' };
 
 // Halaman Bank Indonesia (bi.go.id).
@@ -110,6 +120,25 @@ export function detectSource(input) {
   if (host === 'data.bis.org') {
     return { jenis: 'Portal data BIS', otomatis: 'Tidak', penerbit: 'BIS', catatan: 'Tautan portal tidak bisa ditarik otomatis. Pakai tautan API: https://stats.bis.org/api/v1/data/{dataflow}/{kunci}/all?format=csv' };
   }
+  if (host === 'data360api.worldbank.org') {
+    if (path.startsWith('/data360/data')) {
+      const ind = (url.searchParams.get('INDICATOR') || '').split(',').filter(Boolean);
+      const area = (url.searchParams.get('REF_AREA') || '').split(',').filter(Boolean);
+      return {
+        jenis: `World Bank Data360 · ${url.searchParams.get('DATABASE_ID') || 'database?'}`, otomatis: 'Penuh', penerbit: 'Bank Dunia',
+        domain: area.length ? (area.length > 8 ? `${area.length} negara` : area.join(', ')) : 'semua negara',
+        id: ind.length === 1 ? ind[0] : `${ind.length} indikator`, jadwal: 'bulanan', kolom: KOLOM_DATA360,
+        catatan: [
+          ind.length ? null : 'Tambahkan INDICATOR=... (boleh beberapa, dipisah koma).',
+          'Paling banyak 1.000 baris per permintaan; penarik mengambil semua halaman (skip=...). Kode WB_WDI_NY_GDP_MKTP_CD = NY.GDP.MKTP.CD.',
+        ].filter(Boolean).join(' '),
+      };
+    }
+    return { jenis: 'API Bank Dunia', otomatis: 'Tidak', penerbit: 'Bank Dunia', catatan: 'Pakai tautan: https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_...&REF_AREA=IDN,...' };
+  }
+  if (host === 'data360.worldbank.org') {
+    return { jenis: 'Portal Data360 Bank Dunia', otomatis: 'Tidak', penerbit: 'Bank Dunia', catatan: 'Tautan portal tidak bisa ditarik otomatis. Pakai tautan API: https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_...&REF_AREA=IDN,...' };
+  }
   if (host === 'www.bi.go.id' || host === 'bi.go.id') {
     const b = BI.find((x) => x.pola.test(path));
     if (b) return { jenis: b.jenis, otomatis: b.otomatis, penerbit: 'Bank Indonesia', id: b.id, jadwal: b.jadwal, kolom: b.kolom, catatan: b.catatan };
@@ -143,7 +172,7 @@ export function detectSource(input) {
     }
     return { jenis: 'Halaman BPS', otomatis: 'Tidak', domain, catatan: 'Bukan tautan tabel. Buka tabelnya dulu, lalu salin tautannya.' };
   }
-  return { jenis: 'Situs lain', otomatis: 'Tidak', catatan: 'Saat ini yang dikenali: BPS, BIS (stats.bis.org), Bank Indonesia, dan file tabel.' };
+  return { jenis: 'Situs lain', otomatis: 'Tidak', catatan: 'Saat ini yang dikenali: BPS, BIS (stats.bis.org), Bank Dunia (Data360), Bank Indonesia, dan file tabel.' };
 }
 
 export const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 40);

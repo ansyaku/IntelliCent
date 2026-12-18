@@ -1,0 +1,19 @@
+id: wdi_keuangan_internasional
+judul: "WDI · Keuangan internasional (Bank Dunia)"
+versi: 1
+sumber:
+  jenis: "World Bank Data360 · WDI"
+  penerbit: "Bank Dunia"
+  url: "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_BN_CAB_XOKA_CD,WB_WDI_BN_CAB_XOKA_GD_ZS,WB_WDI_BX_KLT_DINV_CD_WD,WB_WDI_BX_KLT_DINV_WD_GD_ZS,WB_WDI_BM_KLT_DINV_WD_GD_ZS,WB_WDI_BN_KLT_PTXL_CD,WB_WDI_DT_DOD_DECT_CD,WB_WDI_DT_TDS_DECT_EX_ZS,WB_WDI_FI_RES_TOTL_CD,WB_WDI_FI_RES_TOTL_MO,WB_WDI_BX_TRF_PWKR_DT_GD_ZS&REF_AREA=ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA,EUU,BRN,KHM,LAO,MYS,MMR,PHL,SGP,THA,VNM,TLS,CHE,IRN,IRQ,PRK,BEL,AUT,PRT"
+  domain: "G20 + ASEAN + CHE, IRN, IRQ, PRK, BEL, AUT, PRT"
+target:
+  dataset: WDI_KEUANGAN_INTERNASIONAL
+kolom:
+  "INDICATOR_NAME": indikator
+  "INDICATOR": kode_indikator
+  "REF_AREA": negara
+  "UNIT_MEASURE": satuan
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: bulanan

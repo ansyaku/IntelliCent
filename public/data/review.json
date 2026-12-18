@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 19:52",
+ "dibuat": "2026-12-18 22:26",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -99,6 +99,1106 @@
    ],
    "contoh": {
     "baru": [],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_AIR",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 6118,
+   "baris_resmi": 0,
+   "baru": 6118,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_air",
+     "penerbit": "Bank Dunia",
+     "baris": 6118,
+     "periode_awal": "1970",
+     "periode_akhir": "2022",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "ARG",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 73.928004
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "AUS",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 66.885834
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "AUT",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 5.235691
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "BEL",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 0.852681
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "BRA",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 60.841919
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "BRN",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 5.76087
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "CAN",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 10.694194
+     },
+     {
+      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
+      "kode_indikator": "ER.H2O.FWAG.ZS",
+      "negara": "CHE",
+      "satuan": "PT_FRSH_WAT_WTDRL",
+      "frekuensi": "A",
+      "periode": "2022",
+      "nilai": 9.239381
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_ENERGI",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 7447,
+   "baris_resmi": 0,
+   "baru": 7447,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_energi",
+     "penerbit": "Bank Dunia",
+     "baris": 7447,
+     "periode_awal": "1990",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "ARG",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 55.251264
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "AUS",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 62.490528
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "AUT",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 16.495748
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "BEL",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 24.726914
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "BRA",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 11.057295
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "CAN",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 21.709599
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "CHE",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 0.372404
+     },
+     {
+      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
+      "kode_indikator": "EG.ELC.FOSL.ZS",
+      "negara": "DEU",
+      "satuan": "PT",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 40.900359
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_FISKAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 11595,
+   "baris_resmi": 0,
+   "baru": 11595,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_fiskal",
+     "penerbit": "Bank Dunia",
+     "baris": 11595,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "ARG",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 0.563174
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "AUS",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.917873
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "AUT",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.100634
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "BEL",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 2.008894
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "BRA",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.054493
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "CAN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.627447
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "CHE",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 0.756925
+     },
+     {
+      "indikator": "Military expenditure (% of GDP)",
+      "kode_indikator": "MS.MIL.XPND.GD.ZS",
+      "negara": "CHN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.724723
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_HARGA_MONETER",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 15421,
+   "baris_resmi": 0,
+   "baru": 15421,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_harga_moneter",
+     "penerbit": "Bank Dunia",
+     "baris": 15421,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "ARG",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 26.27759
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "AUS",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 133.123868
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "BRA",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 118.583004
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "BRN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 89.148619
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "IDN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 42.544856
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "JPN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 246.778137
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "KHM",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 124.79803
+     },
+     {
+      "indikator": "Broad money (% of GDP)",
+      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
+      "negara": "MEX",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 48.003148
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_KEPENDUDUKAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 19338,
+   "baris_resmi": 0,
+   "baru": 19338,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_kependudukan",
+     "penerbit": "Bank Dunia",
+     "baris": 19338,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "ARG",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 15752275.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "AUS",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 5391886.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "AUT",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 2005497.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "BEL",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 2141515.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "BRA",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 22990007.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "CAN",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 6491286.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "CHE",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1455098.0
+     },
+     {
+      "indikator": "Population in largest city",
+      "kode_indikator": "EN.URB.LCTY",
+      "negara": "CHN",
+      "satuan": "PS",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 30482140.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_KEUANGAN_INTERNASIONAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 16526,
+   "baris_resmi": 0,
+   "baru": 16526,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_keuangan_internasional",
+     "penerbit": "Bank Dunia",
+     "baris": 16526,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "ARG",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 0.401601
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "AUS",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": -0.375362
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "AUT",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": -1.046954
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "BEL",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": -2.662396
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "BRA",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 1.32354
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "BRN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": -0.634807
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "CAN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 2.453903
+     },
+     {
+      "indikator": "Foreign direct investment, net outflows (% of GDP)",
+      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
+      "negara": "CHE",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 3.096137
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_LINGKUNGAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 2899,
+   "baris_resmi": 0,
+   "baru": 2899,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_lingkungan",
+     "penerbit": "Bank Dunia",
+     "baris": 2899,
+     "periode_awal": "1970",
+     "periode_akhir": "2024",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "ARG",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 374.3446
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "AUS",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 591.454
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "AUT",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 70.9999
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "BEL",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 107.824
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "BRA",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 1299.1802
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "BRN",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 11.8655
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "CAN",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 768.0589
+     },
+     {
+      "indikator": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+      "kode_indikator": "EN.GHG.ALL.MT.CE.AR5",
+      "negara": "CHE",
+      "satuan": "MTCO2E",
+      "frekuensi": "A",
+      "periode": "2024",
+      "nilai": 42.9924
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_NERACA_NASIONAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 45196,
+   "baris_resmi": 0,
+   "baru": 45196,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_neraca_nasional",
+     "penerbit": "Bank Dunia",
+     "baris": 45196,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "ARG",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 96272579400.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "AUS",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 622167000000.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "AUT",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 93380806000.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "BEL",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 127738700000.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "BRA",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 861476941400.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "BRN",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 4366197674.719721
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "CAN",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 596242905000.0
+     },
+     {
+      "indikator": "General government final consumption expenditure (constant LCU)",
+      "kode_indikator": "NE.CON.GOVT.KN",
+      "negara": "CHE",
+      "satuan": "XDC_K",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 93190386000.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_PERBANKAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 5343,
+   "baris_resmi": 0,
+   "baru": 5343,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_perbankan",
+     "penerbit": "Bank Dunia",
+     "baris": 5343,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "AUS",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 113.866834
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "AUT",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 36.437549
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "BRA",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 38.22224
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "CAN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 199.199604
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "CHE",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 240.942563
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "CHN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 79.540605
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "DEU",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 57.388157
+     },
+     {
+      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
+      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
+      "negara": "IDN",
+      "satuan": "PT_GDP",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 65.686099
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "WDI_PERDAGANGAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "indikator",
+    "kode_indikator",
+    "negara",
+    "satuan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 44899,
+   "baris_resmi": 0,
+   "baru": 44899,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "wdi_perdagangan",
+     "penerbit": "Bank Dunia",
+     "baris": 44899,
+     "periode_awal": "1960",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-18 22:23"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "ARG",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 106260393150.75035
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "AUS",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 418055624770.64636
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "AUT",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 316981385994.88544
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "BEL",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 547364961669.411
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "BRA",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 406298241937.14087
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "BRN",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 10758583397.048475
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "CAN",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 726879970410.2567
+     },
+     {
+      "indikator": "Exports of goods and services (current US$)",
+      "kode_indikator": "NE.EXP.GNFS.CD",
+      "negara": "CHE",
+      "satuan": "USD",
+      "frekuensi": "A",
+      "periode": "2025",
+      "nilai": 814503715316.4463
+     }
+    ],
     "direvisi": [],
     "hilang": []
    }

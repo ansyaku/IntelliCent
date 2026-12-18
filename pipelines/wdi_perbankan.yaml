@@ -1,0 +1,19 @@
+id: wdi_perbankan
+judul: "WDI · Perbankan dan pasar keuangan (Bank Dunia)"
+versi: 1
+sumber:
+  jenis: "World Bank Data360 · WDI"
+  penerbit: "Bank Dunia"
+  url: "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_FS_AST_PRVT_GD_ZS,WB_WDI_FD_AST_PRVT_GD_ZS,WB_WDI_FS_AST_DOMS_GD_ZS,WB_WDI_FB_AST_NPER_ZS,WB_WDI_CM_MKT_LCAP_GD_ZS&REF_AREA=ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA,EUU,BRN,KHM,LAO,MYS,MMR,PHL,SGP,THA,VNM,TLS,CHE,IRN,IRQ,PRK,BEL,AUT,PRT"
+  domain: "G20 + ASEAN + CHE, IRN, IRQ, PRK, BEL, AUT, PRT"
+target:
+  dataset: WDI_PERBANKAN
+kolom:
+  "INDICATOR_NAME": indikator
+  "INDICATOR": kode_indikator
+  "REF_AREA": negara
+  "UNIT_MEASURE": satuan
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: bulanan

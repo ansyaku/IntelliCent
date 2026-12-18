@@ -1,0 +1,19 @@
+id: wdi_energi
+judul: "WDI · Energi dan listrik (Bank Dunia)"
+versi: 1
+sumber:
+  jenis: "World Bank Data360 · WDI"
+  penerbit: "Bank Dunia"
+  url: "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_EG_USE_PCAP_KG_OE,WB_WDI_EG_USE_COMM_GD_PP_KD,WB_WDI_EG_GDP_PUSE_KO_PP,WB_WDI_EG_GDP_PUSE_KO_PP_KD,WB_WDI_EG_ELC_FOSL_ZS,WB_WDI_EG_ELC_PETR_ZS&REF_AREA=ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA,EUU,BRN,KHM,LAO,MYS,MMR,PHL,SGP,THA,VNM,TLS,CHE,IRN,IRQ,PRK,BEL,AUT,PRT"
+  domain: "G20 + ASEAN + CHE, IRN, IRQ, PRK, BEL, AUT, PRT"
+target:
+  dataset: WDI_ENERGI
+kolom:
+  "INDICATOR_NAME": indikator
+  "INDICATOR": kode_indikator
+  "REF_AREA": negara
+  "UNIT_MEASURE": satuan
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: bulanan

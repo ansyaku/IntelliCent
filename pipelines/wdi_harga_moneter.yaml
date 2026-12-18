@@ -1,0 +1,19 @@
+id: wdi_harga_moneter
+judul: "WDI · Harga dan moneter (Bank Dunia)"
+versi: 1
+sumber:
+  jenis: "World Bank Data360 · WDI"
+  penerbit: "Bank Dunia"
+  url: "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_NY_GDP_DEFL_KD_ZG,WB_WDI_NY_GDP_DEFL_KD_ZG_AD,WB_WDI_FP_CPI_TOTL_ZG,WB_WDI_PA_NUS_FCRF,WB_WDI_PX_REX_REER,WB_WDI_FM_LBL_BMNY_GD_ZS,WB_WDI_FM_LBL_BMNY_ZG,WB_WDI_FR_INR_LEND,WB_WDI_FR_INR_DPST,WB_WDI_FR_INR_RINR,WB_WDI_FR_INR_LNDP&REF_AREA=ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA,EUU,BRN,KHM,LAO,MYS,MMR,PHL,SGP,THA,VNM,TLS,CHE,IRN,IRQ,PRK,BEL,AUT,PRT"
+  domain: "G20 + ASEAN + CHE, IRN, IRQ, PRK, BEL, AUT, PRT"
+target:
+  dataset: WDI_HARGA_MONETER
+kolom:
+  "INDICATOR_NAME": indikator
+  "INDICATOR": kode_indikator
+  "REF_AREA": negara
+  "UNIT_MEASURE": satuan
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: bulanan

@@ -82,10 +82,15 @@ export default function Explorer() {
           codelist[d] = (await query(`SELECT ${qid(d)} AS v, count(*) AS n FROM ${qid(kode)} GROUP BY 1 ORDER BY 1`)).map((r) => r.v);
         }
         const [{ a, b }] = await query(`SELECT year(min(${qid(waktu)})) AS a, year(max(${qid(waktu)})) AS b FROM ${qid(kode)}`);
-        const dims = dimsAll.filter((d) => codelist[d].length > 1);
-        // Pilihan awal: satu nilai di dimensi pertama (IDR bila ada), dimensi lain "Semua".
+        // Kolom kode_* (mis. kode_indikator) sepadan 1:1 dengan dimensi lain: tidak dijadikan filter.
+        const dims = dimsAll.filter((d) => codelist[d].length > 1 && !d.startsWith('kode_'));
+        // Pilihan awal: Indonesia bila ada (IDR/IDN/ID), lalu satu nilai di dimensi pertama; sisanya "Semua".
         const awal = {};
-        if (dims[0]) awal[dims[0]] = [codelist[dims[0]].includes('IDR') ? 'IDR' : codelist[dims[0]][0]];
+        for (const d of dims) {
+          const id = ['IDR', 'IDN', 'ID'].find((v) => codelist[d].includes(v));
+          if (id) awal[d] = [id];
+        }
+        if (dims[0] && !awal[dims[0]]) awal[dims[0]] = [codelist[dims[0]][0]];
         if (batal) return;
         setSkema({ dims, codelist, waktu, nilai, tahun: [a, b] });
         setSel(awal);
