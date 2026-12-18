@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:46",
+ "dibuat": "2026-12-18 22:47",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -252,8 +252,8 @@
   },
   {
    "dataset": "WDI_FISKAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -266,8 +266,8 @@
     "nilai"
    ],
    "baris_staging": 11595,
-   "baris_resmi": 0,
-   "baru": 11595,
+   "baris_resmi": 11595,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -282,80 +282,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "ARG",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 0.563174
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "AUS",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.917873
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "AUT",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.100634
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "BEL",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 2.008894
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "BRA",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.054493
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "CAN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.627447
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "CHE",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 0.756925
-     },
-     {
-      "indikator": "Military expenditure (% of GDP)",
-      "kode_indikator": "MS.MIL.XPND.GD.ZS",
-      "negara": "CHN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.724723
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

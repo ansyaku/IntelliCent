@@ -31,5 +31,16 @@
   "frekuensi": "Tahunan",
   "baris": 6118,
   "berkas": "data/official/WDI_AIR.parquet"
+ },
+ {
+  "kode": "WDI_FISKAL",
+  "judul": "WDI Fiskal",
+  "deskripsi": "Dihimpun dari: WDI · Keuangan publik dan fiskal (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 11595,
+  "berkas": "data/official/WDI_FISKAL.parquet"
  }
 ]
