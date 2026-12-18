@@ -35,7 +35,7 @@ export default function Pipelines() {
   if (list.length === 0) {
     return (
       <div className="container page">
-        <PageHead title="Pipelines" sub="Aturan mengubah data BPS ke format IntelliCent, lengkap dengan riwayatnya." />
+        <PageHead title="Pipelines" sub="Aturan mengubah data sumber ke format IntelliCent, lengkap dengan riwayatnya." />
         <Empty icon="wrangle" title="Belum ada pipeline" action={<Link className="btn primary" to="/wrangle/sources">Tambah sumber</Link>}>
           Pipeline dibuat saat kamu menambahkan sumber pertama kali.
         </Empty>
@@ -45,7 +45,7 @@ export default function Pipelines() {
 
   return (
     <div className="container page">
-      <PageHead title="Pipelines" sub="Pemetaan memakai ID dari BPS. Nama kolom boleh diubah; header asli BPS dan riwayat namanya tetap tersimpan." />
+      <PageHead title="Pipelines" sub="Pemetaan memakai ID kolom dari sumber. Nama kolom boleh diubah; header asli dan riwayat namanya tetap tersimpan." />
       <div className="row">
         <aside className="side card stack">
           <h2>Pipeline ({list.length})</h2>
@@ -67,8 +67,8 @@ export default function Pipelines() {
             <div className="card flush scroll-x">
               <table className="table" style={{ minWidth: 820 }}>
                 <thead><tr>
-                  <th scope="col" style={{ width: '14%' }}>ID asal BPS</th>
-                  <th scope="col" style={{ width: '22%' }}>Header asli BPS</th>
+                  <th scope="col" style={{ width: '14%' }}>ID di sumber</th>
+                  <th scope="col" style={{ width: '22%' }}>Header asli</th>
                   <th scope="col" style={{ width: '30%' }}>Nama di dataset</th>
                   <th scope="col" style={{ width: '34%' }}>Riwayat nama</th>
                 </tr></thead>

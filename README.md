@@ -1,6 +1,6 @@
 # IntelliCent
 
-One-stop place for evidence-based policy data: seri dari publikasi BPS dan agregat Data Sampel BPJS Kesehatan.
+One-stop place for evidence-based policy data, dihimpun dari berbagai sumber.
 
 IntelliCent © @ansyaku 2026
 
@@ -11,7 +11,7 @@ IntelliCent © @ansyaku 2026
 | **Explore** | Catalog, Explorer (filter dimensi, ringkasan lima serangkai, grafik, tabel), Collections | Publik |
 | **Analyze** | Gabung variabel, transformasi, korelasi (Pearson, Spearman, PRCC), ANOVA, OLS, FE/RE, ARMA/ARIMA | Publik |
 | **Create** | SQL Studio dengan kueri berversi, dataset turunan yang diperbarui otomatis | PIN pemilik |
-| **Wrangle** | Sources (tempel tautan BPS → pipeline), Pipelines (ganti nama header dengan riwayat), Review delta | PIN pemilik |
+| **Wrangle** | Sources (tempel tautan sumber → pipeline), Pipelines (ganti nama header dengan riwayat), Review delta | PIN pemilik |
 
 ## Menjalankan
 
@@ -34,7 +34,7 @@ Perintah ini menulis *hash* PIN (bukan PIN-nya) ke `src/config.js`.
 ## Alur data
 
 ```
-Sumber (BPS dinamis/statis, PDF, agregat BPJS)
+Sumber (API, tabel web, PDF, file, agregat data terbatas)
   → Pipeline → data/raw/ → data/staging/ → Review (Wrangle) → data/official/ + public/data/katalog.json
   → Explore · Analyze · Create
 ```
@@ -47,20 +47,20 @@ Sumber (BPS dinamis/statis, PDF, agregat BPJS)
 | `pipelines/` | Pipeline per sumber (YAML), berversi | Ya |
 | `queries/` | Kueri SQL tersimpan, berversi | Ya |
 | `public/data/` | Katalog dan collections yang dibaca situs | Ya |
-| `private/` | Data terbatas (mis. BPJS level individu) | **Tidak pernah** |
+| `private/` | Data terbatas (mis. data level individu) | **Tidak pernah** |
 
 ## Status 0.1 (kerangka)
 
 Sudah berfungsi:
 - Navigasi empat modul, login PIN, pilihan enam warna dasar (kontras teks otomatis).
-- Wrangle › Sources: mengenali jenis tautan BPS dan membuat pipeline.
-- Wrangle › Pipelines: ganti nama kolom; header asli BPS dan riwayat nama tetap tersimpan.
+- Wrangle › Sources: mengenali jenis tautan sumber dan membuat pipeline.
+- Wrangle › Pipelines: ganti nama kolom; header asli dan riwayat nama tetap tersimpan.
 - Create › SQL Studio: menyimpan kueri berversi beserta catatannya.
 
 Pipeline dan kueri sementara disimpan di browser (localStorage).
 
 Berikutnya:
-1. Server lokal kecil (Python) untuk menarik WebAPI BPS dan menulis `raw/`, `staging/`, `pipelines/`, `queries/`.
+1. Server lokal kecil (Python) untuk menarik data dari API sumber dan menulis `raw/`, `staging/`, `pipelines/`, `queries/`.
 2. DuckDB-WASM untuk Explorer, ringkasan statistik, dan SQL Studio.
 3. Diff staging vs resmi untuk halaman Review.
 4. Deploy ke GitHub Pages (`.github/workflows/deploy.yml`).

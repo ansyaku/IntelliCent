@@ -48,7 +48,7 @@ export default function Layout() {
       <footer className="footer">
         <div className="container">
           <span>IntelliCent © @ansyaku 2026</span>
-          <span>Data bersumber dari BPS dan agregat Data Sampel BPJS Kesehatan · versi 0.1 (kerangka)</span>
+          <span>Data dari berbagai sumber · versi 0.1 (kerangka)</span>
         </div>
       </footer>
     </div>

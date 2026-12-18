@@ -43,7 +43,7 @@ jadwal: ${jadwal}`;
 
   return (
     <div className="container page">
-      <PageHead title="Sources" sub="Tempel tautan tabel BPS sekali. Hasilnya disimpan sebagai pipeline, dan tarikan berikutnya berjalan otomatis." />
+      <PageHead title="Sources" sub="Tempel tautan sumber data sekali. Hasilnya disimpan sebagai pipeline, dan tarikan berikutnya berjalan otomatis." />
       <div className="card stack" style={{ gap: 14 }}>
         <label className="label" htmlFor="src" style={{ fontSize: 15, color: 'var(--ink)', fontWeight: 700 }}>Tautan sumber</label>
         <input id="src" className="input mono" style={{ height: 48 }} placeholder="https://www.bps.go.id/id/statistics-table/2/…  atau  https://webapi.bps.go.id/v1/api/…"
@@ -71,13 +71,13 @@ jadwal: ${jadwal}`;
             </label>
             <label className="label" style={{ flex: '1 1 200px' }}>Jadwal tarik ulang
               <select className="input" value={jadwal} onChange={(e) => setJadwal(e.target.value)}>
-                <option value="kalender_rilis_bps">Ikuti kalender rilis BPS</option>
+                <option value="kalender_rilis_bps">Ikuti kalender rilis sumber</option>
                 <option value="mingguan">Mingguan</option>
                 <option value="manual">Manual saja</option>
               </select>
             </label>
           </div>
-          <p className="small muted">Pemetaan kolom memakai ID dari BPS (vervar, turvar, …), bukan teks header. Nama kolom bisa diubah nanti di Pipelines tanpa memutus tarikan berikutnya.</p>
+          <p className="small muted">Pemetaan kolom memakai ID kolom dari sumber, bukan teks header. Nama kolom bisa diubah nanti di Pipelines tanpa memutus tarikan berikutnya.</p>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
             <button className="btn primary" onClick={save} disabled={!info || !dataset}>Simpan pipeline</button>
             {saved && <span role="status" className="small">Pipeline <code>{saved}</code> tersimpan. <Link to="/wrangle/pipelines">Buka Pipelines</Link></span>}

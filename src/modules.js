@@ -37,7 +37,7 @@ export const MODULES = [
     id: 'wrangle',
     name: 'Wrangle',
     tagline: 'Tarik, rapikan, dan review data sebelum resmi.',
-    desc: 'Tambah sumber BPS, pipeline transformasi dengan riwayat header, dan review delta.',
+    desc: 'Tambah sumber data, pipeline transformasi dengan riwayat header, dan review delta.',
     locked: true,
     pages: [
       { path: '/wrangle', name: 'Review' },
