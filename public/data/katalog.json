@@ -64,5 +64,16 @@
   "frekuensi": "Tahunan",
   "baris": 2899,
   "berkas": "data/official/WDI_LINGKUNGAN.parquet"
+ },
+ {
+  "kode": "WDI_ENERGI",
+  "judul": "WDI Energi",
+  "deskripsi": "Dihimpun dari: WDI · Energi dan listrik (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 7447,
+  "berkas": "data/official/WDI_ENERGI.parquet"
  }
 ]

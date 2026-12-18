@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:48",
+ "dibuat": "2026-12-18 22:50",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -142,8 +142,8 @@
   },
   {
    "dataset": "WDI_ENERGI",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -156,8 +156,8 @@
     "nilai"
    ],
    "baris_staging": 7447,
-   "baris_resmi": 0,
-   "baru": 7447,
+   "baris_resmi": 7447,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -172,80 +172,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "ARG",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 55.251264
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "AUS",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 62.490528
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "AUT",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 16.495748
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "BEL",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 24.726914
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "BRA",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 11.057295
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "CAN",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 21.709599
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "CHE",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 0.372404
-     },
-     {
-      "indikator": "Electricity production from oil, gas and coal sources (% of total)",
-      "kode_indikator": "EG.ELC.FOSL.ZS",
-      "negara": "DEU",
-      "satuan": "PT",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 40.900359
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
