@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:26",
+ "dibuat": "2026-12-18 22:46",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -105,8 +105,8 @@
   },
   {
    "dataset": "WDI_AIR",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -119,8 +119,8 @@
     "nilai"
    ],
    "baris_staging": 6118,
-   "baris_resmi": 0,
-   "baru": 6118,
+   "baris_resmi": 6118,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -135,80 +135,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "ARG",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 73.928004
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "AUS",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 66.885834
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "AUT",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 5.235691
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "BEL",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 0.852681
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "BRA",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 60.841919
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "BRN",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 5.76087
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "CAN",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 10.694194
-     },
-     {
-      "indikator": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",
-      "kode_indikator": "ER.H2O.FWAG.ZS",
-      "negara": "CHE",
-      "satuan": "PT_FRSH_WAT_WTDRL",
-      "frekuensi": "A",
-      "periode": "2022",
-      "nilai": 9.239381
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

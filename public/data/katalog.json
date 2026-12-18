@@ -20,5 +20,16 @@
   "frekuensi": "Harian",
   "baris": 2745,
   "berkas": "data/official/SUKU_BUNGA_KEBIJAKAN.parquet"
+ },
+ {
+  "kode": "WDI_AIR",
+  "judul": "WDI AIR",
+  "deskripsi": "Dihimpun dari: WDI · Sumber daya air (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 6118,
+  "berkas": "data/official/WDI_AIR.parquet"
  }
 ]
