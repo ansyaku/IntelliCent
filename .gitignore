@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+
+# Data mentah & staging tidak masuk git (bisa berisi data terbatas)
+data/raw/*
+data/staging/*
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+
+# Data privat (mis. BPJS level individu) tidak boleh masuk repo
+private/
+*.dta
+*.sav
