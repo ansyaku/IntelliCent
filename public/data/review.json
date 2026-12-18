@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 19:49",
+ "dibuat": "2026-12-18 19:50",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -71,8 +71,8 @@
   },
   {
    "dataset": "SUKU_BUNGA_KEBIJAKAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "negara",
     "frekuensi",
@@ -82,8 +82,8 @@
     "nilai"
    ],
    "baris_staging": 2745,
-   "baris_resmi": 0,
-   "baru": 2745,
+   "baris_resmi": 2745,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -98,56 +98,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-18",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-17",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-16",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-15",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-12",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-11",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-10",
-      "nilai": 6.5
-     },
-     {
-      "negara": "ID",
-      "frekuensi": "D",
-      "periode": "2016-08-09",
-      "nilai": 6.5
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

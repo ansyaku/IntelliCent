@@ -9,5 +9,16 @@
   "frekuensi": "Bulanan",
   "baris": 17681,
   "berkas": "data/official/KURS_USD.parquet"
+ },
+ {
+  "kode": "SUKU_BUNGA_KEBIJAKAN",
+  "judul": "Suku Bunga Kebijakan",
+  "deskripsi": "Dihimpun dari: BI-Rate; BI Rate lama 2005-2016 (BIS).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "BIS",
+  "frekuensi": "Harian",
+  "baris": 2745,
+  "berkas": "data/official/SUKU_BUNGA_KEBIJAKAN.parquet"
  }
 ]
