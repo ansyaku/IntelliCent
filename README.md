@@ -41,7 +41,7 @@ npm run set-color -- 1A4C59
 
 ```
 Sumber (API, tabel web, PDF, file, agregat data terbatas)
-  → Pipeline → data/raw/ → data/staging/ → Review (Wrangle) → data/official/ + public/data/katalog.json
+  → Pipeline → data/raw/ → data/staging/ → Review (Wrangle) → public/data/official/ + public/data/katalog.json
   → Explore · Analyze · Create
 ```
 
@@ -49,7 +49,7 @@ Sumber (API, tabel web, PDF, file, agregat data terbatas)
 | --- | --- | --- |
 | `data/raw/` | Jawaban sumber apa adanya, per tanggal tarik | Tidak |
 | `data/staging/<DATASET>/<pipeline>.parquet` | Hasil penarik, Parquet format panjang (sumber publik) | Ya |
-| `data/official/` | Parquet berversi yang sudah di-merge | Ya |
+| `public/data/official/` | Parquet resmi yang sudah disetujui; ikut terbit dan dibaca Explorer (DuckDB-WASM) | Ya |
 | `pipelines/` | Pipeline per sumber (YAML), berversi | Ya |
 | `queries/` | Kueri SQL tersimpan, berversi | Ya |
 | `public/data/` | Katalog dan collections yang dibaca situs | Ya |

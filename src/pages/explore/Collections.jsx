@@ -6,7 +6,7 @@ export default function Collections() {
   const { authed } = useAuth();
   const [cols, setCols] = useState(null);
   useEffect(() => {
-    fetch('./data/collections.json').then((r) => r.json()).then(setCols).catch(() => setCols([]));
+    fetch('./data/collections.json', { cache: 'no-store' }).then((r) => r.json()).then(setCols).catch(() => setCols([]));
   }, []);
 
   return (

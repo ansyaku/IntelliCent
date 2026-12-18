@@ -13,7 +13,7 @@ const LAYERS = [
   ['Raw', 'Jawaban sumber apa adanya, per tanggal tarik', 'data/raw/'],
   ['Staging', 'Hasil pipeline: Parquet format panjang, belum resmi', 'data/staging/'],
   ['Review', 'Dibandingkan dengan versi resmi per kunci dan periode', 'halaman ini'],
-  ['Official', 'Parquet berversi + katalog, dipakai Explore dan Analyze', 'data/official/'],
+  ['Official', 'Parquet berversi + katalog, dipakai Explore dan Analyze', 'public/data/official/'],
 ];
 
 const nf = new Intl.NumberFormat('id-ID', { maximumFractionDigits: 6 });
@@ -111,7 +111,7 @@ function KartuDataset({ r }) {
       {perlu && (
         <p className="small muted" style={{ margin: 0 }}>
           Menyetujui: buka tombol di atas → <b>Run workflow</b> → isi dataset <code>{r.dataset}</code> → <b>Run</b>.
-          Staging disalin ke <code>data/official/{r.dataset}.parquet</code>, katalog diperbarui, dan situs dibangun ulang (±2 menit).
+          Staging disalin ke <code>public/data/official/{r.dataset}.parquet</code>, katalog diperbarui, dan situs dibangun ulang (±2 menit).
           Dari laptop: <code>python3 scripts/setujui.py {r.dataset}</code>.
         </p>
       )}

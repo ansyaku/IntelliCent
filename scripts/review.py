@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bandingkan data/staging dengan data/official per dataset; tulis public/data/review.json.
+"""Bandingkan data/staging dengan public/data/official per dataset; tulis public/data/review.json.
 
 Kunci baris = kolom teks (dimensi + periode), kecuali pipeline dan penerbit.
 Nilai       = kolom angka (DOUBLE). Kolom tanggal dan ditarik_pada tidak dibandingkan.
@@ -26,7 +26,7 @@ def src_staging(ds):
 
 
 def official_path(ds):
-    return os.path.join(ROOT, 'data', 'official', f'{ds}.parquet')
+    return os.path.join(ROOT, 'public', 'data', 'official', f'{ds}.parquet')
 
 
 def kolom(ds):

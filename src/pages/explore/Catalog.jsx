@@ -16,7 +16,7 @@ export default function Catalog() {
   const [sort, setSort] = useState('rilis');
 
   useEffect(() => {
-    fetch('./data/katalog.json').then((r) => r.json()).then(setItems).catch(() => setItems([]));
+    fetch('./data/katalog.json', { cache: 'no-store' }).then((r) => r.json()).then(setItems).catch(() => setItems([]));
   }, []);
 
   const shown = useMemo(() => {

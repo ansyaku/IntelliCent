@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Setujui dataset: salin data/staging/<DATASET>/*.parquet menjadi data/official/<DATASET>.parquet,
+"""Setujui dataset: salin data/staging/<DATASET>/*.parquet menjadi public/data/official/<DATASET>.parquet
+(ikut terbit ke situs, dibaca Explorer lewat DuckDB-WASM),
 catat di public/data/katalog.json, lalu perbarui public/data/review.json.
 
   python3 scripts/setujui.py KURS_USD [DATASET ...]
@@ -35,8 +36,8 @@ def setujui(ds):
     if not glob.glob(src):
         print(f'✗  {ds}: tidak ada di data/staging/')
         return False
-    os.makedirs(os.path.join(ROOT, 'data', 'official'), exist_ok=True)
-    tujuan = os.path.join(ROOT, 'data', 'official', f'{ds}.parquet')
+    os.makedirs(os.path.join(ROOT, 'public', 'data', 'official'), exist_ok=True)
+    tujuan = os.path.join(ROOT, 'public', 'data', 'official', f'{ds}.parquet')
     desc = [d['column_name'] for d in duck.rows(f'DESCRIBE SELECT * FROM read_parquet({s(src)}, union_by_name = true)')]
     urut = ', '.join(c for c in ['pipeline', 'mata_uang', 'negara', 'frekuensi', 'periode'] if c in desc) or '1'
     duck.run(f"""COPY (SELECT * FROM read_parquet({s(src)}, union_by_name = true) ORDER BY {urut})
