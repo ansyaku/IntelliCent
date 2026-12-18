@@ -2,11 +2,11 @@ node_modules/
 dist/
 .DS_Store
 
-# Data mentah & staging tidak masuk git (bisa berisi data terbatas)
+# Data mentah tidak masuk git (jawaban sumber apa adanya, bisa besar).
+# data/staging/ masuk git: Parquet hasil penarik dari sumber publik (BPS, BIS, BI).
+# Data terbatas tidak pernah lewat penarik ini; tempatnya di private/.
 data/raw/*
-data/staging/*
 !data/raw/.gitkeep
-!data/staging/.gitkeep
 
 # Data privat (mis. BPJS level individu) tidak boleh masuk repo
 private/

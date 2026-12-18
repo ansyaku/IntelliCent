@@ -1,0 +1,16 @@
+id: bi_rate_lama_2005_2016_bis
+judul: "BI Rate lama 2005-2016 (BIS)"
+versi: 1
+sumber:
+  jenis: "BIS SDMX · Suku bunga kebijakan bank sentral"
+  penerbit: "BIS"
+  url: "https://stats.bis.org/api/v1/data/WS_CBPOL/D.ID/all?format=csv&startPeriod=2005-01-01&endPeriod=2016-08-18"
+  domain: "ID"
+target:
+  dataset: SUKU_BUNGA_KEBIJAKAN
+kolom:
+  "REF_AREA": negara
+  "FREQ": frekuensi
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: mingguan

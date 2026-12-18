@@ -1,0 +1,44 @@
+name: Tarik data sumber
+
+# Menjalankan scripts/tarik.py untuk semua pipeline di pipelines/ (kecuali jadwal: manual),
+# lalu meng-commit Parquet hasilnya di data/staging/ ke repo.
+on:
+  schedule:
+    - cron: '0 1 * * 1'   # tiap Senin 08:00 WIB
+  workflow_dispatch:
+    inputs:
+      pipeline:
+        description: 'ID pipeline (kosongkan untuk semua)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tarik
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install duckdb
+      - name: Tarik
+        id: tarik
+        continue-on-error: true   # satu sumber gagal (mis. firewall BI) tidak membatalkan yang lain
+        run: python scripts/tarik.py ${{ github.event.inputs.pipeline }}
+      - name: Commit hasil
+        run: |
+          git config user.name  "intellicent-bot"
+          git config user.email "intellicent-bot@users.noreply.github.com"
+          git add data/staging
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; exit 0; fi
+          git commit -m "Tarik data $(TZ=Asia/Jakarta date +%Y-%m-%d)"
+          git push
+      - if: steps.tarik.outcome == 'failure'
+        run: echo "::warning::Sebagian pipeline gagal ditarik; lihat log langkah Tarik." && exit 1

@@ -48,12 +48,30 @@ Sumber (API, tabel web, PDF, file, agregat data terbatas)
 | Folder | Isi | Masuk git |
 | --- | --- | --- |
 | `data/raw/` | Jawaban sumber apa adanya, per tanggal tarik | Tidak |
-| `data/staging/` | Hasil pipeline, Parquet format panjang | Tidak |
+| `data/staging/<DATASET>/<pipeline>.parquet` | Hasil penarik, Parquet format panjang (sumber publik) | Ya |
 | `data/official/` | Parquet berversi yang sudah di-merge | Ya |
 | `pipelines/` | Pipeline per sumber (YAML), berversi | Ya |
 | `queries/` | Kueri SQL tersimpan, berversi | Ya |
 | `public/data/` | Katalog dan collections yang dibaca situs | Ya |
 | `private/` | Data terbatas (mis. data level individu) | **Tidak pernah** |
+
+## Menarik data
+
+Setiap sumber punya file `pipelines/<id>.yaml` (dibuat di Wrangle › Sources, tombol **Unduh YAML**).
+Penarik membaca folder itu, mengunduh sumbernya dengan curl, lalu menulis Parquet lewat DuckDB:
+
+```bash
+npm run tarik                       # semua pipeline kecuali jadwal: manual
+python3 scripts/tarik.py bi_rate    # pipeline tertentu
+```
+
+Hasil: `data/raw/<id>/<tanggal>.*` (tidak masuk git) dan `data/staging/<DATASET>/<id>.parquet` (masuk git).
+Satu dataset boleh diisi beberapa pipeline; baca sekaligus dengan
+`SELECT * FROM read_parquet('data/staging/KURS_USD/*.parquet', union_by_name = true)`.
+
+Penarik yang tersedia: BIS SDMX (`stats.bis.org/api/...`) dan BI-Rate (`bi.go.id`).
+Jenis lain dilewati dengan pesan. GitHub Actions (`.github/workflows/tarik.yml`) menjalankannya
+tiap Senin 08:00 WIB dan bisa dipicu manual dari tab Actions; hasilnya di-commit otomatis.
 
 ## Status 0.1 (kerangka)
 

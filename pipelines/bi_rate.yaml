@@ -1,0 +1,13 @@
+id: bi_rate
+judul: "BI-Rate"
+versi: 1
+sumber:
+  jenis: "BI-Rate (halaman BI)"
+  penerbit: "Bank Indonesia"
+  url: "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx"
+target:
+  dataset: SUKU_BUNGA_KEBIJAKAN
+kolom:
+  "chart[0]": periode
+  "chart[1]": nilai
+jadwal: manual

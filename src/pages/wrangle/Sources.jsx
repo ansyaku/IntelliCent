@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { PageHead } from '../../components/ui.jsx';
 import { detectSource, slug } from '../../lib/sources.js';
 import { pipelines } from '../../lib/store.js';
+import { downloadYaml, toYaml } from '../../lib/pipelineYaml.js';
 
 // Kolom default datang dari jenis sumber (lib/sources.js). Untuk sumber tanpa
 // kolom default (file tabel, PDF), kolom diisi setelah pratinjau raw tersedia.
@@ -23,18 +24,12 @@ export default function Sources() {
     if (j) setJadwal(j);
   };
 
-  const yaml = `id: ${id}
-sumber:
-  jenis: ${info ? slug(info.jenis) : '…'}${info?.penerbit ? `\n  penerbit: ${info.penerbit}` : ''}
-  url: "${url || '…'}"${info?.domain ? `\n  domain: ${info.domain}` : ''}
-target:
-  dataset: ${dataset || '…'}
-kolom:${kolom.length ? '\n' + kolom.map((c) => `  ${c.asal_id}: ${c.nama}`).join('\n') : ' []  # diisi setelah pratinjau raw'}
-jadwal: ${jadwal}`;
+  const draft = { id, judul: judul || id, url, dataset, jadwal, info, versi: 1, kolom };
+  const yaml = toYaml(draft);
 
   const save = () => {
     pipelines.save({
-      id, judul: judul || id, url, dataset, jadwal, info, versi: 1,
+      ...draft,
       kolom: kolom.map((c) => ({ ...c, riwayat: [] })),
       log: [{ at: new Date().toISOString(), oleh: 'pemilik', isi: 'Pipeline dibuat' }],
     });
@@ -78,7 +73,10 @@ jadwal: ${jadwal}`;
           <p className="small muted">Pemetaan kolom memakai ID kolom dari sumber, bukan teks header. Nama kolom bisa diubah nanti di Pipelines tanpa memutus tarikan berikutnya.</p>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
             <button className="btn primary" onClick={save} disabled={!info || !dataset}>Simpan pipeline</button>
-            {saved && <span role="status" className="small">Pipeline <code>{saved}</code> tersimpan. <Link to="/wrangle/pipelines">Buka Pipelines</Link></span>}
+            {saved && <>
+              <button className="btn" onClick={() => downloadYaml(pipelines.all().find((x) => x.id === saved))}>Unduh YAML</button>
+              <span role="status" className="small">Pipeline <code>{saved}</code> tersimpan di browser. Taruh YAML-nya di folder <code>pipelines/</code> repo supaya ikut ditarik. <Link to="/wrangle/pipelines">Buka Pipelines</Link></span>
+            </>}
           </div>
         </section>
         <aside className="side" style={{ maxWidth: 440, flexBasis: 360 }}>

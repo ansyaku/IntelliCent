@@ -1,0 +1,18 @@
+id: kurs_asia_tenggara_terhadap_usd_bis
+judul: "Kurs Asia Tenggara terhadap USD (BIS)"
+versi: 1
+sumber:
+  jenis: "BIS SDMX · Kurs terhadap USD"
+  penerbit: "BIS"
+  url: "https://stats.bis.org/api/v1/data/WS_XRU/M.ID+MY+SG+TH+PH+VN+BN+KH+LA+MM..A/all?format=csv"
+  domain: "ID, MY, SG, TH, PH, VN, BN, KH, LA, MM"
+target:
+  dataset: KURS_USD
+kolom:
+  "CURRENCY": mata_uang
+  "REF_AREA": negara
+  "FREQ": frekuensi
+  "COLLECTION": jenis
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: mingguan

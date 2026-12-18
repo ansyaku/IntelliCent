@@ -2,8 +2,9 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Empty, PageHead } from '../../components/ui.jsx';
 import { fmtDate, pipelines } from '../../lib/store.js';
+import { downloadYaml } from '../../lib/pipelineYaml.js';
 
-// Ganti nama kolom: header asli BPS tidak pernah berubah; setiap perubahan
+// Ganti nama kolom: header asli sumber tidak pernah berubah; setiap perubahan
 // nama dicatat di riwayat kolom dan log pipeline, dan versi pipeline naik.
 function rename(pipeline, asalId, baru) {
   const kolom = pipeline.kolom.map((c) => {
@@ -62,6 +63,10 @@ export default function Pipelines() {
               <h2>{r.judul}</h2>
               <div className="small muted" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
                 <span>{r.info?.jenis}</span><span>→ {r.dataset}</span><span className="chip brand">pipeline v{r.versi}</span>
+              </div>
+              <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+                <button className="btn" onClick={() => downloadYaml(r)}>Unduh YAML</button>
+                <span className="small muted">Simpan sebagai <code>pipelines/{r.id}.yaml</code> di repo. Penarik (<code>npm run tarik</code> atau jadwal GitHub Actions) membaca folder itu.</span>
               </div>
             </div>
             <div className="card flush scroll-x">

@@ -1,0 +1,18 @@
+id: kurs_timur_tengah_terhadap_usd_bis
+judul: "Kurs Timur Tengah terhadap USD (BIS)"
+versi: 1
+sumber:
+  jenis: "BIS SDMX · Kurs terhadap USD"
+  penerbit: "BIS"
+  url: "https://stats.bis.org/api/v1/data/WS_XRU/M.KW+AE+SA..A/all?format=csv"
+  domain: "KW, AE, SA"
+target:
+  dataset: KURS_USD
+kolom:
+  "CURRENCY": mata_uang
+  "REF_AREA": negara
+  "FREQ": frekuensi
+  "COLLECTION": jenis
+  "TIME_PERIOD": periode
+  "OBS_VALUE": nilai
+jadwal: mingguan

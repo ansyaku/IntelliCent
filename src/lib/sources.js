@@ -45,7 +45,7 @@ const BI = [
     jenis: 'BI-Rate (halaman BI)', otomatis: 'Penuh', id: 'bi-rate', jadwal: 'bulanan',
     catatan: 'Seluruh riwayat sejak Apr 2016 ada di data grafik halaman (HiddenFieldChartData). Tarik dengan curl: firewall BI memutus koneksi dari Python. Riwayat 2005–2016 (BI Rate lama) ada di BIS WS_CBPOL.',
     kolom: [
-      k('chart[0]', 'Tanggal (epoch ms)', 'tanggal', 'Waktu'),
+      k('chart[0]', 'Tanggal rapat', 'periode', 'Waktu'),
       k('chart[1]', 'BI-Rate', 'nilai', 'Nilai'),
     ],
   },
