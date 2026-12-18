@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:51",
+ "dibuat": "2026-12-18 22:54",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -474,8 +474,8 @@
   },
   {
    "dataset": "WDI_PERBANKAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -488,8 +488,8 @@
     "nilai"
    ],
    "baris_staging": 5343,
-   "baris_resmi": 0,
-   "baru": 5343,
+   "baris_resmi": 5343,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -504,80 +504,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "AUS",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 113.866834
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "AUT",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 36.437549
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "BRA",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 38.22224
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "CAN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 199.199604
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "CHE",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 240.942563
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "CHN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 79.540605
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "DEU",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 57.388157
-     },
-     {
-      "indikator": "Market capitalization of listed domestic companies (% of GDP)",
-      "kode_indikator": "CM.MKT.LCAP.GD.ZS",
-      "negara": "IDN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 65.686099
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

@@ -97,5 +97,16 @@
   "frekuensi": "Tahunan",
   "baris": 15421,
   "berkas": "data/official/WDI_HARGA_MONETER.parquet"
+ },
+ {
+  "kode": "WDI_PERBANKAN",
+  "judul": "WDI Perbankan",
+  "deskripsi": "Dihimpun dari: WDI · Perbankan dan pasar keuangan (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 5343,
+  "berkas": "data/official/WDI_PERBANKAN.parquet"
  }
 ]
