@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 01:02",
+ "dibuat": "2026-12-19 01:08",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -345,6 +345,98 @@
    ],
    "contoh": {
     "baru": [],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "PENUMPANG_UDARA_INTERNASIONAL_BANDARA",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "bandara",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 2172,
+   "baris_resmi": 0,
+   "baru": 2172,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "penumpang_udara_internasional_bandara_bps",
+     "penerbit": "BPS",
+     "baris": 2172,
+     "periode_awal": "2017",
+     "periode_akhir": "2026-10",
+     "ditarik_pada": "2026-12-19 01:05"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Keberangkatan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 133503.0
+     },
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Kedatangan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 128092.0
+     },
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Transit",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 296.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Keberangkatan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 98376.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Kedatangan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 91527.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Keberangkatan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 85634.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Kedatangan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 94134.0
+     },
+     {
+      "bandara": "Ngurah Rai-Bali",
+      "kategori": "Keberangkatan",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 706424.0
+     }
+    ],
     "direvisi": [],
     "hilang": []
    }
