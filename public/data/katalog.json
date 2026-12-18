@@ -119,5 +119,16 @@
   "frekuensi": "Tahunan",
   "baris": 16526,
   "berkas": "data/official/WDI_KEUANGAN_INTERNASIONAL.parquet"
+ },
+ {
+  "kode": "WDI_PERDAGANGAN",
+  "judul": "WDI Perdagangan",
+  "deskripsi": "Dihimpun dari: WDI · Perdagangan internasional (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 44899,
+  "berkas": "data/official/WDI_PERDAGANGAN.parquet"
  }
 ]

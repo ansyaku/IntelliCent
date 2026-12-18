@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:54",
+ "dibuat": "2026-12-18 22:55",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -438,8 +438,8 @@
   },
   {
    "dataset": "WDI_PERDAGANGAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -452,8 +452,8 @@
     "nilai"
    ],
    "baris_staging": 44899,
-   "baris_resmi": 0,
-   "baru": 44899,
+   "baris_resmi": 44899,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -468,80 +468,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "ARG",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 106260393150.75035
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "AUS",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 418055624770.64636
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "AUT",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 316981385994.88544
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "BEL",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 547364961669.411
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "BRA",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 406298241937.14087
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "BRN",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 10758583397.048475
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "CAN",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 726879970410.2567
-     },
-     {
-      "indikator": "Exports of goods and services (current US$)",
-      "kode_indikator": "NE.EXP.GNFS.CD",
-      "negara": "CHE",
-      "satuan": "USD",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 814503715316.4463
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
