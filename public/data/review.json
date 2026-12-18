@@ -290,8 +290,8 @@
   },
   {
    "dataset": "WDI_KEUANGAN_INTERNASIONAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -304,8 +304,8 @@
     "nilai"
    ],
    "baris_staging": 16526,
-   "baris_resmi": 0,
-   "baru": 16526,
+   "baris_resmi": 16526,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -320,80 +320,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "ARG",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 0.401601
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "AUS",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": -0.375362
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "AUT",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": -1.046954
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "BEL",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": -2.662396
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "BRA",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 1.32354
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "BRN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": -0.634807
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "CAN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 2.453903
-     },
-     {
-      "indikator": "Foreign direct investment, net outflows (% of GDP)",
-      "kode_indikator": "BM.KLT.DINV.WD.GD.ZS",
-      "negara": "CHE",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 3.096137
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

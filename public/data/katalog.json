@@ -108,5 +108,16 @@
   "frekuensi": "Tahunan",
   "baris": 5343,
   "berkas": "data/official/WDI_PERBANKAN.parquet"
+ },
+ {
+  "kode": "WDI_KEUANGAN_INTERNASIONAL",
+  "judul": "WDI Keuangan Internasional",
+  "deskripsi": "Dihimpun dari: WDI · Keuangan internasional (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 16526,
+  "berkas": "data/official/WDI_KEUANGAN_INTERNASIONAL.parquet"
  }
 ]
