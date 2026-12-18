@@ -75,5 +75,16 @@
   "frekuensi": "Tahunan",
   "baris": 7447,
   "berkas": "data/official/WDI_ENERGI.parquet"
+ },
+ {
+  "kode": "WDI_NERACA_NASIONAL",
+  "judul": "WDI Neraca Nasional",
+  "deskripsi": "Dihimpun dari: WDI · Neraca nasional (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 45196,
+  "berkas": "data/official/WDI_NERACA_NASIONAL.parquet"
  }
 ]

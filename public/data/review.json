@@ -510,8 +510,8 @@
   },
   {
    "dataset": "WDI_NERACA_NASIONAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -524,8 +524,8 @@
     "nilai"
    ],
    "baris_staging": 45196,
-   "baris_resmi": 0,
-   "baru": 45196,
+   "baris_resmi": 45196,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -540,80 +540,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "ARG",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 96272579400.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "AUS",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 622167000000.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "AUT",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 93380806000.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "BEL",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 127738700000.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "BRA",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 861476941400.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "BRN",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 4366197674.719721
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "CAN",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 596242905000.0
-     },
-     {
-      "indikator": "General government final consumption expenditure (constant LCU)",
-      "kode_indikator": "NE.CON.GOVT.KN",
-      "negara": "CHE",
-      "satuan": "XDC_K",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 93190386000.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
