@@ -1,0 +1,18 @@
+id: bongkar_muat_udara_luar_negeri_bps
+judul: "Bongkar Muat Barang Angkutan Udara Luar Negeri di 4 Bandara Utama (BPS)"
+versi: 1
+sumber:
+  jenis: "Tabel dinamis (WebAPI)"
+  penerbit: "BPS"
+  url: "https://webapi.bps.go.id/v1/api/list/model/data/lang/ind/domain/0000/var/2352/th/126/key/WebAPI_KEY"
+  domain: "0000"
+target:
+  dataset: BONGKAR_MUAT_UDARA_LUAR_NEGERI
+kolom:
+  "vervar": bandara
+  "turvar": kategori
+  "frekuensi": frekuensi
+  "tahun+turtahun": periode
+  "datacontent": nilai
+jadwal: bulanan
+keterangan: "Ditemukan saat penarikan 18 Des 2026: untuk Soekarno Hatta-Jakarta tahun 2024, jumlah 12 bulan barang yang dibongkar adalah 183.383 ton, sedangkan angka Tahunan dari BPS 163.666 ton (selisih ±19.700 ton); Ngurah Rai-Bali selisih 1 ton. Ini berasal dari sumber, bukan dari proses tarik: di setiap bulan, TOTAL sama dengan jumlah semua bandara, dan tabel bongkar muat lainnya cocok sempurna. Untuk analisis, pakai data bulanan; konfirmasi ke BPS bila angka tahunan diperlukan."

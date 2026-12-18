@@ -1,0 +1,17 @@
+id: bongkar_muat_udara_dalam_negeri_bps
+judul: "Bongkar Muat Barang Angkutan Udara Dalam Negeri di 5 Bandara Utama (BPS)"
+versi: 1
+sumber:
+  jenis: "Tabel dinamis (WebAPI)"
+  penerbit: "BPS"
+  url: "https://webapi.bps.go.id/v1/api/list/model/data/lang/ind/domain/0000/var/2351/th/126/key/WebAPI_KEY"
+  domain: "0000"
+target:
+  dataset: BONGKAR_MUAT_UDARA_DALAM_NEGERI
+kolom:
+  "vervar": bandara
+  "turvar": kategori
+  "frekuensi": frekuensi
+  "tahun+turtahun": periode
+  "datacontent": nilai
+jadwal: bulanan

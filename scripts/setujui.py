@@ -19,15 +19,22 @@ from duck import s  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIB = dt.timezone(dt.timedelta(hours=7))
+SINGKATAN = {'USD', 'IDR', 'WDI', 'BI', 'BPS', 'BIS', 'PDB', 'LU', 'ASEAN', 'G20'}
 
 
-def judul_pipelines(ds):
+def pipelines_untuk(ds):
+    """Pipeline yang mengisi dataset ini: judul, keterangan (ditulis di YAML), satuan & catatan sumber (meta)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from tarik import baca_pipeline
     out = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'pipelines', '*.yaml'))):
-        t = open(f, encoding='utf-8').read()
-        if re.search(rf'^\s+dataset:\s*{re.escape(ds)}\s*$', t, re.M):
-            m = re.search(r'^judul:\s*"?(.*?)"?\s*$', t, re.M)
-            out.append(m.group(1) if m else os.path.basename(f))
+        p = baca_pipeline(f)
+        if (p.get('target') or {}).get('dataset') != ds:
+            continue
+        pid = p.get('id') or os.path.splitext(os.path.basename(f))[0]
+        meta_path = os.path.join(ROOT, 'data', 'staging', ds, f'{pid}.meta.json')
+        meta = json.load(open(meta_path, encoding='utf-8')) if os.path.exists(meta_path) else {}
+        out.append({'pipeline': pid, 'judul': p.get('judul') or pid, 'keterangan': p.get('keterangan', ''), **meta})
     return out
 
 
@@ -51,18 +58,27 @@ def setujui(ds):
     kat_path = os.path.join(ROOT, 'public', 'data', 'katalog.json')
     katalog = json.load(open(kat_path, encoding='utf-8')) if os.path.exists(kat_path) else []
     lama = next((d for d in katalog if d.get('kode') == ds), None)
-    judul = judul_pipelines(ds)
+    pl = pipelines_untuk(ds)
+    judul = [x['judul'] for x in pl]
+    satuan = sorted({x['satuan'] for x in pl if x.get('satuan')})
     entri = {
         'kode': ds,
-        'judul': lama['judul'] if lama else ' '.join(w if len(w) <= 3 else w.title() for w in ds.split('_')),
+        'judul': lama['judul'] if lama else ' '.join(w if w in SINGKATAN else w.title() for w in ds.split('_')),
         'deskripsi': lama['deskripsi'] if lama else 'Dihimpun dari: ' + '; '.join(judul) + '.',
         'versi': (lama or {}).get('versi', 0) + 1,
         'rilis': dt.datetime.now(WIB).strftime('%Y-%m-%d'),
         'sumber': info['sumber'],
-        'frekuensi': {'M': 'Bulanan', 'D': 'Harian', 'Q': 'Kuartalan', 'A': 'Tahunan'}.get(info['frek'], info['frek'] or ''),
+        'frekuensi': {'M': 'Bulanan', 'D': 'Harian', 'Q': 'Kuartalan', 'A': 'Tahunan'}.get(info['frek'], (info['frek'] or '').replace(',', ', ')),
         'baris': info['baris'],
         'berkas': f'data/official/{ds}.parquet',
     }
+    if satuan:
+        entri['satuan'] = ', '.join(satuan)
+    # Keterangan data selalu diambil ulang dari pipeline (bukan disalin dari versi lama).
+    ket = [{k: x[k] for k in ('judul', 'keterangan', 'catatan_sumber', 'diperbarui_sumber') if x.get(k)}
+           for x in pl if x.get('keterangan') or x.get('catatan_sumber')]
+    if ket:
+        entri['keterangan'] = ket
     katalog = [d for d in katalog if d.get('kode') != ds] + [entri]
     with open(kat_path, 'w', encoding='utf-8') as f:
         json.dump(katalog, f, ensure_ascii=False, indent=1)

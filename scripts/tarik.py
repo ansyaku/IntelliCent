@@ -67,9 +67,16 @@ jalankan_sql, sql_str, sql_id = duck.run, duck.s, duck.ident
 
 # ---------- Unduh ----------
 
+def sensor(teks):
+    """Sembunyikan API key di URL/pesan sebelum dicetak."""
+    return re.sub(r'(/key/)[^/?&\s\']+', r'\1***', str(teks))
+
+
 def curl(url, tujuan):
-    subprocess.run(['curl', '-sSL', '--fail', '--retry', '2', '--max-time', '300',
-                    '-A', UA, '-o', tujuan, url], check=True)
+    r = subprocess.run(['curl', '-sSL', '--fail', '--retry', '2', '--max-time', '300',
+                        '-A', UA, '-o', tujuan, url], capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError(f'Unduhan gagal (curl {r.returncode}: {r.stderr.strip()}) untuk {sensor(url)}')
 
 
 def tarik_bis(p, raw_dir, stamp):
@@ -143,11 +150,101 @@ def tarik_data360(p, raw_dir, stamp):
     return raw
 
 
+def kunci_bps():
+    """API key WebAPI BPS: variabel lingkungan BPS_API_KEY (GitHub secret) atau berkas ~/.bps_key. Tidak pernah ditulis ke repo."""
+    k = os.environ.get('BPS_API_KEY', '').strip()
+    if not k and os.path.exists(os.path.expanduser('~/.bps_key')):
+        k = re.sub(r'\s+', '', open(os.path.expanduser('~/.bps_key'), encoding='utf-8').read())
+    if not k:
+        raise RuntimeError('API key BPS belum ada: isi secret BPS_API_KEY (GitHub) atau berkas ~/.bps_key (lokal).')
+    return k
+
+
+def _bps_json(url, tujuan):
+    curl(url, tujuan)
+    d = json.load(open(tujuan, encoding='utf-8'))
+    if d.get('status') != 'OK':
+        raise RuntimeError(f"WebAPI BPS menolak: {d.get('message') or d.get('status')}")
+    return d
+
+
+def tarik_bps(p, raw_dir, stamp):
+    """WebAPI BPS, tabel dinamis: ambil daftar tahun, tarik semua tahun, bongkar datacontent ke CSV panjang.
+
+    Kunci datacontent = vervar + var + turvar + tahun + turtahun (kode digabung sebagai teks).
+    Isian th/... di tautan diabaikan; yang ditarik selalu semua tahun yang tersedia.
+    """
+    import csv
+    url = p['sumber']['url']
+    m = re.search(r'/domain/(\d+)/var/(\d+)', url)
+    if not m:
+        raise RuntimeError('Tautan WebAPI BPS harus memuat /domain/<kode>/var/<kode>.')
+    domain, var = m.groups()
+    lang = (re.search(r'/lang/(\w+)', url) or [None, 'ind'])[1]
+    key = kunci_bps()
+    base = f'https://webapi.bps.go.id/v1/api/list/model/{{model}}/lang/{lang}/domain/{domain}/var/{var}'
+    tmp = os.path.join(raw_dir, f'{stamp}.tmp.json')
+    try:
+        tahun, hal = [], 1
+        while True:
+            d = _bps_json(base.format(model='th') + f'/page/{hal}/key/{key}', tmp)
+            info, isi = d['data'][0], d['data'][1]
+            tahun += [str(x['th_id']) for x in isi]
+            if hal >= info.get('pages', 1):
+                break
+            hal += 1
+        tahun = sorted(set(tahun), key=int)
+        hasil = []
+        for i in range(0, len(tahun), 3):  # paling banyak 3 tahun per permintaan (lebih dari itu ditolak 400)
+            d = _bps_json(base.format(model='data') + f"/th/{';'.join(tahun[i:i + 3])}/key/{key}", tmp)
+            hasil.append(d)
+            json.dump({k: v for k, v in d.items()}, open(os.path.join(raw_dir, f'{stamp}.{i // 3}.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+    v0 = ((hasil[-1].get('var') or [{}])[0]) if hasil else {}
+    catatan = re.sub(r'\s*\n\s*', '\n', html.unescape(re.sub(r'<br\s*/?>|</p>', '\n', v0.get('note') or '')))
+    catatan = re.sub(r'<[^>]+>', '', catatan).strip()
+    p['_meta'] = {'satuan': v0.get('unit') or '', 'catatan_sumber': catatan,
+                  'diperbarui_sumber': hasil[-1].get('last_update', '') if hasil else ''}
+    raw = os.path.join(raw_dir, f'{stamp}.csv')
+    baris = {}
+    for d in hasil:
+        dc = d.get('datacontent') or {}
+        vv = d.get('vervar') or [{'val': 0, 'label': ''}]
+        tv = d.get('turvar') or [{'val': 0, 'label': ''}]
+        th = d.get('tahun') or []
+        tt = d.get('turtahun') or [{'val': 0, 'label': ''}]
+        bulanan = any(1 <= int(x['val']) <= 12 for x in tt) and len(tt) >= 12
+        for a in vv:
+            for b in tv:
+                for c in th:
+                    for e in tt:
+                        k = f"{a['val']}{var}{b['val']}{c['val']}{e['val']}"
+                        if k not in dc:
+                            continue
+                        n = int(e['val'])
+                        if bulanan and 1 <= n <= 12:
+                            periode, frek = f"{c['label']}-{n:02d}", 'Bulanan'
+                        elif n in (0, 13) or e['label'].lower().startswith('tahun'):
+                            periode, frek = c['label'], 'Tahunan'
+                        else:
+                            periode, frek = f"{c['label']} {e['label']}", e['label']
+                        baris[(a['label'], b['label'], periode)] = [a['label'], b['label'], frek, periode, dc[k]]
+    with open(raw, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(['vervar', 'turvar', 'frekuensi', 'tahun+turtahun', 'datacontent'])
+        w.writerows(sorted(baris.values(), key=lambda r: (r[0], r[1], r[3])))
+    return raw
+
+
 def pilih_penarik(url):
     if 'stats.bis.org/api/' in url:
         return tarik_bis
     if 'data360api.worldbank.org/data360/data' in url:
         return tarik_data360
+    if 'webapi.bps.go.id' in url and '/model/data/' in url:
+        return tarik_bps
     if 'bi.go.id' in url and re.search(r'/statistik/indikator/bi-rate\.aspx', url, re.I):
         return tarik_bi_rate
     return None
@@ -156,7 +253,7 @@ def pilih_penarik(url):
 # ---------- Pemetaan ke staging ----------
 
 KOLOM_NILAI = {'OBS_VALUE', 'chart[1]', 'datacontent'}
-KOLOM_WAKTU = {'TIME_PERIOD', 'chart[0]'}
+KOLOM_WAKTU = {'TIME_PERIOD', 'chart[0]', 'tahun+turtahun'}
 
 
 def ke_staging(p, raw, tujuan, ditarik_pada):
@@ -232,10 +329,13 @@ def main(argv):
             os.makedirs(raw_dir, exist_ok=True)
             raw = penarik(p, raw_dir, stamp)
             out = ke_staging(p, raw, os.path.join(ROOT, 'data', 'staging', dataset, f'{pid}.parquet'), ditarik_pada)
+            if p.get('_meta'):  # satuan & catatan resmi sumber, dibaca setujui.py untuk katalog
+                with open(os.path.join(ROOT, 'data', 'staging', dataset, f'{pid}.meta.json'), 'w', encoding='utf-8') as f:
+                    json.dump(p['_meta'], f, ensure_ascii=False, indent=1)
             print(f'✓  {pid}: {ringkas(out)} baris → {os.path.relpath(out, ROOT)}')
         except Exception as e:  # satu sumber gagal tidak menghentikan yang lain
             gagal += 1
-            print(f'✗  {pid}: {e}')
+            print(f'✗  {pid}: {sensor(e)}')
     sys.exit(1 if gagal else 0)
 
 

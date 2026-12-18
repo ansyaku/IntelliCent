@@ -33,6 +33,8 @@ jobs:
       - name: Tarik
         id: tarik
         continue-on-error: true   # satu sumber gagal tidak membatalkan yang lain
+        env:
+          BPS_API_KEY: ${{ secrets.BPS_API_KEY }}   # WebAPI BPS; isi lewat: gh secret set BPS_API_KEY
         run: python scripts/tarik.py ${{ github.event.inputs.pipeline }}
       - name: Ringkasan review
         run: python scripts/review.py

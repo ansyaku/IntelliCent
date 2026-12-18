@@ -89,6 +89,8 @@ export default function Explorer() {
         for (const d of dims) {
           const id = ['IDR', 'IDN', 'ID'].find((v) => codelist[d].includes(v));
           if (id) awal[d] = [id];
+          // Frekuensi campuran (mis. bulanan + total tahunan) jangan digambar bersama.
+          if (d === 'frekuensi') awal[d] = [codelist[d].includes('Bulanan') ? 'Bulanan' : codelist[d][0]];
         }
         if (dims[0] && !awal[dims[0]]) awal[dims[0]] = [codelist[dims[0]][0]];
         if (batal) return;
@@ -251,13 +253,15 @@ export default function Explorer() {
               <>
                 <div className="card stack" style={{ gap: 10 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', alignItems: 'baseline' }}>
-                    <h2 style={{ margin: 0 }}>{mode === 'indeks' ? `Indeks (${seri[0]?.basis ?? 'awal'} = 100)` : `${skema.nilai}${kode.startsWith('KURS_USD') ? ' · per 1 USD' : ''}`}</h2>
+                    <h2 style={{ margin: 0 }}>{mode === 'indeks' ? `Indeks (${seri[0]?.basis ?? 'awal'} = 100)` : `${skema.nilai}${kode.startsWith('KURS_USD') ? ' · per 1 USD' : ''}${kat?.satuan ? ` · ${kat.satuan}` : ''}`}</h2>
                     <span className="small muted">{fmt(rows.length)} baris · {jumlahSeri} seri</span>
                   </div>
                   {jumlahSeri > MAKS_SERI && <p className="note small">Ada {jumlahSeri} seri; grafik menampilkan {MAKS_SERI} pertama. Persempit filter untuk melihat sisanya.</p>}
                   {mode === 'nilai' && rasio > 20 && <p className="note small">Skala antar seri sangat berbeda (hingga {fmt(Math.round(rasio))}×), sehingga seri kecil tampak datar. Pilih <b>Indeks (awal = 100)</b> untuk membandingkan pergerakannya.</p>}
                   {seri.length === 0 ? <p className="small muted">Tidak ada data untuk pilihan ini.</p> : <LineChart series={seri} format={fmt} />}
                 </div>
+
+                <Keterangan kat={kat} />
 
                 <div className="card flush">
                   <div className="card-head" style={{ padding: '16px 22px 0' }}>
@@ -305,12 +309,13 @@ export default function Explorer() {
                 <p className="small">{kat.deskripsi}</p>
                 <table className="table small">
                   <tbody>
-                    {[['Kode', kat.kode], ['Versi', kat.versi], ['Rilis', kat.rilis], ['Sumber', kat.sumber], ['Frekuensi', kat.frekuensi],
+                    {[['Kode', kat.kode], ['Versi', kat.versi], ['Rilis', kat.rilis], ['Sumber', kat.sumber], ['Frekuensi', kat.frekuensi], ...(kat.satuan ? [['Satuan', kat.satuan]] : []),
                       ['Jumlah baris', fmt(kat.baris)], ['Rentang tahun', `${skema.tahun[0]}–${skema.tahun[1]}`], ['Berkas', kat.berkas],
                       ['Kolom nilai', skema.nilai], ...Object.entries(skema.codelist).map(([d, c]) => [`Dimensi: ${d}`, `${c.length} nilai · ${c.slice(0, 24).join(', ')}${c.length > 24 ? ', …' : ''}`])]
                       .map(([k, v]) => <tr key={k}><th scope="row" style={{ width: '28%' }}>{k}</th><td className={k === 'Berkas' ? 'mono' : undefined}>{v}</td></tr>)}
                   </tbody>
                 </table>
+                <Keterangan kat={kat} polos />
               </div>
             )}
           </section>
@@ -318,4 +323,28 @@ export default function Explorer() {
       )}
     </div>
   );
+}
+
+// Keterangan data: catatan yang ditulis di pipeline + catatan resmi sumber (mis. BPS), per pipeline.
+function Keterangan({ kat, polos }) {
+  const daftar = kat?.keterangan || [];
+  if (!daftar.length) return null;
+  const banyak = daftar.length > 1;
+  const isi = (
+    <>
+      <h2 style={{ margin: 0 }}>Keterangan data</h2>
+      {daftar.map((x, i) => (
+        <div key={i} className="stack" style={{ gap: 6 }}>
+          {banyak && <p className="small" style={{ margin: 0 }}><b>{x.judul}</b></p>}
+          {x.keterangan && <p className="note small" style={{ margin: 0 }}>{x.keterangan}</p>}
+          {x.catatan_sumber && (
+            <p className="small muted" style={{ margin: 0, whiteSpace: 'pre-line' }}>
+              <span>Catatan dari sumber{x.diperbarui_sumber ? ` (diperbarui ${x.diperbarui_sumber.slice(0, 10)})` : ''}:</span>{'\n'}{x.catatan_sumber}
+            </p>
+          )}
+        </div>
+      ))}
+    </>
+  );
+  return polos ? <div className="stack" style={{ gap: 10, marginTop: 8 }}>{isi}</div> : <div className="card stack" style={{ gap: 10 }}>{isi}</div>;
 }

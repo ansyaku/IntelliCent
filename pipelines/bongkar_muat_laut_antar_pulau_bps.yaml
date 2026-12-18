@@ -1,0 +1,17 @@
+id: bongkar_muat_laut_antar_pulau_bps
+judul: "Bongkar Muat Barang Angkutan Laut Antar Pulau di Pelabuhan Utama (BPS)"
+versi: 1
+sumber:
+  jenis: "Tabel dinamis (WebAPI)"
+  penerbit: "BPS"
+  url: "https://webapi.bps.go.id/v1/api/list/model/data/lang/ind/domain/0000/var/68/th/106/key/WebAPI_KEY"
+  domain: "0000"
+target:
+  dataset: BONGKAR_MUAT_LAUT_ANTAR_PULAU
+kolom:
+  "vervar": pelabuhan
+  "turvar": kategori
+  "frekuensi": frekuensi
+  "tahun+turtahun": periode
+  "datacontent": nilai
+jadwal: bulanan

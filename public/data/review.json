@@ -1,6 +1,374 @@
 {
- "dibuat": "2026-12-18 22:56",
+ "dibuat": "2026-12-19 00:52",
  "dataset": [
+  {
+   "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "pelabuhan",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 2560,
+   "baris_resmi": 0,
+   "baru": 2560,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bongkar_muat_laut_antar_pulau_bps",
+     "penerbit": "BPS",
+     "baris": 2560,
+     "periode_awal": "2006-01",
+     "periode_akhir": "2026-10",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "pelabuhan": "Balikpapan",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 145913.0
+     },
+     {
+      "pelabuhan": "Balikpapan",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 113090.0
+     },
+     {
+      "pelabuhan": "Belawan",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 795890.0
+     },
+     {
+      "pelabuhan": "Belawan",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 325395.0
+     },
+     {
+      "pelabuhan": "Makassar",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 552492.0
+     },
+     {
+      "pelabuhan": "Makassar",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 457123.0
+     },
+     {
+      "pelabuhan": "Tanjung Perak",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 3032391.0
+     },
+     {
+      "pelabuhan": "Tanjung Perak",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 1518697.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "BONGKAR_MUAT_LAUT_LUAR_NEGERI",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "pelabuhan",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 1016,
+   "baris_resmi": 0,
+   "baru": 1016,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bongkar_muat_laut_luar_negeri_bps",
+     "penerbit": "BPS",
+     "baris": 1016,
+     "periode_awal": "2017",
+     "periode_akhir": "2026-10",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "pelabuhan": "Belawan",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 419282.0
+     },
+     {
+      "pelabuhan": "Belawan",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 589341.0
+     },
+     {
+      "pelabuhan": "Makassar",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 130021.0
+     },
+     {
+      "pelabuhan": "Makassar",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 34993.0
+     },
+     {
+      "pelabuhan": "Tanjung Perak",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 1873326.0
+     },
+     {
+      "pelabuhan": "Tanjung Perak",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 948664.0
+     },
+     {
+      "pelabuhan": "Tanjung Priok",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 4188980.0
+     },
+     {
+      "pelabuhan": "Tanjung Priok",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 2863024.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "BONGKAR_MUAT_UDARA_DALAM_NEGERI",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "bandara",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 1778,
+   "baris_resmi": 0,
+   "baru": 1778,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bongkar_muat_udara_dalam_negeri_bps",
+     "penerbit": "BPS",
+     "baris": 1778,
+     "periode_awal": "2017",
+     "periode_akhir": "2026-10",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 25186.0
+     },
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 19917.0
+     },
+     {
+      "bandara": "Hasanudin-Makassar",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 4369.0
+     },
+     {
+      "bandara": "Hasanudin-Makassar",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 3217.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 1591.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 3481.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 2323.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 1482.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "BONGKAR_MUAT_UDARA_LUAR_NEGERI",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "bandara",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 900,
+   "baris_resmi": 0,
+   "baru": 900,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bongkar_muat_udara_luar_negeri_bps",
+     "penerbit": "BPS",
+     "baris": 900,
+     "periode_awal": "2018",
+     "periode_akhir": "2026-10",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 839.0
+     },
+     {
+      "bandara": "Bandara Lainnya",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 721.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 783.0
+     },
+     {
+      "bandara": "Juanda-Surabaya",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 1155.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 38.0
+     },
+     {
+      "bandara": "Kualanamu-Medan",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 191.0
+     },
+     {
+      "bandara": "Ngurah Rai-Bali",
+      "kategori": "Barang yang Dibongkar",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 3758.0
+     },
+     {
+      "bandara": "Ngurah Rai-Bali",
+      "kategori": "Barang yang dimuat",
+      "frekuensi": "Bulanan",
+      "periode": "2026-10",
+      "nilai": 5009.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
   {
    "dataset": "KURS_USD",
    "status": "tidak ada perubahan",
@@ -65,6 +433,374 @@
    ],
    "contoh": {
     "baru": [],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "PENUMPANG_KERETA_API",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "layanan",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 47,
+   "baris_resmi": 0,
+   "baru": 47,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "penumpang_kereta_api_bps",
+     "penerbit": "BPS",
+     "baris": 47,
+     "periode_awal": "2019",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "layanan": "Jabodetabek",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 348897088.0
+     },
+     {
+      "layanan": "Jawa (Jabodetabek+Non Jabodetabek)",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 446972666.0
+     },
+     {
+      "layanan": "Kereta Bandara",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 9328712.0
+     },
+     {
+      "layanan": "Kereta cepat (Whoosh)",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 6202626.0
+     },
+     {
+      "layanan": "LRT",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 34689984.0
+     },
+     {
+      "layanan": "MRT",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 45479391.0
+     },
+     {
+      "layanan": "Non Jabodetabek (Jawa)",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 98075578.0
+     },
+     {
+      "layanan": "Non Jawa (Sumatera + Sulawesi)",
+      "kategori": "Tidak ada",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 7225332.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "PENUMPANG_LAUT_DOMESTIK",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "provinsi",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 480,
+   "baris_resmi": 0,
+   "baru": 480,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "penumpang_laut_domestik_provinsi_bps",
+     "penerbit": "BPS",
+     "baris": 480,
+     "periode_awal": "2019",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "provinsi": "ACEH",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 924160.0
+     },
+     {
+      "provinsi": "ACEH",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 932600.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 6939256.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 6493158.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 34340.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 33909.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 940.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 1059.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "PENUMPANG_UDARA_DOMESTIK",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "provinsi",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 530,
+   "baris_resmi": 0,
+   "baru": 530,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "penumpang_udara_domestik_provinsi_bps",
+     "penerbit": "BPS",
+     "baris": 530,
+     "periode_awal": "2019",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "provinsi": "ACEH",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 276810.0
+     },
+     {
+      "provinsi": "ACEH",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 269171.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 4310584.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 4443367.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 16429829.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 18464328.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 303561.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 295690.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "PENUMPANG_UDARA_INTERNASIONAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "provinsi",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 175,
+   "baris_resmi": 0,
+   "baru": 175,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "penumpang_udara_internasional_provinsi_bps",
+     "penerbit": "BPS",
+     "baris": 175,
+     "periode_awal": "2019",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 00:45"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "provinsi": "ACEH",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 276810.0
+     },
+     {
+      "provinsi": "ACEH",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 269171.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 4310584.0
+     },
+     {
+      "provinsi": "BALI",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 4443367.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 16429829.0
+     },
+     {
+      "provinsi": "BANTEN",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 18464328.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Berangkat",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 303561.0
+     },
+     {
+      "provinsi": "BENGKULU",
+      "kategori": "Datang",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 295690.0
+     }
+    ],
     "direvisi": [],
     "hilang": []
    }

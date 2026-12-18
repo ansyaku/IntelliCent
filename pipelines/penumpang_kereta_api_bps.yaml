@@ -1,0 +1,17 @@
+id: penumpang_kereta_api_bps
+judul: "Jumlah Penumpang Kereta Api (BPS)"
+versi: 1
+sumber:
+  jenis: "Tabel dinamis (WebAPI)"
+  penerbit: "BPS"
+  url: "https://webapi.bps.go.id/v1/api/list/model/data/lang/ind/domain/0000/var/2051/th/125/key/WebAPI_KEY"
+  domain: "0000"
+target:
+  dataset: PENUMPANG_KERETA_API
+kolom:
+  "vervar": layanan
+  "turvar": kategori
+  "frekuensi": frekuensi
+  "tahun+turtahun": periode
+  "datacontent": nilai
+jadwal: bulanan
