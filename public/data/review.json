@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 01:00",
+ "dibuat": "2026-12-19 01:01",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -373,8 +373,8 @@
   },
   {
    "dataset": "PENUMPANG_UDARA_INTERNASIONAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "provinsi",
     "kategori",
@@ -385,8 +385,8 @@
     "nilai"
    ],
    "baris_staging": 175,
-   "baris_resmi": 0,
-   "baru": 175,
+   "baris_resmi": 175,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -401,64 +401,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "provinsi": "ACEH",
-      "kategori": "Berangkat",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 276810.0
-     },
-     {
-      "provinsi": "ACEH",
-      "kategori": "Datang",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 269171.0
-     },
-     {
-      "provinsi": "BALI",
-      "kategori": "Berangkat",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 4310584.0
-     },
-     {
-      "provinsi": "BALI",
-      "kategori": "Datang",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 4443367.0
-     },
-     {
-      "provinsi": "BANTEN",
-      "kategori": "Berangkat",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 16429829.0
-     },
-     {
-      "provinsi": "BANTEN",
-      "kategori": "Datang",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 18464328.0
-     },
-     {
-      "provinsi": "BENGKULU",
-      "kategori": "Berangkat",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 303561.0
-     },
-     {
-      "provinsi": "BENGKULU",
-      "kategori": "Datang",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 295690.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
