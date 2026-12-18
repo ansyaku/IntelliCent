@@ -8,9 +8,9 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="container">
-          <span className="small" style={{ fontWeight: 600, opacity: 0.85 }}>Portal data ekonomi dan kesehatan Indonesia</span>
+          <span className="small" style={{ fontWeight: 600, opacity: 0.85 }}>One-stop place for evidence-based policy data</span>
           <h1>IntelliCent</h1>
-          <p>Satu tempat untuk menjelajah seri BPS, menganalisis hubungan antarvariabel, meracik dataset turunan, dan merapikan data sebelum resmi dipakai.</p>
+          <p>Satu tempat untuk menjelajah dan menganalisis data ekonomi dan proses bisnis yang terkait dengan sektor perekonomian.</p>
         </div>
       </section>
       <div className="container page">

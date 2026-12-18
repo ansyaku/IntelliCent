@@ -1,6 +1,6 @@
 # IntelliCent
 
-Portal data ekonomi dan kesehatan Indonesia: seri dari publikasi BPS dan agregat Data Sampel BPJS Kesehatan.
+One-stop place for evidence-based policy data: seri dari publikasi BPS dan agregat Data Sampel BPJS Kesehatan.
 
 IntelliCent © @ansyaku 2026
 
