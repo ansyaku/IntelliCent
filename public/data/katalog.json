@@ -264,5 +264,24 @@
     "diperbarui_sumber": "2026-12-18 18:16:18"
    }
   ]
+ },
+ {
+  "kode": "PENUMPANG_UDARA_DOMESTIK",
+  "judul": "Penumpang Udara Domestik",
+  "deskripsi": "Dihimpun dari: Jumlah Penumpang Domestik Pesawat Terbang menurut Provinsi (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan",
+  "baris": 530,
+  "berkas": "data/official/PENUMPANG_UDARA_DOMESTIK.parquet",
+  "satuan": "Orang",
+  "keterangan": [
+   {
+    "judul": "Jumlah Penumpang Domestik Pesawat Terbang menurut Provinsi (BPS)",
+    "catatan_sumber": "Sumber: Laporan tahunan dari PT. Angkasa Pura I dan II; Laporan Bandar Udara- Dokumen III/1",
+    "diperbarui_sumber": "2026-12-18 18:15:49"
+   }
+  ]
  }
 ]
