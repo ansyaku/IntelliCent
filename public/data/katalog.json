@@ -168,5 +168,25 @@
     "diperbarui_sumber": "2026-12-01 12:56:54"
    }
   ]
+ },
+ {
+  "kode": "BONGKAR_MUAT_UDARA_LUAR_NEGERI",
+  "judul": "Bongkar Muat Udara Luar Negeri",
+  "deskripsi": "Dihimpun dari: Bongkar Muat Barang Angkutan Udara Luar Negeri di 4 Bandara Utama (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Bulanan, Tahunan",
+  "baris": 900,
+  "berkas": "data/official/BONGKAR_MUAT_UDARA_LUAR_NEGERI.parquet",
+  "satuan": "Ton",
+  "keterangan": [
+   {
+    "judul": "Bongkar Muat Barang Angkutan Udara Luar Negeri di 4 Bandara Utama (BPS)",
+    "keterangan": "Ditemukan saat penarikan 18 Des 2026: untuk Soekarno Hatta-Jakarta tahun 2024, jumlah 12 bulan barang yang dibongkar adalah 183.383 ton, sedangkan angka Tahunan dari BPS 163.666 ton (selisih ±19.700 ton); Ngurah Rai-Bali selisih 1 ton. Ini berasal dari sumber, bukan dari proses tarik: di setiap bulan, TOTAL sama dengan jumlah semua bandara, dan tabel bongkar muat lainnya cocok sempurna. Untuk analisis, pakai data bulanan; konfirmasi ke BPS bila angka tahunan diperlukan.",
+    "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n- Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
+    "diperbarui_sumber": "2026-12-01 13:10:48"
+   }
+  ]
  }
 ]

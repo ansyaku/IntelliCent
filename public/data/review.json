@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 00:55",
+ "dibuat": "2026-12-19 00:56",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -165,8 +165,8 @@
   },
   {
    "dataset": "BONGKAR_MUAT_UDARA_LUAR_NEGERI",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "bandara",
     "kategori",
@@ -177,8 +177,8 @@
     "nilai"
    ],
    "baris_staging": 900,
-   "baris_resmi": 0,
-   "baru": 900,
+   "baris_resmi": 900,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -193,64 +193,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 839.0
-     },
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 721.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 783.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 1155.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 38.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 191.0
-     },
-     {
-      "bandara": "Ngurah Rai-Bali",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 3758.0
-     },
-     {
-      "bandara": "Ngurah Rai-Bali",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 5009.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
