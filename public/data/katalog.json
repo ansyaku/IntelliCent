@@ -130,5 +130,24 @@
   "frekuensi": "Tahunan",
   "baris": 44899,
   "berkas": "data/official/WDI_PERDAGANGAN.parquet"
+ },
+ {
+  "kode": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
+  "judul": "Bongkar Muat Laut Antar Pulau",
+  "deskripsi": "Dihimpun dari: Bongkar Muat Barang Angkutan Laut Antar Pulau di Pelabuhan Utama (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan, Bulanan",
+  "baris": 2560,
+  "berkas": "data/official/BONGKAR_MUAT_LAUT_ANTAR_PULAU.parquet",
+  "satuan": "Ton",
+  "keterangan": [
+   {
+    "judul": "Bongkar Muat Barang Angkutan Laut Antar Pulau di Pelabuhan Utama (BPS)",
+    "catatan_sumber": "- Sumber : Kantor Administrasi Pelabuhan\n- Mulai tahun 2022, series bongkar muat barang angkutan laut dilakukan penyesuaian data terhadap penambahan ataupun pengurangan cakupan pelabuhan sesuai pengelolaan PT Pelabuhan Indonesia (Persero).",
+    "diperbarui_sumber": "2026-12-01 12:56:23"
+   }
+  ]
  }
 ]

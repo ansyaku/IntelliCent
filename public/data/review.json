@@ -1,10 +1,10 @@
 {
- "dibuat": "2026-12-19 00:52",
+ "dibuat": "2026-12-19 00:54",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "pelabuhan",
     "kategori",
@@ -15,8 +15,8 @@
     "nilai"
    ],
    "baris_staging": 2560,
-   "baris_resmi": 0,
-   "baru": 2560,
+   "baris_resmi": 2560,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -31,64 +31,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "pelabuhan": "Balikpapan",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 145913.0
-     },
-     {
-      "pelabuhan": "Balikpapan",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 113090.0
-     },
-     {
-      "pelabuhan": "Belawan",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 795890.0
-     },
-     {
-      "pelabuhan": "Belawan",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 325395.0
-     },
-     {
-      "pelabuhan": "Makassar",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 552492.0
-     },
-     {
-      "pelabuhan": "Makassar",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 457123.0
-     },
-     {
-      "pelabuhan": "Tanjung Perak",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 3032391.0
-     },
-     {
-      "pelabuhan": "Tanjung Perak",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 1518697.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
