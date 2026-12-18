@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-18 22:50",
+ "dibuat": "2026-12-18 22:51",
  "dataset": [
   {
    "dataset": "KURS_USD",
@@ -216,8 +216,8 @@
   },
   {
    "dataset": "WDI_HARGA_MONETER",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "indikator",
     "kode_indikator",
@@ -230,8 +230,8 @@
     "nilai"
    ],
    "baris_staging": 15421,
-   "baris_resmi": 0,
-   "baru": 15421,
+   "baris_resmi": 15421,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -246,80 +246,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "ARG",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 26.27759
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "AUS",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 133.123868
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "BRA",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 118.583004
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "BRN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 89.148619
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "IDN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 42.544856
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "JPN",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 246.778137
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "KHM",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 124.79803
-     },
-     {
-      "indikator": "Broad money (% of GDP)",
-      "kode_indikator": "FM.LBL.BMNY.GD.ZS",
-      "negara": "MEX",
-      "satuan": "PT_GDP",
-      "frekuensi": "A",
-      "periode": "2025",
-      "nilai": 48.003148
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

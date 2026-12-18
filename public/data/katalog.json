@@ -86,5 +86,16 @@
   "frekuensi": "Tahunan",
   "baris": 45196,
   "berkas": "data/official/WDI_NERACA_NASIONAL.parquet"
+ },
+ {
+  "kode": "WDI_HARGA_MONETER",
+  "judul": "WDI Harga Moneter",
+  "deskripsi": "Dihimpun dari: WDI · Harga dan moneter (Bank Dunia).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "Bank Dunia",
+  "frekuensi": "Tahunan",
+  "baris": 15421,
+  "berkas": "data/official/WDI_HARGA_MONETER.parquet"
  }
 ]
