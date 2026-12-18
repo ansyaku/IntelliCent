@@ -1,10 +1,10 @@
 {
- "dibuat": "2026-12-18 19:46",
+ "dibuat": "2026-12-18 19:49",
  "dataset": [
   {
    "dataset": "KURS_USD",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "mata_uang",
     "negara",
@@ -16,8 +16,8 @@
     "nilai"
    ],
    "baris_staging": 17681,
-   "baris_resmi": 0,
-   "baru": 17681,
+   "baris_resmi": 17681,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -64,72 +64,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "mata_uang": "CAD",
-      "negara": "CA",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 1.419449
-     },
-     {
-      "mata_uang": "SAR",
-      "negara": "SA",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 3.75
-     },
-     {
-      "mata_uang": "KWD",
-      "negara": "KW",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 0.308531
-     },
-     {
-      "mata_uang": "AED",
-      "negara": "AE",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 3.6725
-     },
-     {
-      "mata_uang": "JPY",
-      "negara": "JP",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 159.005075
-     },
-     {
-      "mata_uang": "KRW",
-      "negara": "KR",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 1340.186698
-     },
-     {
-      "mata_uang": "RUB",
-      "negara": "RU",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 82.211353
-     },
-     {
-      "mata_uang": "CHF",
-      "negara": "CH",
-      "frekuensi": "M",
-      "jenis": "A",
-      "periode": "2026-11",
-      "nilai": 0.83118
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

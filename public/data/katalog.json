@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "kode": "KURS_USD",
+  "judul": "Kurs USD",
+  "deskripsi": "Dihimpun dari: Kurs Amerika terhadap USD (BIS); Kurs Asia Tenggara terhadap USD (BIS); Kurs Asia Timur terhadap USD (BIS); Kurs Eropa terhadap USD (BIS); Kurs Timur Tengah terhadap USD (BIS).",
+  "versi": 1,
+  "rilis": "2026-12-18",
+  "sumber": "BIS",
+  "frekuensi": "Bulanan",
+  "baris": 17681,
+  "berkas": "data/official/KURS_USD.parquet"
+ }
+]
