@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 00:54",
+ "dibuat": "2026-12-19 00:55",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -38,8 +38,8 @@
   },
   {
    "dataset": "BONGKAR_MUAT_LAUT_LUAR_NEGERI",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "pelabuhan",
     "kategori",
@@ -50,8 +50,8 @@
     "nilai"
    ],
    "baris_staging": 1016,
-   "baris_resmi": 0,
-   "baru": 1016,
+   "baris_resmi": 1016,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -66,64 +66,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "pelabuhan": "Belawan",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 419282.0
-     },
-     {
-      "pelabuhan": "Belawan",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 589341.0
-     },
-     {
-      "pelabuhan": "Makassar",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 130021.0
-     },
-     {
-      "pelabuhan": "Makassar",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 34993.0
-     },
-     {
-      "pelabuhan": "Tanjung Perak",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 1873326.0
-     },
-     {
-      "pelabuhan": "Tanjung Perak",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 948664.0
-     },
-     {
-      "pelabuhan": "Tanjung Priok",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 4188980.0
-     },
-     {
-      "pelabuhan": "Tanjung Priok",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 2863024.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

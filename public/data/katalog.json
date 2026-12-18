@@ -149,5 +149,24 @@
     "diperbarui_sumber": "2026-12-01 12:56:23"
    }
   ]
+ },
+ {
+  "kode": "BONGKAR_MUAT_LAUT_LUAR_NEGERI",
+  "judul": "Bongkar Muat Laut Luar Negeri",
+  "deskripsi": "Dihimpun dari: Bongkar Muat Barang Angkutan Laut Luar Negeri di 4 Pelabuhan Utama (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan, Bulanan",
+  "baris": 1016,
+  "berkas": "data/official/BONGKAR_MUAT_LAUT_LUAR_NEGERI.parquet",
+  "satuan": "Ton",
+  "keterangan": [
+   {
+    "judul": "Bongkar Muat Barang Angkutan Laut Luar Negeri di 4 Pelabuhan Utama (BPS)",
+    "catatan_sumber": "Sumber : PT Pelabuhan Indonesia (Persero).",
+    "diperbarui_sumber": "2026-12-01 12:56:54"
+   }
+  ]
  }
 ]
