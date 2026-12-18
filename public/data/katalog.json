@@ -207,5 +207,24 @@
     "diperbarui_sumber": "2026-12-01 13:10:38"
    }
   ]
+ },
+ {
+  "kode": "PENUMPANG_LAUT_DOMESTIK",
+  "judul": "Penumpang Laut Domestik",
+  "deskripsi": "Dihimpun dari: Jumlah Penumpang Domestik Kapal menurut Provinsi (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan",
+  "baris": 480,
+  "berkas": "data/official/PENUMPANG_LAUT_DOMESTIK.parquet",
+  "satuan": "Orang",
+  "keterangan": [
+   {
+    "judul": "Jumlah Penumpang Domestik Kapal menurut Provinsi (BPS)",
+    "catatan_sumber": "Sumber: Pelabuhan Laut-SIMOPPEL",
+    "diperbarui_sumber": "2026-12-18 18:15:23"
+   }
+  ]
  }
 ]
