@@ -73,8 +73,8 @@
   },
   {
    "dataset": "BONGKAR_MUAT_UDARA_DALAM_NEGERI",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "bandara",
     "kategori",
@@ -85,8 +85,8 @@
     "nilai"
    ],
    "baris_staging": 1778,
-   "baris_resmi": 0,
-   "baru": 1778,
+   "baris_resmi": 1778,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -101,64 +101,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 25186.0
-     },
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 19917.0
-     },
-     {
-      "bandara": "Hasanudin-Makassar",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 4369.0
-     },
-     {
-      "bandara": "Hasanudin-Makassar",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 3217.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 1591.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 3481.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Barang yang Dibongkar",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 2323.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Barang yang dimuat",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 1482.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

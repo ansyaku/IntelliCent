@@ -188,5 +188,24 @@
     "diperbarui_sumber": "2026-12-01 13:10:48"
    }
   ]
+ },
+ {
+  "kode": "BONGKAR_MUAT_UDARA_DALAM_NEGERI",
+  "judul": "Bongkar Muat Udara Dalam Negeri",
+  "deskripsi": "Dihimpun dari: Bongkar Muat Barang Angkutan Udara Dalam Negeri di 5 Bandara Utama (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan, Bulanan",
+  "baris": 1778,
+  "berkas": "data/official/BONGKAR_MUAT_UDARA_DALAM_NEGERI.parquet",
+  "satuan": "Ton",
+  "keterangan": [
+   {
+    "judul": "Bongkar Muat Barang Angkutan Udara Dalam Negeri di 5 Bandara Utama (BPS)",
+    "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n- Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
+    "diperbarui_sumber": "2026-12-01 13:10:38"
+   }
+  ]
  }
 ]
