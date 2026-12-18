@@ -226,5 +226,24 @@
     "diperbarui_sumber": "2026-12-18 18:15:23"
    }
   ]
+ },
+ {
+  "kode": "PENUMPANG_KERETA_API",
+  "judul": "Penumpang Kereta Api",
+  "deskripsi": "Dihimpun dari: Jumlah Penumpang Kereta Api (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Tahunan",
+  "baris": 47,
+  "berkas": "data/official/PENUMPANG_KERETA_API.parquet",
+  "satuan": "Orang",
+  "keterangan": [
+   {
+    "judul": "Jumlah Penumpang Kereta Api (BPS)",
+    "catatan_sumber": "Sumber: PT (Persero) Kereta Api Indonesia dan Kereta Commuter Indonesia\n\n- Data LRT terdiri dari LRT Jabodebek, LRT Sumatera Selatan, dan LRT Jakarta\n\n- Data LRT Jabodebek tersedia mulai dari bulan Agustus 2023\n\n- Data kereta cepat Whoosh tersedia mulai dari bulan Oktober 2023\n\n-  Data kereta Sulawesi tersedia mulai dari bulan Januari 2023\n- Data 2025: Angka Sementara",
+    "diperbarui_sumber": "2026-12-18 18:16:35"
+   }
+  ]
  }
 ]

@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 00:57",
+ "dibuat": "2026-12-19 01:00",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -211,8 +211,8 @@
   },
   {
    "dataset": "PENUMPANG_KERETA_API",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "layanan",
     "kategori",
@@ -223,8 +223,8 @@
     "nilai"
    ],
    "baris_staging": 47,
-   "baris_resmi": 0,
-   "baru": 47,
+   "baris_resmi": 47,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -239,64 +239,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "layanan": "Jabodetabek",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 348897088.0
-     },
-     {
-      "layanan": "Jawa (Jabodetabek+Non Jabodetabek)",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 446972666.0
-     },
-     {
-      "layanan": "Kereta Bandara",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 9328712.0
-     },
-     {
-      "layanan": "Kereta cepat (Whoosh)",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 6202626.0
-     },
-     {
-      "layanan": "LRT",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 34689984.0
-     },
-     {
-      "layanan": "MRT",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 45479391.0
-     },
-     {
-      "layanan": "Non Jabodetabek (Jawa)",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 98075578.0
-     },
-     {
-      "layanan": "Non Jawa (Sumatera + Sulawesi)",
-      "kategori": "Tidak ada",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 7225332.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
