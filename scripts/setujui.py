@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Setujui dataset: salin data/staging/<DATASET>/*.parquet menjadi data/official/<DATASET>.parquet,
+catat di public/data/katalog.json, lalu perbarui public/data/review.json.
+
+  python3 scripts/setujui.py KURS_USD [DATASET ...]
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duck  # noqa: E402
+from duck import s  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WIB = dt.timezone(dt.timedelta(hours=7))
+
+
+def judul_pipelines(ds):
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, 'pipelines', '*.yaml'))):
+        t = open(f, encoding='utf-8').read()
+        if re.search(rf'^\s+dataset:\s*{re.escape(ds)}\s*$', t, re.M):
+            m = re.search(r'^judul:\s*"?(.*?)"?\s*$', t, re.M)
+            out.append(m.group(1) if m else os.path.basename(f))
+    return out
+
+
+def setujui(ds):
+    src = os.path.join(ROOT, 'data', 'staging', ds, '*.parquet')
+    if not glob.glob(src):
+        print(f'✗  {ds}: tidak ada di data/staging/')
+        return False
+    os.makedirs(os.path.join(ROOT, 'data', 'official'), exist_ok=True)
+    tujuan = os.path.join(ROOT, 'data', 'official', f'{ds}.parquet')
+    desc = [d['column_name'] for d in duck.rows(f'DESCRIBE SELECT * FROM read_parquet({s(src)}, union_by_name = true)')]
+    urut = ', '.join(c for c in ['pipeline', 'mata_uang', 'negara', 'frekuensi', 'periode'] if c in desc) or '1'
+    duck.run(f"""COPY (SELECT * FROM read_parquet({s(src)}, union_by_name = true) ORDER BY {urut})
+                 TO {s(tujuan)} (FORMAT parquet, COMPRESSION zstd);""")
+    info = duck.rows(f"""SELECT count(*) AS baris,
+        string_agg(DISTINCT penerbit, ', ') AS sumber,
+        string_agg(DISTINCT frekuensi, ',') AS frek
+        FROM read_parquet({s(tujuan)})""" if 'frekuensi' in desc else
+        f"SELECT count(*) AS baris, string_agg(DISTINCT penerbit, ', ') AS sumber, NULL AS frek FROM read_parquet({s(tujuan)})")[0]
+
+    kat_path = os.path.join(ROOT, 'public', 'data', 'katalog.json')
+    katalog = json.load(open(kat_path, encoding='utf-8')) if os.path.exists(kat_path) else []
+    lama = next((d for d in katalog if d.get('kode') == ds), None)
+    judul = judul_pipelines(ds)
+    entri = {
+        'kode': ds,
+        'judul': lama['judul'] if lama else ' '.join(w if len(w) <= 3 else w.title() for w in ds.split('_')),
+        'deskripsi': lama['deskripsi'] if lama else 'Dihimpun dari: ' + '; '.join(judul) + '.',
+        'versi': (lama or {}).get('versi', 0) + 1,
+        'rilis': dt.datetime.now(WIB).strftime('%Y-%m-%d'),
+        'sumber': info['sumber'],
+        'frekuensi': {'M': 'Bulanan', 'D': 'Harian', 'Q': 'Kuartalan', 'A': 'Tahunan'}.get(info['frek'], info['frek'] or ''),
+        'baris': info['baris'],
+        'berkas': f'data/official/{ds}.parquet',
+    }
+    katalog = [d for d in katalog if d.get('kode') != ds] + [entri]
+    with open(kat_path, 'w', encoding='utf-8') as f:
+        json.dump(katalog, f, ensure_ascii=False, indent=1)
+    print(f"✓  {ds}: versi {entri['versi']} · {info['baris']} baris → {os.path.relpath(tujuan, ROOT)}")
+    return True
+
+
+def main(argv):
+    if not argv:
+        sys.exit('Pakai: python3 scripts/setujui.py DATASET [DATASET ...]')
+    ok = all([setujui(ds.strip().upper()) for ds in argv if ds.strip()])
+    subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'review.py')], check=True)
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == '__main__':
+    main(argv=sys.argv[1:])

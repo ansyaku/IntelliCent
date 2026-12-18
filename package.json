@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "set-pin": "node scripts/set-pin.mjs",
     "set-color": "node scripts/set-color.mjs",
-    "tarik": "python3 scripts/tarik.py"
+    "tarik": "python3 scripts/tarik.py",
+    "review": "python3 scripts/review.py",
+    "setujui": "python3 scripts/setujui.py"
   },
   "dependencies": {
     "react": "^18.3.1",

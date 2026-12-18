@@ -18,7 +18,6 @@ import html
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 
@@ -60,25 +59,10 @@ def baca_pipeline(path):
 
 # ---------- DuckDB ----------
 
-def jalankan_sql(sql):
-    try:
-        import duckdb  # noqa: F401
-        duckdb.connect().execute(sql)
-        return
-    except ImportError:
-        pass
-    exe = shutil.which('duckdb')
-    if not exe:
-        sys.exit('DuckDB tidak ditemukan. Pasang modul Python `duckdb` atau CLI `duckdb`.')
-    subprocess.run([exe, '-c', sql], check=True)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duck  # noqa: E402
 
-
-def sql_str(s):
-    return "'" + s.replace("'", "''") + "'"
-
-
-def sql_id(s):
-    return '"' + s.replace('"', '""') + '"'
+jalankan_sql, sql_str, sql_id = duck.run, duck.s, duck.ident
 
 
 # ---------- Unduh ----------
@@ -161,14 +145,7 @@ def ke_staging(p, raw, tujuan, ditarik_pada):
 
 
 def ringkas(path):
-    sql = f"SELECT count(*) FROM read_parquet({sql_str(path)})"
-    try:
-        import duckdb
-        return duckdb.connect().execute(sql).fetchone()[0]
-    except ImportError:
-        out = subprocess.run([shutil.which('duckdb'), '-csv', '-noheader', '-c', sql],
-                             check=True, capture_output=True, text=True).stdout
-        return int(out.strip() or 0)
+    return duck.rows(f"SELECT count(*) AS n FROM read_parquet({sql_str(path)})")[0]['n']
 
 
 # ---------- Utama ----------

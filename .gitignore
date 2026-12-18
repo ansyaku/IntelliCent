@@ -12,3 +12,5 @@ data/raw/*
 private/
 *.dta
 *.sav
+
+__pycache__/

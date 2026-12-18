@@ -1,0 +1,221 @@
+{
+ "dibuat": "2026-12-18 19:46",
+ "dataset": [
+  {
+   "dataset": "KURS_USD",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "mata_uang",
+    "negara",
+    "frekuensi",
+    "jenis",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 17681,
+   "baris_resmi": 0,
+   "baru": 17681,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "kurs_amerika_terhadap_usd_bis",
+     "penerbit": "BIS",
+     "baris": 983,
+     "periode_awal": "1945-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-18 19:41"
+    },
+    {
+     "pipeline": "kurs_asia_tenggara_terhadap_usd_bis",
+     "penerbit": "BIS",
+     "baris": 7867,
+     "periode_awal": "1945-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-18 19:41"
+    },
+    {
+     "pipeline": "kurs_asia_timur_terhadap_usd_bis",
+     "penerbit": "BIS",
+     "baris": 1678,
+     "periode_awal": "1957-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-18 19:41"
+    },
+    {
+     "pipeline": "kurs_eropa_terhadap_usd_bis",
+     "penerbit": "BIS",
+     "baris": 4754,
+     "periode_awal": "1791-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-18 19:41"
+    },
+    {
+     "pipeline": "kurs_timur_tengah_terhadap_usd_bis",
+     "penerbit": "BIS",
+     "baris": 2399,
+     "periode_awal": "1957-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-18 19:41"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "mata_uang": "CAD",
+      "negara": "CA",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 1.419449
+     },
+     {
+      "mata_uang": "SAR",
+      "negara": "SA",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 3.75
+     },
+     {
+      "mata_uang": "KWD",
+      "negara": "KW",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 0.308531
+     },
+     {
+      "mata_uang": "AED",
+      "negara": "AE",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 3.6725
+     },
+     {
+      "mata_uang": "JPY",
+      "negara": "JP",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 159.005075
+     },
+     {
+      "mata_uang": "KRW",
+      "negara": "KR",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 1340.186698
+     },
+     {
+      "mata_uang": "RUB",
+      "negara": "RU",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 82.211353
+     },
+     {
+      "mata_uang": "CHF",
+      "negara": "CH",
+      "frekuensi": "M",
+      "jenis": "A",
+      "periode": "2026-11",
+      "nilai": 0.83118
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "SUKU_BUNGA_KEBIJAKAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "negara",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 2745,
+   "baris_resmi": 0,
+   "baru": 2745,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bi_rate_lama_2005_2016_bis",
+     "penerbit": "BIS",
+     "baris": 2745,
+     "periode_awal": "2005-07-05",
+     "periode_akhir": "2016-08-18",
+     "ditarik_pada": "2026-12-18 19:41"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-18",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-17",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-16",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-15",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-12",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-11",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-10",
+      "nilai": 6.5
+     },
+     {
+      "negara": "ID",
+      "frekuensi": "D",
+      "periode": "2016-08-09",
+      "nilai": 6.5
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  }
+ ]
+}

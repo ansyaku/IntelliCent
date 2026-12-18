@@ -1,0 +1,46 @@
+name: Setujui dataset
+
+# Menyalin data/staging/<DATASET>/*.parquet ke data/official/<DATASET>.parquet,
+# memperbarui katalog dan ringkasan review, meng-commit, lalu membangun ulang situs.
+on:
+  workflow_dispatch:
+    inputs:
+      dataset:
+        description: 'Kode dataset, mis. KURS_USD (beberapa: pisahkan dengan spasi)'
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  setujui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install duckdb
+      - name: Setujui
+        env:
+          DATASET: ${{ github.event.inputs.dataset }}
+        run: python scripts/setujui.py $DATASET
+      - name: Commit
+        env:
+          DATASET: ${{ github.event.inputs.dataset }}
+        run: |
+          git config user.name  "intellicent-bot"
+          git config user.email "intellicent-bot@users.noreply.github.com"
+          git add data/official public/data
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; exit 0; fi
+          git commit -m "Setujui $DATASET"
+          git push
+      - name: Bangun ulang situs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main
