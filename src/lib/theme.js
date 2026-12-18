@@ -11,7 +11,9 @@ export const PALETTE = [
   { hex: '#FFEFD2', name: 'Cream' },
 ];
 
-export const DEFAULT_BRAND = PALETTE[0].hex;
+import { SITE_BRAND } from '../site.js';
+import { isLoggedIn } from './auth.js';
+export const DEFAULT_BRAND = PALETTE.some((p) => p.hex === SITE_BRAND) ? SITE_BRAND : PALETTE[0].hex;
 const KEY = 'ic.brand';
 const INK = '#15202B';
 
@@ -61,7 +63,10 @@ export function applyTheme(hex) {
   Object.entries(vars).forEach(([k, v]) => document.documentElement.style.setProperty(k, v));
 }
 
+// Pengunjung selalu melihat warna default situs; pratinjau warna dari Settings
+// hanya dipakai saat pemilik sedang masuk.
 export const loadBrand = () => {
+  if (!isLoggedIn()) return DEFAULT_BRAND;
   const saved = localStorage.getItem(KEY);
   return PALETTE.some((p) => p.hex === saved) ? saved : DEFAULT_BRAND;
 };

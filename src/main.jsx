@@ -15,6 +15,7 @@ import Derived from './pages/create/Derived.jsx';
 import Review from './pages/wrangle/Review.jsx';
 import Sources from './pages/wrangle/Sources.jsx';
 import Pipelines from './pages/wrangle/Pipelines.jsx';
+import Settings from './pages/Settings.jsx';
 
 const owner = (el) => <RequirePin>{el}</RequirePin>;
 
@@ -36,6 +37,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
               <Route path="wrangle" element={owner(<Review />)} />
               <Route path="wrangle/sources" element={owner(<Sources />)} />
               <Route path="wrangle/pipelines" element={owner(<Pipelines />)} />
+              <Route path="settings" element={owner(<Settings />)} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Route>
           </Routes>

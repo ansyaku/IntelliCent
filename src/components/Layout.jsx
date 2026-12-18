@@ -1,6 +1,6 @@
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { MODULES, moduleOf } from '../modules.js';
-import { Icon, Logo, ThemeButton, useAuth } from './ui.jsx';
+import { Icon, Logo, useAuth } from './ui.jsx';
 
 export default function Layout() {
   const { pathname } = useLocation();
@@ -22,7 +22,9 @@ export default function Layout() {
             ))}
           </nav>
           <div className="spacer" />
-          <ThemeButton />
+          {authed && (
+            <NavLink to="/settings" className="btn on-brand"><Icon name="gear" /> Settings</NavLink>
+          )}
           {authed ? (
             <button type="button" className="btn on-brand" onClick={() => { logout(); nav('/'); }}>Keluar</button>
           ) : (

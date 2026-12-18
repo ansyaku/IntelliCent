@@ -7,6 +7,7 @@ import { isLoggedIn, login as doLogin, logout as doLogout } from '../lib/auth.js
 export const Icon = ({ name, size = 18 }) => {
   const p = { width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true };
   const paths = {
+    gear: <><circle cx="12" cy="12" r="3" /><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1" /></>,
     lock: <><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></>,
     explore: <><circle cx="11" cy="11" r="6" /><path d="m20 20-4.5-4.5" /></>,
     analyze: <><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></>,
@@ -76,29 +77,6 @@ export function Swatches() {
   );
 }
 
-export function ThemeButton() {
-  const [open, setOpen] = useState(false);
-  const ref = useRef(null);
-  useEffect(() => {
-    const close = (e) => ref.current && !ref.current.contains(e.target) && setOpen(false);
-    document.addEventListener('mousedown', close);
-    return () => document.removeEventListener('mousedown', close);
-  }, []);
-  return (
-    <div ref={ref} style={{ position: 'relative' }}>
-      <button type="button" className="btn on-brand" aria-expanded={open} aria-label="Pilih warna dasar" onClick={() => setOpen(!open)}>
-        <Icon name="palette" /> Warna
-      </button>
-      {open && (
-        <div className="popover">
-          <h3 style={{ marginBottom: 10 }}>Warna dasar</h3>
-          <Swatches />
-          <p className="small muted" style={{ marginTop: 10 }}>Tersimpan di browser ini.</p>
-        </div>
-      )}
-    </div>
-  );
-}
 
 /* ---------- Auth (PIN) ---------- */
 const AuthCtx = createContext(null);

@@ -29,6 +29,12 @@ npm run set-pin -- 123456
 
 Perintah ini menulis *hash* PIN (bukan PIN-nya) ke `src/config.js`.
 
+Warna dasar default situs diatur di Settings (pratinjau), lalu diterapkan untuk semua pengunjung dengan:
+
+```bash
+npm run set-color -- 1A4C59
+```
+
 > Di situs statis (GitHub Pages) PIN hanya gerbang tampilan, bukan pengaman data. Karena itu data privat tidak pernah ikut dibangun ke situs, dan penulisan data (pipeline, kueri, merge) nanti dilakukan lewat server lokal di laptop.
 
 ## Alur data
@@ -52,7 +58,7 @@ Sumber (API, tabel web, PDF, file, agregat data terbatas)
 ## Status 0.1 (kerangka)
 
 Sudah berfungsi:
-- Navigasi empat modul, login PIN, pilihan enam warna dasar (kontras teks otomatis).
+- Navigasi empat modul, login PIN, halaman Settings khusus pemilik (warna dasar, PIN).
 - Wrangle › Sources: mengenali jenis tautan sumber dan membuat pipeline.
 - Wrangle › Pipelines: ganti nama kolom; header asli dan riwayat nama tetap tersimpan.
 - Create › SQL Studio: menyimpan kueri berversi beserta catatannya.

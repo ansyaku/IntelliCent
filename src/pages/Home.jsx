@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MODULES } from '../modules.js';
-import { Icon, Swatches, useAuth } from '../components/ui.jsx';
+import { Icon, useAuth } from '../components/ui.jsx';
 
 export default function Home() {
   const { authed } = useAuth();
@@ -26,13 +26,6 @@ export default function Home() {
               <p className="small muted">{m.desc}</p>
             </Link>
           ))}
-        </div>
-        <div className="card" style={{ display: 'flex', gap: 24, alignItems: 'center', flexWrap: 'wrap' }}>
-          <div style={{ flex: '1 1 320px' }}>
-            <h2>Warna dasar</h2>
-            <p className="small muted">Pilih warna yang dipakai di seluruh IntelliCent. Kontras teks disesuaikan otomatis.</p>
-          </div>
-          <Swatches />
         </div>
       </div>
     </>
