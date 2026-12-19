@@ -283,5 +283,23 @@
     "diperbarui_sumber": "2026-12-18 18:15:49"
    }
   ]
+ },
+ {
+  "kode": "JUMLAH_PELABUHAN",
+  "judul": "Jumlah Pelabuhan",
+  "deskripsi": "Dihimpun dari: Jenis dan Jumlah Pelabuhan di Indonesia (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 306,
+  "berkas": "data/official/JUMLAH_PELABUHAN.parquet",
+  "satuan": "Pelabuhan/Dermaga",
+  "keterangan": [
+   {
+    "judul": "Jenis dan Jumlah Pelabuhan di Indonesia (Kemenhub)",
+    "keterangan": "Data tahun 2022 saja (snapshot). Server mengenali parameter tahun, tetapi tahun lain belum tersedia di sumber."
+   }
+  ]
  }
 ]
