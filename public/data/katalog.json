@@ -321,5 +321,23 @@
     "diperbarui_sumber": "2026-12-01 13:10:29"
    }
   ]
+ },
+ {
+  "kode": "BANDARA_PENGGUNAAN",
+  "judul": "Bandara Penggunaan",
+  "deskripsi": "Dihimpun dari: Bandar Udara Menurut Penggunaannya (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 128,
+  "berkas": "data/official/BANDARA_PENGGUNAAN.parquet",
+  "satuan": "Unit",
+  "keterangan": [
+   {
+    "judul": "Bandar Udara Menurut Penggunaannya (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.3.2.01. Ditarik per tahun 2015 s.d. tahun berjalan; tahun kosong dilewati otomatis."
+   }
+  ]
  }
 ]

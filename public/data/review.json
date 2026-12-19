@@ -1,10 +1,10 @@
 {
- "dibuat": "2026-12-19 12:32",
+ "dibuat": "2026-12-19 12:33",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "kategori",
     "uraian",
@@ -15,8 +15,8 @@
     "nilai"
    ],
    "baris_staging": 128,
-   "baris_resmi": 0,
-   "baru": 128,
+   "baris_resmi": 128,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -31,64 +31,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "kategori": "Bandara Udara Menurut Penggunaannya",
-      "uraian": "Internasional untuk Opensky",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 5.0
-     },
-     {
-      "kategori": "Bandara Udara Menurut Penggunaannya",
-      "uraian": "Domestik",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 221.0
-     },
-     {
-      "kategori": "Bandara Udara Menurut Penggunaannya",
-      "uraian": "Internasional",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 36.0
-     },
-     {
-      "kategori": "Bandar Udara Berdasarkan Hirarki",
-      "uraian": "Pengumpan",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 227.0
-     },
-     {
-      "kategori": "Bandar Udara Berdasarkan Hirarki",
-      "uraian": "Pengumpul Skala Tersier",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 19.0
-     },
-     {
-      "kategori": "Bandar Udara Berdasarkan Hirarki",
-      "uraian": "Pengumpul Skala Primer",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 8.0
-     },
-     {
-      "kategori": "Bandar Udara Berdasarkan Hirarki",
-      "uraian": "Pengumpul Skala Sekunder",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 15.0
-     },
-     {
-      "kategori": "Bandara Berdasarkan Klasifikasi",
-      "uraian": "2B/2C/2D",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 55.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
