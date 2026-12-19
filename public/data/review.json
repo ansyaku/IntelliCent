@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 12:57",
+ "dibuat": "2026-12-19 12:58",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -178,8 +178,8 @@
   },
   {
    "dataset": "IZIN_RUTE_DOMESTIK",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "maskapai",
     "rute",
@@ -191,8 +191,8 @@
     "nilai"
    ],
    "baris_staging": 12516,
-   "baris_resmi": 0,
-   "baru": 12516,
+   "baris_resmi": 12516,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -207,72 +207,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
-      "rute": "CGK - AMQ",
-      "musim": "Summer",
-      "hari_operasi": "0030000",
-      "periode": "2025",
-      "nilai": 1.0
-     },
-     {
-      "maskapai": "PT. Wings Abadi",
-      "rute": "LUV - AMQ",
-      "musim": "Summer",
-      "hari_operasi": "1204067",
-      "periode": "2025",
-      "nilai": 5.0
-     },
-     {
-      "maskapai": "PT. Pelita Air Service",
-      "rute": "UPG - AMQ",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     },
-     {
-      "maskapai": "PT. Wings Abadi",
-      "rute": "BDJ - BPN",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     },
-     {
-      "maskapai": "PT. Citilink Indonesia",
-      "rute": "BDJ - CGK",
-      "musim": "Summer",
-      "hari_operasi": "1030500",
-      "periode": "2025",
-      "nilai": 3.0
-     },
-     {
-      "maskapai": "PT. Wings Abadi",
-      "rute": "BDJ - HMS",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     },
-     {
-      "maskapai": "PT. Lion Mentari",
-      "rute": "SRG - BDJ",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     },
-     {
-      "maskapai": "PT. Lion Mentari",
-      "rute": "BDJ - SUB",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

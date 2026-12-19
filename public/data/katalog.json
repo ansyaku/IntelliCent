@@ -339,5 +339,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.3.2.01. Ditarik per tahun 2015 s.d. tahun berjalan; tahun kosong dilewati otomatis."
    }
   ]
+ },
+ {
+  "kode": "IZIN_RUTE_DOMESTIK",
+  "judul": "Izin Rute Domestik",
+  "deskripsi": "Dihimpun dari: Izin Rute Penerbangan Domestik (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "",
+  "baris": 12516,
+  "berkas": "data/official/IZIN_RUTE_DOMESTIK.parquet",
+  "satuan": "Penerbangan/minggu",
+  "keterangan": [
+   {
+    "judul": "Izin Rute Penerbangan Domestik (Kemenhub)",
+    "keterangan": "Izin rute penerbangan domestik per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
+   }
+  ]
  }
 ]
