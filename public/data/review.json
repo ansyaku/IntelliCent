@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 18:19",
+ "dibuat": "2026-12-19 18:21",
  "dataset": [
   {
    "dataset": "ALUR_PELAYARAN",
@@ -737,8 +737,8 @@
   },
   {
    "dataset": "PETIKEMAS_PELINDO",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "operator",
     "satuan",
@@ -749,8 +749,8 @@
     "nilai"
    ],
    "baris_staging": 88,
-   "baris_resmi": 0,
-   "baru": 88,
+   "baris_resmi": 88,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -765,64 +765,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia I",
-      "satuan": "Teus",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 1261503.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia I",
-      "satuan": "Box",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 1594793.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia II",
-      "satuan": "Teus",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 6458802.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia II",
-      "satuan": "Box",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 9177056.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia III",
-      "satuan": "Teus",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 5016722.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia III",
-      "satuan": "Box",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 6474455.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia IV",
-      "satuan": "Teus",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 2138466.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia IV",
-      "satuan": "Box",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 2538924.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

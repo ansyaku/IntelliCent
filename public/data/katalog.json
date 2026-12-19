@@ -519,5 +519,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.06. Luas gudang dan lapangan penumpukan Pelindo I-IV (M2), 2015-2025."
    }
   ]
+ },
+ {
+  "kode": "PETIKEMAS_PELINDO",
+  "judul": "Petikemas Pelindo",
+  "deskripsi": "Dihimpun dari: Arus Peti Kemas Pelindo (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 88,
+  "berkas": "data/official/PETIKEMAS_PELINDO.parquet",
+  "satuan": "Box, Teus",
+  "keterangan": [
+   {
+    "judul": "Arus Peti Kemas Pelindo (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.10. Arus peti kemas Pelindo I-IV dalam satuan Box dan TEUs, 2015-2025."
+   }
+  ]
  }
 ]
