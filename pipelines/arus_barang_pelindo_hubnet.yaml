@@ -1,0 +1,18 @@
+id: arus_barang_pelindo_hubnet
+judul: "Arus Barang Pelindo (Kemenhub)"
+versi: 1
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/data_stathub_u?id_tabel=A.2.2.09&format=json"
+target:
+  dataset: ARUS_BARANG_PELINDO
+keterangan: "Statistik Perhubungan (StatHub) tabel A.2.2.09. Arus barang Pelindo I-IV (Ribuan Ton/m3), 2015-2025."
+konstan:
+  frekuensi: Tahunan
+kolom:
+  "uraian": operator
+  "frekuensi": frekuensi
+  "tahun": periode
+  "nilai": nilai
+jadwal: bulanan

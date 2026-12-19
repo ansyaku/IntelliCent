@@ -1,0 +1,19 @@
+id: alur_pelayaran_provinsi_hubnet
+judul: "Jumlah Alur Pelayaran menurut Provinsi (Kemenhub)"
+versi: 1
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/data_stathub_u?id_tabel=A.2.4.16&format=json"
+target:
+  dataset: ALUR_PELAYARAN
+keterangan: "Statistik Perhubungan (StatHub) tabel A.2.4.16. Jumlah alur pelayaran per provinsi, 2015-2024."
+konstan:
+  frekuensi: Tahunan
+kolom:
+  "uraian": wilayah
+  "frekuensi": frekuensi
+  "tahun": periode
+  "nilai": nilai
+distinct: true
+jadwal: bulanan

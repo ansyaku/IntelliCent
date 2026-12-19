@@ -1,0 +1,19 @@
+id: gudang_lapangan_pelindo_hubnet
+judul: "Luas Gudang dan Lapangan Penumpukan Pelindo (Kemenhub)"
+versi: 1
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/data_stathub_uk?id_tabel=A.2.2.06&format=json"
+target:
+  dataset: GUDANG_LAPANGAN_PELINDO
+keterangan: "Statistik Perhubungan (StatHub) tabel A.2.2.06. Luas gudang dan lapangan penumpukan Pelindo I-IV (M2), 2015-2025."
+konstan:
+  frekuensi: Tahunan
+kolom:
+  "kategori": operator
+  "uraian": jenis
+  "frekuensi": frekuensi
+  "tahun": periode
+  "nilai": nilai
+jadwal: bulanan
