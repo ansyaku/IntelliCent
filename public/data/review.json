@@ -37,8 +37,8 @@
   },
   {
    "dataset": "ARUS_BARANG_PELINDO",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "operator",
     "frekuensi",
@@ -48,8 +48,8 @@
     "nilai"
    ],
    "baris_staging": 44,
-   "baris_resmi": 0,
-   "baru": 44,
+   "baris_resmi": 44,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -64,56 +64,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia I",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 18812.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 58261.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia III",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 57022.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia IV Petikemas",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 67408.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia I",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 21329.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia II",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 52768.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia III",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 55751.0
-     },
-     {
-      "operator": "PT. (Persero) Pelabuhan Indonesia IV Petikemas",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 78261.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

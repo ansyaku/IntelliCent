@@ -447,5 +447,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.4.16. Jumlah alur pelayaran per provinsi, 2015-2024."
    }
   ]
+ },
+ {
+  "kode": "ARUS_BARANG_PELINDO",
+  "judul": "Arus Barang Pelindo",
+  "deskripsi": "Dihimpun dari: Arus Barang Pelindo (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 44,
+  "berkas": "data/official/ARUS_BARANG_PELINDO.parquet",
+  "satuan": "Ribuan Ton/m3",
+  "keterangan": [
+   {
+    "judul": "Arus Barang Pelindo (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.09. Arus barang Pelindo I-IV (Ribuan Ton/m3), 2015-2025."
+   }
+  ]
  }
 ]
