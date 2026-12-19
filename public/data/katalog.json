@@ -483,5 +483,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.18. Jumlah pelabuhan menurut status (Diusahakan, Tidak Diusahakan, TERSUS, TUKS), 2015-2025."
    }
   ]
+ },
+ {
+  "kode": "PELINDO_KELAS",
+  "judul": "Pelindo Kelas",
+  "deskripsi": "Dihimpun dari: Cabang dan Pelabuhan Pelindo menurut Kelas (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 264,
+  "berkas": "data/official/PELINDO_KELAS.parquet",
+  "satuan": "Cabang, Pelabuhan",
+  "keterangan": [
+   {
+    "judul": "Cabang dan Pelabuhan Pelindo menurut Kelas (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.01. Jumlah cabang/pelabuhan Pelindo 1-4 menurut kelas, 2015-2025. Satuan campuran (Cabang/Pelabuhan) dijadikan dimensi."
+   }
+  ]
  }
 ]
