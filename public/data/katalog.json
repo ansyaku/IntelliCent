@@ -357,5 +357,23 @@
     "keterangan": "Izin rute penerbangan domestik per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
    }
   ]
+ },
+ {
+  "kode": "IZIN_RUTE_INTERNASIONAL",
+  "judul": "Izin Rute Internasional",
+  "deskripsi": "Dihimpun dari: Izin Rute Penerbangan Internasional (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "",
+  "baris": 7563,
+  "berkas": "data/official/IZIN_RUTE_INTERNASIONAL.parquet",
+  "satuan": "Penerbangan/minggu",
+  "keterangan": [
+   {
+    "judul": "Izin Rute Penerbangan Internasional (Kemenhub)",
+    "keterangan": "Izin rute penerbangan internasional per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
+   }
+  ]
  }
 ]

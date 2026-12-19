@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 12:58",
+ "dibuat": "2026-12-19 13:00",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -214,8 +214,8 @@
   },
   {
    "dataset": "IZIN_RUTE_INTERNASIONAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "maskapai",
     "rute",
@@ -227,8 +227,8 @@
     "nilai"
    ],
    "baris_staging": 7563,
-   "baris_resmi": 0,
-   "baru": 7563,
+   "baris_resmi": 7563,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -243,72 +243,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "maskapai": "Jetstar Airways",
-      "rute": "ADL - DPS",
-      "musim": "Summer",
-      "hari_operasi": "1030507",
-      "periode": "2025",
-      "nilai": 4.0
-     },
-     {
-      "maskapai": "Jetstar Airways",
-      "rute": "ADL - DPS",
-      "musim": "Summer",
-      "hari_operasi": "1030007",
-      "periode": "2025",
-      "nilai": 3.0
-     },
-     {
-      "maskapai": "Etihad Airways",
-      "rute": "CGK - AUH",
-      "musim": "Summer",
-      "hari_operasi": "0030000",
-      "periode": "2025",
-      "nilai": 1.0
-     },
-     {
-      "maskapai": "Etihad Airways",
-      "rute": "AUH - CGK",
-      "musim": "Summer",
-      "hari_operasi": "0000500",
-      "periode": "2025",
-      "nilai": 1.0
-     },
-     {
-      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
-      "rute": "CGK - BKK",
-      "musim": "Summer",
-      "hari_operasi": "0030000",
-      "periode": "2025",
-      "nilai": 1.0
-     },
-     {
-      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
-      "rute": "BKK - CGK",
-      "musim": "Summer",
-      "hari_operasi": "1204567",
-      "periode": "2025",
-      "nilai": 6.0
-     },
-     {
-      "maskapai": "Jetstar Airways",
-      "rute": "BNE - DPS",
-      "musim": "Summer",
-      "hari_operasi": "0204060",
-      "periode": "2025",
-      "nilai": 3.0
-     },
-     {
-      "maskapai": "Malindo Airways Sdn Bhd",
-      "rute": "BNE - DPS",
-      "musim": "Summer",
-      "hari_operasi": "1234567",
-      "periode": "2025",
-      "nilai": 7.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
