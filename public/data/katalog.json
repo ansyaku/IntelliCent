@@ -8,7 +8,9 @@
   "sumber": "BIS",
   "frekuensi": "Bulanan",
   "baris": 17681,
-  "berkas": "data/official/KURS_USD.parquet"
+  "berkas": "data/official/KURS_USD.parquet",
+  "topik": "Perekonomian",
+  "subtopik": "Moneter"
  },
  {
   "kode": "SUKU_BUNGA_KEBIJAKAN",
@@ -19,7 +21,9 @@
   "sumber": "BIS",
   "frekuensi": "Harian",
   "baris": 2745,
-  "berkas": "data/official/SUKU_BUNGA_KEBIJAKAN.parquet"
+  "berkas": "data/official/SUKU_BUNGA_KEBIJAKAN.parquet",
+  "topik": "Perekonomian",
+  "subtopik": "Moneter"
  },
  {
   "kode": "WDI_AIR",
@@ -30,7 +34,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 6118,
-  "berkas": "data/official/WDI_AIR.parquet"
+  "berkas": "data/official/WDI_AIR.parquet",
+  "topik": "Energi",
+  "subtopik": "Air"
  },
  {
   "kode": "WDI_FISKAL",
@@ -41,7 +47,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 11595,
-  "berkas": "data/official/WDI_FISKAL.parquet"
+  "berkas": "data/official/WDI_FISKAL.parquet",
+  "topik": "Perekonomian",
+  "subtopik": "Fiskal"
  },
  {
   "kode": "WDI_KEPENDUDUKAN",
@@ -52,7 +60,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 19338,
-  "berkas": "data/official/WDI_KEPENDUDUKAN.parquet"
+  "berkas": "data/official/WDI_KEPENDUDUKAN.parquet",
+  "topik": "Lainnya",
+  "subtopik": null
  },
  {
   "kode": "WDI_LINGKUNGAN",
@@ -63,7 +73,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 2899,
-  "berkas": "data/official/WDI_LINGKUNGAN.parquet"
+  "berkas": "data/official/WDI_LINGKUNGAN.parquet",
+  "topik": "Lainnya",
+  "subtopik": null
  },
  {
   "kode": "WDI_ENERGI",
@@ -74,7 +86,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 7447,
-  "berkas": "data/official/WDI_ENERGI.parquet"
+  "berkas": "data/official/WDI_ENERGI.parquet",
+  "topik": "Energi",
+  "subtopik": "Lainnya"
  },
  {
   "kode": "WDI_NERACA_NASIONAL",
@@ -85,7 +99,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 45196,
-  "berkas": "data/official/WDI_NERACA_NASIONAL.parquet"
+  "berkas": "data/official/WDI_NERACA_NASIONAL.parquet",
+  "topik": "Lainnya",
+  "subtopik": null
  },
  {
   "kode": "WDI_HARGA_MONETER",
@@ -96,7 +112,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 15421,
-  "berkas": "data/official/WDI_HARGA_MONETER.parquet"
+  "berkas": "data/official/WDI_HARGA_MONETER.parquet",
+  "topik": "Perekonomian",
+  "subtopik": "Moneter"
  },
  {
   "kode": "WDI_PERBANKAN",
@@ -107,7 +125,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 5343,
-  "berkas": "data/official/WDI_PERBANKAN.parquet"
+  "berkas": "data/official/WDI_PERBANKAN.parquet",
+  "topik": "Lainnya",
+  "subtopik": null
  },
  {
   "kode": "WDI_KEUANGAN_INTERNASIONAL",
@@ -118,7 +138,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 16526,
-  "berkas": "data/official/WDI_KEUANGAN_INTERNASIONAL.parquet"
+  "berkas": "data/official/WDI_KEUANGAN_INTERNASIONAL.parquet",
+  "topik": "Lainnya",
+  "subtopik": null
  },
  {
   "kode": "WDI_PERDAGANGAN",
@@ -129,7 +151,9 @@
   "sumber": "Bank Dunia",
   "frekuensi": "Tahunan",
   "baris": 44899,
-  "berkas": "data/official/WDI_PERDAGANGAN.parquet"
+  "berkas": "data/official/WDI_PERDAGANGAN.parquet",
+  "topik": "Perekonomian",
+  "subtopik": "International Trade"
  },
  {
   "kode": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -148,7 +172,9 @@
     "catatan_sumber": "- Sumber : Kantor Administrasi Pelabuhan\n- Mulai tahun 2022, series bongkar muat barang angkutan laut dilakukan penyesuaian data terhadap penambahan ataupun pengurangan cakupan pelabuhan sesuai pengelolaan PT Pelabuhan Indonesia (Persero).",
     "diperbarui_sumber": "2026-12-01 12:56:23"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "BONGKAR_MUAT_LAUT_LUAR_NEGERI",
@@ -167,7 +193,9 @@
     "catatan_sumber": "Sumber : PT Pelabuhan Indonesia (Persero).",
     "diperbarui_sumber": "2026-12-01 12:56:54"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "BONGKAR_MUAT_UDARA_LUAR_NEGERI",
@@ -187,7 +215,9 @@
     "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n- Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
     "diperbarui_sumber": "2026-12-01 13:10:48"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "BONGKAR_MUAT_UDARA_DALAM_NEGERI",
@@ -206,7 +236,9 @@
     "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n- Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
     "diperbarui_sumber": "2026-12-01 13:10:38"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "PENUMPANG_LAUT_DOMESTIK",
@@ -225,7 +257,9 @@
     "catatan_sumber": "Sumber: Pelabuhan Laut-SIMOPPEL",
     "diperbarui_sumber": "2026-12-18 18:15:23"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "PENUMPANG_KERETA_API",
@@ -244,7 +278,9 @@
     "catatan_sumber": "Sumber: PT (Persero) Kereta Api Indonesia dan Kereta Commuter Indonesia\n\n- Data LRT terdiri dari LRT Jabodebek, LRT Sumatera Selatan, dan LRT Jakarta\n\n- Data LRT Jabodebek tersedia mulai dari bulan Agustus 2023\n\n- Data kereta cepat Whoosh tersedia mulai dari bulan Oktober 2023\n\n-  Data kereta Sulawesi tersedia mulai dari bulan Januari 2023\n- Data 2025: Angka Sementara",
     "diperbarui_sumber": "2026-12-18 18:16:35"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Darat"
  },
  {
   "kode": "PENUMPANG_UDARA_INTERNASIONAL",
@@ -263,7 +299,9 @@
     "catatan_sumber": "Sumber: Laporan tahunan dari PT. Angkasa Pura I dan II; Laporan Bandar Udara- Dokumen III/1",
     "diperbarui_sumber": "2026-12-18 18:16:18"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "PENUMPANG_UDARA_DOMESTIK",
@@ -282,7 +320,9 @@
     "catatan_sumber": "Sumber: Laporan tahunan dari PT. Angkasa Pura I dan II; Laporan Bandar Udara- Dokumen III/1",
     "diperbarui_sumber": "2026-12-18 18:15:49"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "JUMLAH_PELABUHAN",
@@ -300,7 +340,9 @@
     "judul": "Jenis dan Jumlah Pelabuhan di Indonesia (Kemenhub)",
     "keterangan": "Data tahun 2022 saja (snapshot). Server mengenali parameter tahun, tetapi tahun lain belum tersedia di sumber."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "PENUMPANG_UDARA_INTERNASIONAL_BANDARA",
@@ -320,7 +362,9 @@
     "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n-Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
     "diperbarui_sumber": "2026-12-01 13:10:29"
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "BANDARA_PENGGUNAAN",
@@ -338,7 +382,9 @@
     "judul": "Bandar Udara Menurut Penggunaannya (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.3.2.01. Ditarik per tahun 2015 s.d. tahun berjalan; tahun kosong dilewati otomatis."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "IZIN_RUTE_DOMESTIK",
@@ -356,7 +402,9 @@
     "judul": "Izin Rute Penerbangan Domestik (Kemenhub)",
     "keterangan": "Izin rute penerbangan domestik per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "IZIN_RUTE_INTERNASIONAL",
@@ -374,7 +422,9 @@
     "judul": "Izin Rute Penerbangan Internasional (Kemenhub)",
     "keterangan": "Izin rute penerbangan internasional per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "SEAT_UDARA_INTERNASIONAL",
@@ -392,7 +442,9 @@
     "judul": "Kapasitas Tempat Duduk Angkutan Udara Internasional (Kemenhub)",
     "keterangan": "Kapasitas tempat duduk penerbangan internasional per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "SEAT_UDARA_DOMESTIK",
@@ -410,7 +462,9 @@
     "judul": "Kapasitas Tempat Duduk Angkutan Udara Domestik (Kemenhub)",
     "keterangan": "Kapasitas tempat duduk penerbangan domestik per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Udara"
  },
  {
   "kode": "KAPASITAS_KURSI_KA",
@@ -428,7 +482,9 @@
     "judul": "Kapasitas Tempat Duduk Kereta Api (Kemenhub)",
     "keterangan": "Kapasitas tempat duduk kereta api per bulan menurut layanan dan sub-layanan."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Darat"
  },
  {
   "kode": "ALUR_PELAYARAN",
@@ -446,7 +502,9 @@
     "judul": "Jumlah Alur Pelayaran menurut Provinsi (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.4.16. Jumlah alur pelayaran per provinsi, 2015-2024."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "ARUS_BARANG_PELINDO",
@@ -464,7 +522,9 @@
     "judul": "Arus Barang Pelindo (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.09. Arus barang Pelindo I-IV (Ribuan Ton/m3), 2015-2025."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "PELABUHAN_PENGUSAHAAN",
@@ -482,7 +542,9 @@
     "judul": "Jumlah Pelabuhan menurut Status Pengusahaan (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.18. Jumlah pelabuhan menurut status (Diusahakan, Tidak Diusahakan, TERSUS, TUKS), 2015-2025."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "PELINDO_KELAS",
@@ -500,7 +562,9 @@
     "judul": "Cabang dan Pelabuhan Pelindo menurut Kelas (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.01. Jumlah cabang/pelabuhan Pelindo 1-4 menurut kelas, 2015-2025. Satuan campuran (Cabang/Pelabuhan) dijadikan dimensi."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "GUDANG_LAPANGAN_PELINDO",
@@ -518,7 +582,9 @@
     "judul": "Luas Gudang dan Lapangan Penumpukan Pelindo (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.06. Luas gudang dan lapangan penumpukan Pelindo I-IV (M2), 2015-2025."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  },
  {
   "kode": "PETIKEMAS_PELINDO",
@@ -536,6 +602,8 @@
     "judul": "Arus Peti Kemas Pelindo (Kemenhub)",
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.10. Arus peti kemas Pelindo I-IV dalam satuan Box dan TEUs, 2015-2025."
    }
-  ]
+  ],
+  "topik": "Transportasi",
+  "subtopik": "Transportasi Laut"
  }
 ]

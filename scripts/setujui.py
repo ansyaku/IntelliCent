@@ -22,6 +22,14 @@ WIB = dt.timezone(dt.timedelta(hours=7))
 SINGKATAN = {'USD', 'IDR', 'WDI', 'BI', 'BPS', 'BIS', 'PDB', 'LU', 'ASEAN', 'G20'}
 
 
+def topik_untuk(ds):
+    """Topik & subtopik dataset dari scripts/ref/topik.json (default: Lainnya)."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ref', 'topik.json')
+    peta = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+    t = peta.get(ds) or ['Lainnya', None]
+    return t[0], (t[1] if len(t) > 1 else None)
+
+
 def pipelines_untuk(ds):
     """Pipeline yang mengisi dataset ini: judul, keterangan (ditulis di YAML), satuan & catatan sumber (meta)."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -72,6 +80,7 @@ def setujui(ds):
         'baris': info['baris'],
         'berkas': f'data/official/{ds}.parquet',
     }
+    entri['topik'], entri['subtopik'] = topik_untuk(ds)
     if satuan:
         entri['satuan'] = ', '.join(satuan)
     # Keterangan data selalu diambil ulang dari pipeline (bukan disalin dari versi lama).
