@@ -411,5 +411,23 @@
     "keterangan": "Kapasitas tempat duduk penerbangan domestik per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
    }
   ]
+ },
+ {
+  "kode": "KAPASITAS_KURSI_KA",
+  "judul": "Kapasitas Kursi Ka",
+  "deskripsi": "Dihimpun dari: Kapasitas Tempat Duduk Kereta Api (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Bulanan",
+  "baris": 630,
+  "berkas": "data/official/KAPASITAS_KURSI_KA.parquet",
+  "satuan": "Kursi",
+  "keterangan": [
+   {
+    "judul": "Kapasitas Tempat Duduk Kereta Api (Kemenhub)",
+    "keterangan": "Kapasitas tempat duduk kereta api per bulan menurut layanan dan sub-layanan."
+   }
+  ]
  }
 ]
