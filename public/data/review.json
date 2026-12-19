@@ -1,6 +1,98 @@
 {
- "dibuat": "2026-12-19 12:28",
+ "dibuat": "2026-12-19 12:32",
  "dataset": [
+  {
+   "dataset": "BANDARA_PENGGUNAAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "kategori",
+    "uraian",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 128,
+   "baris_resmi": 0,
+   "baru": 128,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "bandara_penggunaan_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 128,
+     "periode_awal": "2015",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 12:28"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "kategori": "Bandara Udara Menurut Penggunaannya",
+      "uraian": "Internasional untuk Opensky",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 5.0
+     },
+     {
+      "kategori": "Bandara Udara Menurut Penggunaannya",
+      "uraian": "Domestik",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 221.0
+     },
+     {
+      "kategori": "Bandara Udara Menurut Penggunaannya",
+      "uraian": "Internasional",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 36.0
+     },
+     {
+      "kategori": "Bandar Udara Berdasarkan Hirarki",
+      "uraian": "Pengumpan",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 227.0
+     },
+     {
+      "kategori": "Bandar Udara Berdasarkan Hirarki",
+      "uraian": "Pengumpul Skala Tersier",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 19.0
+     },
+     {
+      "kategori": "Bandar Udara Berdasarkan Hirarki",
+      "uraian": "Pengumpul Skala Primer",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 8.0
+     },
+     {
+      "kategori": "Bandar Udara Berdasarkan Hirarki",
+      "uraian": "Pengumpul Skala Sekunder",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 15.0
+     },
+     {
+      "kategori": "Bandara Berdasarkan Klasifikasi",
+      "uraian": "2B/2C/2D",
+      "frekuensi": "Tahunan",
+      "periode": "2025",
+      "nilai": 55.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
    "status": "tidak ada perubahan",

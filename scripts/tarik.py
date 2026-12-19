@@ -153,14 +153,37 @@ def tarik_data360(p, raw_dir, stamp):
 def tarik_hubnet(p, raw_dir, stamp):
     """Hubnet Kemenhub (get-data-api): JSON array datar -> satu CSV.
 
-    Menambah kolom konstan `frekuensi`; `satuan` dari data dipindah ke meta katalog.
+    Bila URL punya parameter `tahun` dan pipeline mengisi `sumber.tahun_awal`,
+    tarik per tahun dari tahun_awal s.d. tahun_akhir (default: tahun berjalan);
+    tahun yang kosong dilewati. Menambah kolom konstan `frekuensi`; `satuan`
+    dari data dipindah ke meta katalog.
     """
     import csv
-    url = p['sumber']['url']
-    raw_json = os.path.join(raw_dir, f'{stamp}.json')
-    curl(url, raw_json)
-    d = json.load(open(raw_json, encoding='utf-8'))
-    if not isinstance(d, list) or not d:
+    from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
+    s = p['sumber']
+    u = urlsplit(s['url'])
+    q = parse_qsl(u.query, keep_blank_values=True)
+
+    def ambil(url, label):
+        rj = os.path.join(raw_dir, f'{stamp}.{label}.json')
+        curl(url, rj)
+        dd = json.load(open(rj, encoding='utf-8'))
+        if not isinstance(dd, list):
+            raise RuntimeError('Respons hubnet bukan array JSON.')
+        return dd
+
+    if any(k == 'tahun' for k, _ in q) and s.get('tahun_awal'):
+        awal = int(s['tahun_awal'])
+        akhir = int(s.get('tahun_akhir') or dt.datetime.now(WIB).year)
+        d = []
+        for th in range(awal, akhir + 1):
+            qi = [(k, str(th) if k == 'tahun' else v) for k, v in q]
+            rows = ambil(urlunsplit(u._replace(query=urlencode(qi))), th)
+            if rows:
+                d += rows
+    else:
+        d = ambil(s['url'], 'all')
+    if not d:
         raise RuntimeError('Respons hubnet kosong atau bukan array JSON.')
     kolom = p.get('kolom') or {}
     asal = [k for k in kolom if k != 'frekuensi']  # kolom konstan diisi di sini, bukan dari sumber
@@ -282,7 +305,7 @@ def pilih_penarik(url):
 
 # ---------- Pemetaan ke staging ----------
 
-KOLOM_NILAI = {'OBS_VALUE', 'chart[1]', 'datacontent', 'jumlah'}
+KOLOM_NILAI = {'OBS_VALUE', 'chart[1]', 'datacontent', 'jumlah', 'nilai'}
 KOLOM_WAKTU = {'TIME_PERIOD', 'chart[0]', 'tahun+turtahun', 'tahun'}
 
 
