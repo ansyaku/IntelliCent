@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 16:39",
+ "dibuat": "2026-12-19 16:40",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -731,8 +731,8 @@
   },
   {
    "dataset": "SEAT_UDARA_INTERNASIONAL",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "maskapai",
     "asal",
@@ -745,8 +745,8 @@
     "nilai"
    ],
    "baris_staging": 15171,
-   "baris_resmi": 0,
-   "baru": 15171,
+   "baris_resmi": 15171,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -761,80 +761,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "maskapai": "Etihad Airways",
-      "asal": "Abu Dhabi(AUH)",
-      "tujuan": "Denpasar(DPS)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 10054.0
-     },
-     {
-      "maskapai": "Etihad Airways",
-      "asal": "Abu Dhabi(AUH)",
-      "tujuan": "Tangerang(CGK)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 19004.0
-     },
-     {
-      "maskapai": "Etihad Airways",
-      "asal": "Abu Dhabi(AUH)",
-      "tujuan": "Medan(KNO)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 2080.0
-     },
-     {
-      "maskapai": "Jetstar Airways",
-      "asal": "Adelaide(ADL)",
-      "tujuan": "Denpasar(DPS)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 11368.0
-     },
-     {
-      "maskapai": "Indonesia AirAsia",
-      "asal": "Adelaide(ADL)",
-      "tujuan": "Denpasar(DPS)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 3240.0
-     },
-     {
-      "maskapai": "EMIRATES AIRLINES",
-      "asal": "Al Garhoud(dxb)",
-      "tujuan": "Denpasar(DPS)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 27521.0
-     },
-     {
-      "maskapai": "EMIRATES AIRLINES",
-      "asal": "Al Garhoud(dxb)",
-      "tujuan": "Tangerang(CGK)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 22538.0
-     },
-     {
-      "maskapai": "Garuda Indonesia",
-      "asal": "Amsterdam(AMS)",
-      "tujuan": "Tangerang(CGK)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 3537.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

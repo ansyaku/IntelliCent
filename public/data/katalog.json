@@ -375,5 +375,23 @@
     "keterangan": "Izin rute penerbangan internasional per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
    }
   ]
+ },
+ {
+  "kode": "SEAT_UDARA_INTERNASIONAL",
+  "judul": "Seat Udara Internasional",
+  "deskripsi": "Dihimpun dari: Kapasitas Tempat Duduk Angkutan Udara Internasional (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Bulanan",
+  "baris": 15171,
+  "berkas": "data/official/SEAT_UDARA_INTERNASIONAL.parquet",
+  "satuan": "Kursi",
+  "keterangan": [
+   {
+    "judul": "Kapasitas Tempat Duduk Angkutan Udara Internasional (Kemenhub)",
+    "keterangan": "Kapasitas tempat duduk penerbangan internasional per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
+   }
+  ]
  }
 ]
