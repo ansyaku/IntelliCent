@@ -301,5 +301,25 @@
     "keterangan": "Data tahun 2022 saja (snapshot). Server mengenali parameter tahun, tetapi tahun lain belum tersedia di sumber."
    }
   ]
+ },
+ {
+  "kode": "PENUMPANG_UDARA_INTERNASIONAL_BANDARA",
+  "judul": "Penumpang Udara Internasional Bandara",
+  "deskripsi": "Dihimpun dari: Jumlah Penumpang Pesawat Internasional di 4 Bandara Utama (BPS).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "BPS",
+  "frekuensi": "Bulanan, Tahunan",
+  "baris": 2172,
+  "berkas": "data/official/PENUMPANG_UDARA_INTERNASIONAL_BANDARA.parquet",
+  "satuan": "Orang",
+  "keterangan": [
+   {
+    "judul": "Jumlah Penumpang Pesawat Internasional di 4 Bandara Utama (BPS)",
+    "keterangan": "Ditemukan saat penarikan 19 Des 2026: kedatangan November dan Desember 2024 tampak tertukar di sumber. 'Bandara Lainnya' Desember 2024 tercatat 1.551.112 orang (bulan lain sekitar 90–180 ribu), sedangkan TOTAL November 2024 tercatat 123.788. Bila kedua angka itu ditukar, TOTAL November dan Desember sama dengan jumlah bandaranya, dan jumlah 12 bulan 'Bandara Lainnya' sama dengan angka Tahunan 2024 (1.402.311). Data disimpan apa adanya dari BPS. Selisih kecil lain: Keberangkatan Mei 2026 (TOTAL lebih 50 orang) dan Transit September 2026 (lebih 1 orang).",
+    "catatan_sumber": "- Sumber : PT (Persero) Angkasa Pura I and II.\n-Sejak Agustus 2023, Bandara Polonia berganti menjadi Bandara Kualanamu",
+    "diperbarui_sumber": "2026-12-01 13:10:29"
+   }
+  ]
  }
 ]

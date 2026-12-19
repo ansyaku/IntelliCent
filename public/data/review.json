@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 12:26",
+ "dibuat": "2026-12-19 12:28",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -387,8 +387,8 @@
   },
   {
    "dataset": "PENUMPANG_UDARA_INTERNASIONAL_BANDARA",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "bandara",
     "kategori",
@@ -399,8 +399,8 @@
     "nilai"
    ],
    "baris_staging": 2172,
-   "baris_resmi": 0,
-   "baru": 2172,
+   "baris_resmi": 2172,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -415,64 +415,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Keberangkatan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 133503.0
-     },
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Kedatangan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 128092.0
-     },
-     {
-      "bandara": "Bandara Lainnya",
-      "kategori": "Transit",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 296.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Keberangkatan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 98376.0
-     },
-     {
-      "bandara": "Juanda-Surabaya",
-      "kategori": "Kedatangan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 91527.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Keberangkatan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 85634.0
-     },
-     {
-      "bandara": "Kualanamu-Medan",
-      "kategori": "Kedatangan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 94134.0
-     },
-     {
-      "bandara": "Ngurah Rai-Bali",
-      "kategori": "Keberangkatan",
-      "frekuensi": "Bulanan",
-      "periode": "2026-10",
-      "nilai": 706424.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
