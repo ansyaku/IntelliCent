@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 16:40",
+ "dibuat": "2026-12-19 16:41",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -621,8 +621,8 @@
   },
   {
    "dataset": "SEAT_UDARA_DOMESTIK",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "maskapai",
     "asal",
@@ -635,8 +635,8 @@
     "nilai"
    ],
    "baris_staging": 32882,
-   "baris_resmi": 0,
-   "baru": 32882,
+   "baris_resmi": 32882,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -651,80 +651,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "maskapai": "Wings Air",
-      "asal": "Alor(ARD)",
-      "tujuan": "Kupang(KOE)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 1872.0
-     },
-     {
-      "maskapai": "Wings Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Dobo(DOB)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 1800.0
-     },
-     {
-      "maskapai": "Batik Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Makassar(UPG)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 4524.0
-     },
-     {
-      "maskapai": "Lion Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Makassar(UPG)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 5982.0
-     },
-     {
-      "maskapai": "Trigana Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Moa(JIO)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 624.0
-     },
-     {
-      "maskapai": "Trigana Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Namrole(NRE)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 672.0
-     },
-     {
-      "maskapai": "Wings Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Pulau Buru(NAM)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 1800.0
-     },
-     {
-      "maskapai": "Trigana Air",
-      "asal": "Ambon(AMQ)",
-      "tujuan": "Sanana(SQN)",
-      "musim": "Winter 2025",
-      "frekuensi": "Bulanan",
-      "periode": "2025-12",
-      "nilai": 336.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }

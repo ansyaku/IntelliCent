@@ -393,5 +393,23 @@
     "keterangan": "Kapasitas tempat duduk penerbangan internasional per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
    }
   ]
+ },
+ {
+  "kode": "SEAT_UDARA_DOMESTIK",
+  "judul": "Seat Udara Domestik",
+  "deskripsi": "Dihimpun dari: Kapasitas Tempat Duduk Angkutan Udara Domestik (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Bulanan",
+  "baris": 32882,
+  "berkas": "data/official/SEAT_UDARA_DOMESTIK.parquet",
+  "satuan": "Kursi",
+  "keterangan": [
+   {
+    "judul": "Kapasitas Tempat Duduk Angkutan Udara Domestik (Kemenhub)",
+    "keterangan": "Kapasitas tempat duduk penerbangan domestik per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
+   }
+  ]
  }
 ]
