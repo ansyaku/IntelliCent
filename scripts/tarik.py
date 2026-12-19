@@ -73,7 +73,8 @@ def sensor(teks):
 
 
 def curl(url, tujuan):
-    r = subprocess.run(['curl', '-sSL', '--fail', '--retry', '2', '--max-time', '300',
+    r = subprocess.run(['curl', '-sSL', '--fail', '--retry', '4', '--retry-delay', '2',
+                        '--retry-all-errors', '--connect-timeout', '30', '--max-time', '300',
                         '-A', UA, '-o', tujuan, url], capture_output=True, text=True)
     if r.returncode:
         raise RuntimeError(f'Unduhan gagal (curl {r.returncode}: {r.stderr.strip()}) untuk {sensor(url)}')
@@ -185,6 +186,11 @@ def tarik_hubnet(p, raw_dir, stamp):
         d = ambil(s['url'], 'all')
     if not d:
         raise RuntimeError('Respons hubnet kosong atau bukan array JSON.')
+    if p.get('periode_bulan'):  # gabung tahun+bulan -> kolom sintetis 'periode_ym' = YYYY-MM
+        for r in d:
+            th, bl = r.get('tahun'), r.get('bulan')
+            if th not in (None, '') and bl not in (None, ''):
+                r['periode_ym'] = f'{int(th)}-{int(bl):02d}'
     kolom = p.get('kolom') or {}
     konst = p.get('konstan') or {}   # kolom konstan (mis. frekuensi: Tahunan), diisi di sini bukan dari sumber
     asal = [k for k in kolom if k not in konst]

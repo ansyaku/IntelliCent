@@ -1,0 +1,21 @@
+id: kapasitas_kursi_ka_hubnet
+judul: "Kapasitas Tempat Duduk Kereta Api (Kemenhub)"
+versi: 1
+satuan: "Kursi"
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/data_seat_ka?&format=json"
+target:
+  dataset: KAPASITAS_KURSI_KA
+keterangan: "Kapasitas tempat duduk kereta api per bulan menurut layanan dan sub-layanan."
+periode_bulan: true
+konstan:
+  frekuensi: Bulanan
+kolom:
+  "layanan": layanan
+  "sub_layanan": sub_layanan
+  "frekuensi": frekuensi
+  "periode_ym": periode
+  "kapasitas": nilai
+jadwal: bulanan

@@ -1,0 +1,24 @@
+id: seat_udara_domestik_hubnet
+judul: "Kapasitas Tempat Duduk Angkutan Udara Domestik (Kemenhub)"
+versi: 1
+satuan: "Kursi"
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/data_seat_udara?rute=domestik&tahun=2023&format=json"
+  tahun_awal: 2023
+target:
+  dataset: SEAT_UDARA_DOMESTIK
+keterangan: "Kapasitas tempat duduk penerbangan domestik per bulan menurut maskapai dan pasangan bandara. Kolom musim (Summer/Winter) dari sumber dipertahankan."
+periode_bulan: true
+konstan:
+  frekuensi: Bulanan
+kolom:
+  "operator_maskapai": maskapai
+  "departure_airport": asal
+  "arrival_airport": tujuan
+  "periode": musim
+  "frekuensi": frekuensi
+  "periode_ym": periode
+  "kapasitas": nilai
+jadwal: bulanan

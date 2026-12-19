@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 13:00",
+ "dibuat": "2026-12-19 16:39",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -285,6 +285,98 @@
    }
   },
   {
+   "dataset": "KAPASITAS_KURSI_KA",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "layanan",
+    "sub_layanan",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 630,
+   "baris_resmi": 0,
+   "baru": 630,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "kapasitas_kursi_ka_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 630,
+     "periode_awal": "2024-01",
+     "periode_akhir": "2026-11",
+     "ditarik_pada": "2026-12-19 16:28"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "layanan": "KA Antar Kota",
+      "sub_layanan": null,
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 3941008.0
+     },
+     {
+      "layanan": "Kereta Cepat Jakarta - Bandung",
+      "sub_layanan": null,
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 1108845.0
+     },
+     {
+      "layanan": "KA Perkotaan (Lokal)",
+      "sub_layanan": null,
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 4278692.0
+     },
+     {
+      "layanan": "KRL",
+      "sub_layanan": "KRL Jabodetabek",
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 64270104.0
+     },
+     {
+      "layanan": "KRL",
+      "sub_layanan": "KRL Yogyakarta",
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 1281600.0
+     },
+     {
+      "layanan": "KA Bandara",
+      "sub_layanan": "Ka Bandara SHIA",
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 522240.0
+     },
+     {
+      "layanan": "KA Bandara",
+      "sub_layanan": "Ka Bandara Kualanamu",
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 0.0
+     },
+     {
+      "layanan": "KA Bandara",
+      "sub_layanan": "Ka Bandara Minangkabau",
+      "frekuensi": "Bulanan",
+      "periode": "2026-11",
+      "nilai": 70560.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
    "dataset": "KURS_USD",
    "status": "tidak ada perubahan",
    "ada_resmi": true,
@@ -523,6 +615,226 @@
    ],
    "contoh": {
     "baru": [],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "SEAT_UDARA_DOMESTIK",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "maskapai",
+    "asal",
+    "tujuan",
+    "musim",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 32882,
+   "baris_resmi": 0,
+   "baru": 32882,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "seat_udara_domestik_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 32882,
+     "periode_awal": "2023-01",
+     "periode_akhir": "2025-12",
+     "ditarik_pada": "2026-12-19 16:29"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "maskapai": "Wings Air",
+      "asal": "Alor(ARD)",
+      "tujuan": "Kupang(KOE)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 1872.0
+     },
+     {
+      "maskapai": "Wings Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Dobo(DOB)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 1800.0
+     },
+     {
+      "maskapai": "Batik Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Makassar(UPG)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 4524.0
+     },
+     {
+      "maskapai": "Lion Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Makassar(UPG)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 5982.0
+     },
+     {
+      "maskapai": "Trigana Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Moa(JIO)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 624.0
+     },
+     {
+      "maskapai": "Trigana Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Namrole(NRE)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 672.0
+     },
+     {
+      "maskapai": "Wings Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Pulau Buru(NAM)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 1800.0
+     },
+     {
+      "maskapai": "Trigana Air",
+      "asal": "Ambon(AMQ)",
+      "tujuan": "Sanana(SQN)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 336.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "SEAT_UDARA_INTERNASIONAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "maskapai",
+    "asal",
+    "tujuan",
+    "musim",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 15171,
+   "baris_resmi": 0,
+   "baru": 15171,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "seat_udara_internasional_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 15171,
+     "periode_awal": "2023-01",
+     "periode_akhir": "2025-12",
+     "ditarik_pada": "2026-12-19 16:29"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "maskapai": "Etihad Airways",
+      "asal": "Abu Dhabi(AUH)",
+      "tujuan": "Denpasar(DPS)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 10054.0
+     },
+     {
+      "maskapai": "Etihad Airways",
+      "asal": "Abu Dhabi(AUH)",
+      "tujuan": "Tangerang(CGK)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 19004.0
+     },
+     {
+      "maskapai": "Etihad Airways",
+      "asal": "Abu Dhabi(AUH)",
+      "tujuan": "Medan(KNO)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 2080.0
+     },
+     {
+      "maskapai": "Jetstar Airways",
+      "asal": "Adelaide(ADL)",
+      "tujuan": "Denpasar(DPS)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 11368.0
+     },
+     {
+      "maskapai": "Indonesia AirAsia",
+      "asal": "Adelaide(ADL)",
+      "tujuan": "Denpasar(DPS)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 3240.0
+     },
+     {
+      "maskapai": "EMIRATES AIRLINES",
+      "asal": "Al Garhoud(dxb)",
+      "tujuan": "Denpasar(DPS)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 27521.0
+     },
+     {
+      "maskapai": "EMIRATES AIRLINES",
+      "asal": "Al Garhoud(dxb)",
+      "tujuan": "Tangerang(CGK)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 22538.0
+     },
+     {
+      "maskapai": "Garuda Indonesia",
+      "asal": "Amsterdam(AMS)",
+      "tujuan": "Tangerang(CGK)",
+      "musim": "Winter 2025",
+      "frekuensi": "Bulanan",
+      "periode": "2025-12",
+      "nilai": 3537.0
+     }
+    ],
     "direvisi": [],
     "hilang": []
    }
