@@ -46,6 +46,15 @@ const KOLOM_DATA360 = [
   k('TIME_PERIOD', 'Time period', 'periode', 'Waktu'),
   k('OBS_VALUE', 'Observation value', 'nilai', 'Nilai'),
 ];
+// Hubnet Kemenhub (get-data-api, JSON array datar). Kolom mengikuti isi dataset;
+// contoh di bawah untuk dataset pelabuhan. `frekuensi` ditambahkan penarik.
+const KOLOM_HUBNET = [
+  k('wilayah', 'Wilayah/provinsi', 'wilayah', 'Dimensi'),
+  k('jenis_pelabuhan', 'Jenis pelabuhan', 'jenis_pelabuhan', 'Dimensi'),
+  k('kategori_pelabuhan', 'Kategori pelabuhan', 'kategori', 'Dimensi'),
+  k('tahun', 'Tahun', 'periode', 'Waktu'),
+  k('jumlah', 'Nilai', 'nilai', 'Nilai'),
+];
 const BIS_FLOW = { WS_XRU: 'Kurs terhadap USD', WS_CBPOL: 'Suku bunga kebijakan bank sentral' };
 
 // Halaman Bank Indonesia (bi.go.id).
@@ -139,6 +148,18 @@ export function detectSource(input) {
   if (host === 'data360.worldbank.org') {
     return { jenis: 'Portal Data360 Bank Dunia', otomatis: 'Tidak', penerbit: 'Bank Dunia', catatan: 'Tautan portal tidak bisa ditarik otomatis. Pakai tautan API: https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_...&REF_AREA=IDN,...' };
   }
+  if (host === 'hubnet.kemenhub.go.id') {
+    const m = path.match(/\/get-data-api\/[^/]+\/([^/?]+)/);
+    if (m) {
+      return {
+        jenis: 'Hubnet Kemenhub · API data terbuka', otomatis: 'Penuh', penerbit: 'Kemenhub',
+        id: m[1], jadwal: 'bulanan', kolom: KOLOM_HUBNET,
+        catatan: 'JSON array datar; tambahkan &format=json di tautan. Tidak perlu login untuk endpoint ini. Pemetaan kolom disesuaikan dengan isi tiap dataset.',
+      };
+    }
+    return { jenis: 'Portal Hubnet Kemenhub', otomatis: 'Tidak', penerbit: 'Kemenhub', catatan: 'Pakai tautan get-data-api: https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/{nama_dataset}?&format=json' };
+  }
+
   if (host === 'www.bi.go.id' || host === 'bi.go.id') {
     const b = BI.find((x) => x.pola.test(path));
     if (b) return { jenis: b.jenis, otomatis: b.otomatis, penerbit: 'Bank Indonesia', id: b.id, jadwal: b.jadwal, kolom: b.kolom, catatan: b.catatan };
@@ -172,7 +193,7 @@ export function detectSource(input) {
     }
     return { jenis: 'Halaman BPS', otomatis: 'Tidak', domain, catatan: 'Bukan tautan tabel. Buka tabelnya dulu, lalu salin tautannya.' };
   }
-  return { jenis: 'Situs lain', otomatis: 'Tidak', catatan: 'Saat ini yang dikenali: BPS, BIS (stats.bis.org), Bank Dunia (Data360), Bank Indonesia, dan file tabel.' };
+  return { jenis: 'Situs lain', otomatis: 'Tidak', catatan: 'Saat ini yang dikenali: BPS, BIS (stats.bis.org), Bank Dunia (Data360), Bank Indonesia, Hubnet Kemenhub, dan file tabel.' };
 }
 
 export const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 40);

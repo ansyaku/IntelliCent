@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 01:08",
+ "dibuat": "2026-12-19 12:19",
  "dataset": [
   {
    "dataset": "BONGKAR_MUAT_LAUT_ANTAR_PULAU",
@@ -137,6 +137,107 @@
    ],
    "contoh": {
     "baru": [],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "JUMLAH_PELABUHAN",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "wilayah",
+    "jenis_pelabuhan",
+    "kategori",
+    "frekuensi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 306,
+   "baris_resmi": 0,
+   "baru": 306,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "jumlah_pelabuhan_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 306,
+     "periode_awal": "2022",
+     "periode_akhir": "2022",
+     "ditarik_pada": "2026-12-19 12:19"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Laut",
+      "kategori": "P. Pengumpan Lokal",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 5.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Laut",
+      "kategori": "P. Pengumpan Regional",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 3.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Laut",
+      "kategori": "P. Pengumpul",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 6.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Laut",
+      "kategori": "P. Utama",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 1.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Penyeberangan",
+      "kategori": "P. Kelas I",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 6.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Penyeberangan",
+      "kategori": "P. Kelas II",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 2.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Laut yang melayani Angkutan Penyeberangan",
+      "kategori": "P. Kelas III",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 0.0
+     },
+     {
+      "wilayah": "Aceh",
+      "jenis_pelabuhan": "Pelabuhan Sungai dan Danau",
+      "kategori": "P. Danau",
+      "frekuensi": "Tahunan",
+      "periode": "2022",
+      "nilai": 0.0
+     }
+    ],
     "direvisi": [],
     "hilang": []
    }

@@ -1,0 +1,18 @@
+id: jumlah_pelabuhan_hubnet
+judul: "Jenis dan Jumlah Pelabuhan di Indonesia (Kemenhub)"
+versi: 1
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/dp_data_jenis_dan_jumlah_pelabuhan_di_indonesia?&format=json"
+target:
+  dataset: JUMLAH_PELABUHAN
+keterangan: "Data tahun 2022 saja (snapshot). Server mengenali parameter tahun, tetapi tahun lain belum tersedia di sumber."
+kolom:
+  "wilayah": wilayah
+  "jenis_pelabuhan": jenis_pelabuhan
+  "kategori_pelabuhan": kategori
+  "frekuensi": frekuensi
+  "tahun": periode
+  "jumlah": nilai
+jadwal: bulanan

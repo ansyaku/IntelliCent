@@ -14,3 +14,7 @@ private/
 *.sav
 
 __pycache__/
+
+# Artefak lokal untuk inspeksi (tidak di-push)
+public/data/local/
+public/kapal.html

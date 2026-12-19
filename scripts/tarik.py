@@ -150,6 +150,34 @@ def tarik_data360(p, raw_dir, stamp):
     return raw
 
 
+def tarik_hubnet(p, raw_dir, stamp):
+    """Hubnet Kemenhub (get-data-api): JSON array datar -> satu CSV.
+
+    Menambah kolom konstan `frekuensi`; `satuan` dari data dipindah ke meta katalog.
+    """
+    import csv
+    url = p['sumber']['url']
+    raw_json = os.path.join(raw_dir, f'{stamp}.json')
+    curl(url, raw_json)
+    d = json.load(open(raw_json, encoding='utf-8'))
+    if not isinstance(d, list) or not d:
+        raise RuntimeError('Respons hubnet kosong atau bukan array JSON.')
+    kolom = p.get('kolom') or {}
+    asal = [k for k in kolom if k != 'frekuensi']  # kolom konstan diisi di sini, bukan dari sumber
+    satuan = sorted({str(r.get('satuan')).strip() for r in d if r.get('satuan')})
+    p['_meta'] = {'satuan': ', '.join(satuan), 'catatan_sumber': '', 'diperbarui_sumber': ''}
+    raw = os.path.join(raw_dir, f'{stamp}.csv')
+    with open(raw, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(asal + (['frekuensi'] if 'frekuensi' in kolom else []))
+        for r in d:
+            baris = [r.get(k) for k in asal]
+            if 'frekuensi' in kolom:
+                baris.append('Tahunan')
+            w.writerow(baris)
+    return raw
+
+
 def kunci_bps():
     """API key WebAPI BPS: variabel lingkungan BPS_API_KEY (GitHub secret) atau berkas ~/.bps_key. Tidak pernah ditulis ke repo."""
     k = os.environ.get('BPS_API_KEY', '').strip()
@@ -245,6 +273,8 @@ def pilih_penarik(url):
         return tarik_data360
     if 'webapi.bps.go.id' in url and '/model/data/' in url:
         return tarik_bps
+    if 'hubnet.kemenhub.go.id' in url and '/get-data-api/' in url:
+        return tarik_hubnet
     if 'bi.go.id' in url and re.search(r'/statistik/indikator/bi-rate\.aspx', url, re.I):
         return tarik_bi_rate
     return None
@@ -252,8 +282,8 @@ def pilih_penarik(url):
 
 # ---------- Pemetaan ke staging ----------
 
-KOLOM_NILAI = {'OBS_VALUE', 'chart[1]', 'datacontent'}
-KOLOM_WAKTU = {'TIME_PERIOD', 'chart[0]', 'tahun+turtahun'}
+KOLOM_NILAI = {'OBS_VALUE', 'chart[1]', 'datacontent', 'jumlah'}
+KOLOM_WAKTU = {'TIME_PERIOD', 'chart[0]', 'tahun+turtahun', 'tahun'}
 
 
 def ke_staging(p, raw, tujuan, ditarik_pada):
