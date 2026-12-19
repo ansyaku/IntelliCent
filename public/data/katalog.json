@@ -429,5 +429,23 @@
     "keterangan": "Kapasitas tempat duduk kereta api per bulan menurut layanan dan sub-layanan."
    }
   ]
+ },
+ {
+  "kode": "ALUR_PELAYARAN",
+  "judul": "Alur Pelayaran",
+  "deskripsi": "Dihimpun dari: Jumlah Alur Pelayaran menurut Provinsi (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 348,
+  "berkas": "data/official/ALUR_PELAYARAN.parquet",
+  "satuan": "Alur",
+  "keterangan": [
+   {
+    "judul": "Jumlah Alur Pelayaran menurut Provinsi (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.4.16. Jumlah alur pelayaran per provinsi, 2015-2024."
+   }
+  ]
  }
 ]

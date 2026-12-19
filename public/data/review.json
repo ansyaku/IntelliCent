@@ -1,10 +1,10 @@
 {
- "dibuat": "2026-12-19 18:09",
+ "dibuat": "2026-12-19 18:11",
  "dataset": [
   {
    "dataset": "ALUR_PELAYARAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "wilayah",
     "frekuensi",
@@ -14,8 +14,8 @@
     "nilai"
    ],
    "baris_staging": 348,
-   "baris_resmi": 0,
-   "baru": 348,
+   "baris_resmi": 348,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -30,56 +30,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "wilayah": "Nusa Tenggara Timur",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 2.0
-     },
-     {
-      "wilayah": "Maluku Utara",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 1.0
-     },
-     {
-      "wilayah": "Bangka Belitung",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 3.0
-     },
-     {
-      "wilayah": "Kalimantan Utara",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 3.0
-     },
-     {
-      "wilayah": "Papua Selatan",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 0.0
-     },
-     {
-      "wilayah": "Riau",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 3.0
-     },
-     {
-      "wilayah": "Jawa Tengah",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 10.0
-     },
-     {
-      "wilayah": "Kalimantan Barat",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 3.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
@@ -712,16 +663,16 @@
       "nilai": 162.0
      },
      {
+      "status": "TUKS",
+      "frekuensi": "Tahunan",
+      "periode": "2023",
+      "nilai": 973.0
+     },
+     {
       "status": "TERSUS",
       "frekuensi": "Tahunan",
       "periode": "2023",
       "nilai": 1279.0
-     },
-     {
-      "status": "Pelabuhan Tidak Diusahakan",
-      "frekuensi": "Tahunan",
-      "periode": "2023",
-      "nilai": 162.0
      }
     ],
     "direvisi": [],
