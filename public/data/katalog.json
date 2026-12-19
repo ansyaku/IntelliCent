@@ -465,5 +465,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.09. Arus barang Pelindo I-IV (Ribuan Ton/m3), 2015-2025."
    }
   ]
+ },
+ {
+  "kode": "PELABUHAN_PENGUSAHAAN",
+  "judul": "Pelabuhan Pengusahaan",
+  "deskripsi": "Dihimpun dari: Jumlah Pelabuhan menurut Status Pengusahaan (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 42,
+  "berkas": "data/official/PELABUHAN_PENGUSAHAAN.parquet",
+  "satuan": "Pelabuhan",
+  "keterangan": [
+   {
+    "judul": "Jumlah Pelabuhan menurut Status Pengusahaan (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.18. Jumlah pelabuhan menurut status (Diusahakan, Tidak Diusahakan, TERSUS, TUKS), 2015-2025."
+   }
+  ]
  }
 ]

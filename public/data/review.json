@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 18:11",
+ "dibuat": "2026-12-19 18:12",
  "dataset": [
   {
    "dataset": "ALUR_PELAYARAN",
@@ -549,8 +549,8 @@
   },
   {
    "dataset": "PELABUHAN_PENGUSAHAAN",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "status",
     "frekuensi",
@@ -560,8 +560,8 @@
     "nilai"
    ],
    "baris_staging": 42,
-   "baris_resmi": 0,
-   "baru": 42,
+   "baris_resmi": 42,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -576,56 +576,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "status": "TUKS",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 1004.0
-     },
-     {
-      "status": "TERSUS",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 1288.0
-     },
-     {
-      "status": "TUKS",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 1057.0
-     },
-     {
-      "status": "TERSUS",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 1452.0
-     },
-     {
-      "status": "Pelabuhan Tidak Diusahakan",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 101.0
-     },
-     {
-      "status": "Pelabuhan Diusahakan",
-      "frekuensi": "Tahunan",
-      "periode": "2024",
-      "nilai": 162.0
-     },
-     {
-      "status": "TUKS",
-      "frekuensi": "Tahunan",
-      "periode": "2023",
-      "nilai": 973.0
-     },
-     {
-      "status": "TERSUS",
-      "frekuensi": "Tahunan",
-      "periode": "2023",
-      "nilai": 1279.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
