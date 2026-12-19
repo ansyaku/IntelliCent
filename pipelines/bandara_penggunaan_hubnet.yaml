@@ -9,6 +9,8 @@ sumber:
 target:
   dataset: BANDARA_PENGGUNAAN
 keterangan: "Statistik Perhubungan (StatHub) tabel A.3.2.01. Ditarik per tahun 2015 s.d. tahun berjalan; tahun kosong dilewati otomatis."
+konstan:
+  frekuensi: Tahunan
 kolom:
   "kategori": kategori
   "uraian": uraian

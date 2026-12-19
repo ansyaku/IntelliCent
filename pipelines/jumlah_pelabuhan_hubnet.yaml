@@ -8,6 +8,8 @@ sumber:
 target:
   dataset: JUMLAH_PELABUHAN
 keterangan: "Data tahun 2022 saja (snapshot). Server mengenali parameter tahun, tetapi tahun lain belum tersedia di sumber."
+konstan:
+  frekuensi: Tahunan
 kolom:
   "wilayah": wilayah
   "jenis_pelabuhan": jenis_pelabuhan

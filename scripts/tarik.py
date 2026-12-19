@@ -186,18 +186,16 @@ def tarik_hubnet(p, raw_dir, stamp):
     if not d:
         raise RuntimeError('Respons hubnet kosong atau bukan array JSON.')
     kolom = p.get('kolom') or {}
-    asal = [k for k in kolom if k != 'frekuensi']  # kolom konstan diisi di sini, bukan dari sumber
+    konst = p.get('konstan') or {}   # kolom konstan (mis. frekuensi: Tahunan), diisi di sini bukan dari sumber
+    asal = [k for k in kolom if k not in konst]
     satuan = sorted({str(r.get('satuan')).strip() for r in d if r.get('satuan')})
-    p['_meta'] = {'satuan': ', '.join(satuan), 'catatan_sumber': '', 'diperbarui_sumber': ''}
+    p['_meta'] = {'satuan': ', '.join(satuan) or p.get('satuan', ''), 'catatan_sumber': '', 'diperbarui_sumber': ''}
     raw = os.path.join(raw_dir, f'{stamp}.csv')
     with open(raw, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
-        w.writerow(asal + (['frekuensi'] if 'frekuensi' in kolom else []))
+        w.writerow(asal + list(konst))
         for r in d:
-            baris = [r.get(k) for k in asal]
-            if 'frekuensi' in kolom:
-                baris.append('Tahunan')
-            w.writerow(baris)
+            w.writerow([r.get(k) for k in asal] + [konst[c] for c in konst])
     return raw
 
 
@@ -313,13 +311,13 @@ def ke_staging(p, raw, tujuan, ditarik_pada):
     kolom = p.get('kolom') or {}
     pilih, syarat = [], []
     for asal, nama in kolom.items():
-        if asal in KOLOM_NILAI:
+        if asal in KOLOM_NILAI or nama == 'nilai':
             ekspr = f'TRY_CAST({sql_id(asal)} AS DOUBLE)'
             syarat.append(f'{ekspr} IS NOT NULL AND NOT isnan({ekspr})')  # buang NaN (hari libur)
         else:
             ekspr = sql_id(asal)
         pilih.append(f'{ekspr} AS {sql_id(nama)}')
-        if asal in KOLOM_WAKTU:
+        if asal in KOLOM_WAKTU or nama == 'periode':
             # Kolom tanggal seragam: harian apa adanya, bulanan -> tgl 1, tahunan -> 1 Jan.
             c = sql_id(asal)
             pilih.append(f"""CASE WHEN length({c}) = 10 THEN TRY_CAST({c} AS DATE)
@@ -332,8 +330,9 @@ def ke_staging(p, raw, tujuan, ditarik_pada):
               f"TIMESTAMP {sql_str(ditarik_pada)} AS ditarik_pada"]
     where = f"WHERE {' AND '.join(syarat)}" if syarat else ''
     os.makedirs(os.path.dirname(tujuan), exist_ok=True)
+    distinct = 'DISTINCT ' if p.get('distinct') else ''
     jalankan_sql(f"""COPY (
-        SELECT {', '.join(pilih)}
+        SELECT {distinct}{', '.join(pilih)}
         FROM read_csv({sql_str(raw)}, all_varchar = true, header = true, quote = '"', escape = '"')
         {where}
     ) TO {sql_str(tujuan)} (FORMAT parquet, COMPRESSION zstd);""")

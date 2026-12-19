@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 12:33",
+ "dibuat": "2026-12-19 12:57",
  "dataset": [
   {
    "dataset": "BANDARA_PENGGUNAAN",
@@ -27,7 +27,7 @@
      "baris": 128,
      "periode_awal": "2015",
      "periode_akhir": "2025",
-     "ditarik_pada": "2026-12-19 12:28"
+     "ditarik_pada": "2026-12-19 12:52"
     }
    ],
    "contoh": {
@@ -177,6 +177,208 @@
    }
   },
   {
+   "dataset": "IZIN_RUTE_DOMESTIK",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "maskapai",
+    "rute",
+    "musim",
+    "hari_operasi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 12516,
+   "baris_resmi": 0,
+   "baru": 12516,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "izin_rute_domestik_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 12516,
+     "periode_awal": "2022",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 12:55"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
+      "rute": "CGK - AMQ",
+      "musim": "Summer",
+      "hari_operasi": "0030000",
+      "periode": "2025",
+      "nilai": 1.0
+     },
+     {
+      "maskapai": "PT. Wings Abadi",
+      "rute": "LUV - AMQ",
+      "musim": "Summer",
+      "hari_operasi": "1204067",
+      "periode": "2025",
+      "nilai": 5.0
+     },
+     {
+      "maskapai": "PT. Pelita Air Service",
+      "rute": "UPG - AMQ",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     },
+     {
+      "maskapai": "PT. Wings Abadi",
+      "rute": "BDJ - BPN",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     },
+     {
+      "maskapai": "PT. Citilink Indonesia",
+      "rute": "BDJ - CGK",
+      "musim": "Summer",
+      "hari_operasi": "1030500",
+      "periode": "2025",
+      "nilai": 3.0
+     },
+     {
+      "maskapai": "PT. Wings Abadi",
+      "rute": "BDJ - HMS",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     },
+     {
+      "maskapai": "PT. Lion Mentari",
+      "rute": "SRG - BDJ",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     },
+     {
+      "maskapai": "PT. Lion Mentari",
+      "rute": "BDJ - SUB",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
+   "dataset": "IZIN_RUTE_INTERNASIONAL",
+   "status": "dataset baru",
+   "ada_resmi": false,
+   "kunci": [
+    "maskapai",
+    "rute",
+    "musim",
+    "hari_operasi",
+    "periode"
+   ],
+   "nilai": [
+    "nilai"
+   ],
+   "baris_staging": 7563,
+   "baris_resmi": 0,
+   "baru": 7563,
+   "hilang": 0,
+   "direvisi": 0,
+   "kunci_ganda": 0,
+   "pipelines": [
+    {
+     "pipeline": "izin_rute_internasional_hubnet",
+     "penerbit": "Kemenhub",
+     "baris": 7563,
+     "periode_awal": "2022",
+     "periode_akhir": "2025",
+     "ditarik_pada": "2026-12-19 12:55"
+    }
+   ],
+   "contoh": {
+    "baru": [
+     {
+      "maskapai": "Jetstar Airways",
+      "rute": "ADL - DPS",
+      "musim": "Summer",
+      "hari_operasi": "1030507",
+      "periode": "2025",
+      "nilai": 4.0
+     },
+     {
+      "maskapai": "Jetstar Airways",
+      "rute": "ADL - DPS",
+      "musim": "Summer",
+      "hari_operasi": "1030007",
+      "periode": "2025",
+      "nilai": 3.0
+     },
+     {
+      "maskapai": "Etihad Airways",
+      "rute": "CGK - AUH",
+      "musim": "Summer",
+      "hari_operasi": "0030000",
+      "periode": "2025",
+      "nilai": 1.0
+     },
+     {
+      "maskapai": "Etihad Airways",
+      "rute": "AUH - CGK",
+      "musim": "Summer",
+      "hari_operasi": "0000500",
+      "periode": "2025",
+      "nilai": 1.0
+     },
+     {
+      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
+      "rute": "CGK - BKK",
+      "musim": "Summer",
+      "hari_operasi": "0030000",
+      "periode": "2025",
+      "nilai": 1.0
+     },
+     {
+      "maskapai": "PT. Garuda Indonesia (Persero) Tbk",
+      "rute": "BKK - CGK",
+      "musim": "Summer",
+      "hari_operasi": "1204567",
+      "periode": "2025",
+      "nilai": 6.0
+     },
+     {
+      "maskapai": "Jetstar Airways",
+      "rute": "BNE - DPS",
+      "musim": "Summer",
+      "hari_operasi": "0204060",
+      "periode": "2025",
+      "nilai": 3.0
+     },
+     {
+      "maskapai": "Malindo Airways Sdn Bhd",
+      "rute": "BNE - DPS",
+      "musim": "Summer",
+      "hari_operasi": "1234567",
+      "periode": "2025",
+      "nilai": 7.0
+     }
+    ],
+    "direvisi": [],
+    "hilang": []
+   }
+  },
+  {
    "dataset": "JUMLAH_PELABUHAN",
    "status": "tidak ada perubahan",
    "ada_resmi": true,
@@ -203,7 +405,7 @@
      "baris": 306,
      "periode_awal": "2022",
      "periode_akhir": "2022",
-     "ditarik_pada": "2026-12-19 12:19"
+     "ditarik_pada": "2026-12-19 12:52"
     }
    ],
    "contoh": {

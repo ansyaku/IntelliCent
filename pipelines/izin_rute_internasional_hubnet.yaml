@@ -1,0 +1,21 @@
+id: izin_rute_internasional_hubnet
+judul: "Izin Rute Penerbangan Internasional (Kemenhub)"
+versi: 1
+satuan: "Penerbangan/minggu"
+sumber:
+  jenis: "API data terbuka (JSON)"
+  penerbit: "Kemenhub"
+  url: "https://hubnet.kemenhub.go.id/dataset/get-data-api/microstrategy/izin_rute_penerbangan?jenis_penerbangan=Internasional&tahun=2022&format=json"
+  tahun_awal: 2022
+target:
+  dataset: IZIN_RUTE_INTERNASIONAL
+keterangan: "Izin rute penerbangan internasional per musim (Summer/Winter). Nilai = frekuensi penerbangan per minggu. Ditarik per tahun 2022 s.d. tahun berjalan; tahun kosong dilewati."
+kolom:
+  "airline": maskapai
+  "rute": rute
+  "season": musim
+  "day_of_schedule": hari_operasi
+  "tahun": periode
+  "frekuensi": nilai
+distinct: true
+jadwal: bulanan
