@@ -501,5 +501,23 @@
     "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.01. Jumlah cabang/pelabuhan Pelindo 1-4 menurut kelas, 2015-2025. Satuan campuran (Cabang/Pelabuhan) dijadikan dimensi."
    }
   ]
+ },
+ {
+  "kode": "GUDANG_LAPANGAN_PELINDO",
+  "judul": "Gudang Lapangan Pelindo",
+  "deskripsi": "Dihimpun dari: Luas Gudang dan Lapangan Penumpukan Pelindo (Kemenhub).",
+  "versi": 1,
+  "rilis": "2026-12-19",
+  "sumber": "Kemenhub",
+  "frekuensi": "Tahunan",
+  "baris": 88,
+  "berkas": "data/official/GUDANG_LAPANGAN_PELINDO.parquet",
+  "satuan": "M2",
+  "keterangan": [
+   {
+    "judul": "Luas Gudang dan Lapangan Penumpukan Pelindo (Kemenhub)",
+    "keterangan": "Statistik Perhubungan (StatHub) tabel A.2.2.06. Luas gudang dan lapangan penumpukan Pelindo I-IV (M2), 2015-2025."
+   }
+  ]
  }
 ]

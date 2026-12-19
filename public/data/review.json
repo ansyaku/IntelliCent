@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19 18:12",
+ "dibuat": "2026-12-19 18:19",
  "dataset": [
   {
    "dataset": "ALUR_PELAYARAN",
@@ -246,8 +246,8 @@
   },
   {
    "dataset": "GUDANG_LAPANGAN_PELINDO",
-   "status": "dataset baru",
-   "ada_resmi": false,
+   "status": "tidak ada perubahan",
+   "ada_resmi": true,
    "kunci": [
     "operator",
     "jenis",
@@ -258,8 +258,8 @@
     "nilai"
    ],
    "baris_staging": 88,
-   "baris_resmi": 0,
-   "baru": 88,
+   "baris_resmi": 88,
+   "baru": 0,
    "hilang": 0,
    "direvisi": 0,
    "kunci_ganda": 0,
@@ -274,64 +274,7 @@
     }
    ],
    "contoh": {
-    "baru": [
-     {
-      "operator": "PT. Pelabuhan Indonesia I",
-      "jenis": "Gudang Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 91742.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia I",
-      "jenis": "Lapangan Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 516666.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia II",
-      "jenis": "Gudang Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 126878.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia II",
-      "jenis": "Lapangan Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 1816703.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia III",
-      "jenis": "Gudang Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 185452.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia III",
-      "jenis": "Lapangan Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 2580363.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia IV",
-      "jenis": "Gudang Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 54799.0
-     },
-     {
-      "operator": "PT. Pelabuhan Indonesia IV",
-      "jenis": "Lapangan Lini I dan II",
-      "frekuensi": "Tahunan",
-      "periode": "2025",
-      "nilai": 995897.0
-     }
-    ],
+    "baru": [],
     "direvisi": [],
     "hilang": []
    }
